@@ -18,4 +18,3 @@ Project changes. Rubric changes are logged separately in `evaluation/CHANGELOG.m
 - Upgrade of records `001` to `019` to schema 2.1.
 - `core/`, `knowledge/`, `workflows/`; rewrite of `SKILL.md` from them.
 - Test of the skill and the install command in real agents.
-- License.

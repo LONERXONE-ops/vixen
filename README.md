@@ -10,7 +10,7 @@ Pick patterns by need. Adapt, don't copy. Measure the result.
 ![records](https://img.shields.io/badge/dataset-46%20records-blue)
 ![rubric](https://img.shields.io/badge/rubric-v1.1-informational)
 ![schema](https://img.shields.io/badge/schema-2.1-informational)
-![license](https://img.shields.io/badge/license-not%20chosen-lightgrey)
+![license](https://img.shields.io/badge/license-MIT-green)
 
 [What it is](#what-it-is) · [Install](#install) · [How it works](#how-it-works) · [The dataset](#the-dataset) · [Tools](#tools) · [Layout](#repository-layout) · [Roadmap](#roadmap)
 
@@ -209,4 +209,4 @@ Concepts are reviewed by a person before entering the dataset. A strong candidat
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the repository owner. Analyzed concept designs remain the property of their creators and are not redistributed here.
+Released under the MIT License (see `LICENSE`). Analyzed concept designs remain the property of their creators and are not redistributed here.
