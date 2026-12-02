@@ -2,7 +2,7 @@
 
 Project changes. Rubric changes are logged separately in `evaluation/CHANGELOG.md`.
 
-## Unreleased
+## 2.0.0 - 2026-12-03
 
 ### Added
 - **Batch 05 (67 new concepts, `vixen-ui-047` to `vixen-ui-113`)** curated from Pinterest across 7 domains (SaaS dashboards, mobile fintech, navigation, AI interfaces, pricing & e-commerce, onboarding/auth/settings, and bento grids/widgets), bringing the dataset to **113 total records (104 pixel-measured at schema v2.1)**.
