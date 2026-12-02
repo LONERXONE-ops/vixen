@@ -1,0 +1,382 @@
+{
+  "id": "vixen-ui-110",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Dark OS widget bento matrix: 16 glowing glassmorphic & light-contrast mobile widgets",
+  "category": "bento grid / UI widgets",
+  "source_files": [
+    "batch-05/img-67"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/995717798886079521/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "WiFi SSID 'On - kawsars_wifi' visible inside top-left widget; 'Uber', 'Mercedes-Benz', 'Rihanna' + Spotify logo",
+  "contains_third_party_content": "Spotify logo and Rihanna album artwork ('Love On The Brain'), Uber wordmark and Mercedes-Benz car photo.",
+  "measured": {
+    "image_dimensions": "1024x768",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#090C13",
+        "surface/tone (~61.6%, lum 0.004)"
+      ],
+      [
+        "#1B2226",
+        "surface/tone (~9.2%, lum 0.015)"
+      ],
+      [
+        "#E9EAEA",
+        "surface/tone (~1.3%, lum 0.823)"
+      ],
+      [
+        "#34363B",
+        "surface/tone (~2%, lum 0.037)"
+      ],
+      [
+        "#275669",
+        "surface/tone (~0.8%, lum 0.081)"
+      ],
+      [
+        "#862536",
+        "surface/tone (~0.7%, lum 0.067)"
+      ],
+      [
+        "#143450",
+        "saturated accent (~3.3%, sat 0.74)"
+      ],
+      [
+        "#2A536A",
+        "saturated accent (~2.2%, sat 0.6)"
+      ],
+      [
+        "#862636",
+        "saturated accent (~0.7%, sat 0.72)"
+      ],
+      [
+        "#944955",
+        "saturated accent (~0.7%, sat 0.5)"
+      ]
+    ],
+    "color_roles": "Deep obsidian-black backdrop isolates 16 rounded modular widgets that emit soft colored ambient glows (indigo, cyan, amber, crimson, teal, white); three light-surface widgets (Battery, Analog Clock, Day Tokyo Clock) punctuate the dark matrix as high-contrast visual anchors.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Gate heading 'B18'",
+        "role": "primary",
+        "bg": "#030303",
+        "fg": "#FFFFFF",
+        "ratio": 20.67,
+        "ratio_low": 20.41,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Run distance '2.8km'",
+        "role": "primary",
+        "bg": "#444C53",
+        "fg": "#FBFFFF",
+        "ratio": 8.68,
+        "ratio_low": 8.59,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Battery percentage '57%'",
+        "role": "primary",
+        "bg": "#D8DAE7",
+        "fg": "#00000A",
+        "ratio": 15,
+        "ratio_low": 14.86,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Calendar title 'Daily Activity'",
+        "role": "primary",
+        "bg": "#020202",
+        "fg": "#F8F8F8",
+        "ratio": 19.61,
+        "ratio_low": 17.8,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "World clock badge '-4H' on mint",
+        "role": "secondary",
+        "bg": "#56C98A",
+        "fg": "#FFFFFF",
+        "ratio": 2.07,
+        "ratio_low": 2.07,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Muted label 'Charging...'",
+        "role": "secondary",
+        "bg": "#1C2428",
+        "fg": "#929A9D",
+        "ratio": 5.54,
+        "ratio_low": 4.78,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Six-column by four-row modular OS widget bento grid on a near-black canvas using exact 1x1, 2x1, and 2x2 unit proportions with uniform gutters and corner radii. Row 1 (6 units): 1x1 WiFi toggle ('On - kawsars_wifi'), 1x1 Flight tracker ('Arrival in 53min', 'LHR London -> LHR Istanbul'), 2x1 Run tracker ('2.8km', '64 km' ring, Duration/Avg. speed/Calories), 1x1 Habits ('Hebits / Daily Writing / 10m left'), 1x1 Boarding gate ('B18 Gate Open' with bright white outer glow). Row 2 (6 units): 1x1 New Audio waveform, 2x1 Navigation ('300m', '64 km' ring, 'ETA 10:21', 'Time left 18.4 km/h', 'Distance left 134 km'), 1x1 Light Battery ('57% -- 5hours'), 2x1 Crimson Spotify player ('Love On The Brain / Rihanna'). Rows 3-4 (6x2 units): Left 2x2 quad holds 1x1 cream Analog Clock, 1x1 blue Camera Recording, 1x1 Uber pickup ('2 min'), and 1x1 lime Charging meter ('68% - 37 min left'); Center 2x2 hero tile holds 'Daily Activity' calendar ('August 2024' header with a white 'Nov' pill over day 1, lime/coral completion dots); Right 2x2 holds twin 1x1 Light/Dark World Clocks ('Shibuya, Tokyo 10:25 -4H') above a 2x1 teal 'Electric Scooter' card ('Distance 3.2em', 'Vitesse moyenne 18.4enuh', 'Duree 134kcal').",
+    "hierarchy": "The 2x2 'Daily Activity' calendar anchors the lower center, while the three bright light-surface tiles (57% Battery, Roman-numeral Clock, Day Tokyo Clock) and bright glowing 'B18' gate tile create bright focal islands across the dark field.",
+    "typography": "Clean geometric sans-serif throughout (plus classic serif Roman numerals on the analog clock). Multiple severe copy, language, and unit errors appear across cards: 'Hebits', 'LHR -> LHR Istanbul', 'Time left: 18.4 km/h', 'August 2024' paired with 'Nov', and French/garbled units ('3.2em', '18.4enuh', 'Duree 134kcal'). Typeface unconfirmed.",
+    "iconography": "Thin-line utility glyphs (WiFi, turn arrow, lightning bolt, camera, battery, calendar, leaf, media controls, Spotify mark) plus glowing radial progress rings and audio waveform bars.",
+    "materials": "Dark frosted/translucent cards with 1px luminous hairline borders and colored ambient outer glows, paired with three opaque light-mode contrast tiles.",
+    "background": "Near-black matte slate (#070A0F-range) illuminated by per-widget colored drop glows."
+  },
+  "interpretation": {
+    "aesthetic": "Futuristic dark-mode mobile/spatial OS widget kit inspired by iOS/visionOS/Nothing modular home-screen tiles.",
+    "implementation_notes": [
+      "Strict 6x4 CSS Grid (`grid-template-columns: repeat(6, 1fr)`) where every widget conforms cleanly to 1x1, 2x1, or 2x2 integer spans.",
+      "Ambient glows combine subtle `1px solid rgba(...)` borders with soft blurred `box-shadow` halos keyed to each widget's accent color."
+    ],
+    "caveat": "Inference from static UI kit showcase; repeated copy-paste errors and garbled units ('18.4enuh', '3.2em', 'Hebits') strongly suggest rapid template duplication or partial AI upscaling/generation."
+  },
+  "concept_work": {
+    "essence": "A disciplined 6x4 integer-span widget matrix with atmospheric colored glows and strategic light-mode punctuation tiles—severely undermined by pervasive copy-paste and contradictory data errors across widgets.",
+    "what_makes_it_work": [
+      "Exact 1x1, 2x1, and 2x2 modular grid math makes 16 disparate utilities lock together like precision hardware tiles.",
+      "Inserting three light-surface tiles (Battery, Analog Clock, Day Tokyo Clock) breaks dark-mode fatigue and demonstrates dual-polarity flexibility.",
+      "Distinct ambient color coding (teal scooter, crimson music, cyan navigation, amber habit, lime charging) helps users recognize widget types peripherally."
+    ],
+    "gaps_to_make_it_work": [
+      "Critical Failure (CF3 - Contradictory/Misleading Core Data): Navigation lists 'Time left: 18.4 km/h' (a speed value copied from Run Tracker), Flight lists 'LHR London -> LHR Istanbul' (wrong airport code), Calendar header says 'August 2024' while day 1 wears a 'Nov' pill, and Electric Scooter mixes English/French with broken units ('Distance 3.2em', 'Vitesse moyenne 18.4enuh', 'Duree 134kcal').",
+      "Additional typos and copy-paste artifacts: 'Hebits' instead of 'Habits', identical '64 km' ring copied onto both Run Tracker and Navigation, and '-- 5hours' spacing error.",
+      "Contrast traps: white '-4H' on bright mint green in the Tokyo clock widget, muted 'Charging...' and 'Hebits' labels, and ultra-dim inactive calendar numbers ('27 28 29 30')."
+    ]
+  },
+  "components": [
+    {
+      "name": "1x1 Utility toggle/status tiles",
+      "role": "compact single-purpose controls (WiFi, Gate B18, Battery, Camera, Uber, Charging)",
+      "states_shown": [
+        "on/active toggle",
+        "recording",
+        "charging"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "2x1 Telemetry strip widgets",
+      "role": "horizontal multi-metric readouts (Run Tracker, Turn Navigation, Electric Scooter)",
+      "states_shown": [
+        "active session"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "2x1 Media player widget",
+      "role": "audio playback controls with album-derived red glow",
+      "states_shown": [
+        "playing (pause icon visible)"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "2x2 Daily Activity calendar",
+      "role": "hero monthly streak grid with color-coded day badges",
+      "states_shown": [
+        "completed days (lime)",
+        "highlight day (coral)",
+        "inactive/overflow days"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Light/Dark World Clock pair",
+      "role": "day/night timezone comparison tiles",
+      "states_shown": [
+        "PM light",
+        "AM dark"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "strict 1x1 / 2x1 / 2x2 unit grid math",
+      "uniform widget corner radius and gutter",
+      "1px luminous hairline stroke + color-keyed outer glow",
+      "dual dark/light tile polarity"
+    ],
+    "links": [
+      "Every widget shares the exact base unit size and corner curvature, allowing arbitrary home-screen rearrangement.",
+      "Light/Dark Tokyo clock twins directly showcase how the token system flips between day and night surfaces."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "CSS Grid (`repeat(6, minmax(0, 1fr))`) with strict `aspect-ratio` rules (`1/1`, `2/1`) per widget size class",
+      "Reusable dark-glass surface mixin (`backdrop-filter`, `1px` border gradient, soft ambient glow) with semantic theme tokens",
+      "Strict schema-typed data bindings so speed, duration, distance, airport codes, and calendar dates can never cross-contaminate"
+    ],
+    "risks": [
+      "16 simultaneous multi-color glows risk GPU overdraw and visual noise on real mobile screens",
+      "Small 1x1 tiles cramming 3+ lines of micro-text fail touch-target and legibility guidelines on actual phones",
+      "Shipping unchecked placeholder/AI-upscaled strings destroys product trust"
+    ]
+  },
+  "pattern": {
+    "name": "Integer-span dark-glass OS widget matrix",
+    "use_when": [
+      "Mobile OS home screens, spatial dashboards, or automotive/smart-home control decks requiring modular user-arrangeable widgets"
+    ],
+    "avoid_when": [
+      "Narrative landing pages or long-form workflows that require linear reading order rather than glanceable micro-status tiles"
+    ],
+    "must_preserve": [
+      "Strict integer unit ratios (1x1, 2x1, 2x2) with identical corner radius and gutters",
+      "Accurate, unit-matched live telemetry labels",
+      "Restrained contrast hierarchy so inactive calendar/secondary values remain readable"
+    ],
+    "free_to_vary": [
+      "ambient glow intensity",
+      "ratio of dark to light accent tiles",
+      "domain widgets included"
+    ],
+    "adaptation_examples": [
+      "Smart-home wall tablet: 6x4 matrix of thermostat, energy meter, security cam, Spotify, weather, and door-lock tiles.",
+      "EV cockpit companion app: charge gauge, range, climate toggle, navigation ETA, and media player."
+    ],
+    "failure_modes": [
+      "Duplicating widget templates without updating units/labels ('Time left: 18.4 km/h', 'Duree: 134kcal')",
+      "Using white text on pastel mint/coral pills ('-4H')",
+      "Overdoing colored outer glows until neighboring cards bleed into one another"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly showcases a cohesive modular OS widget kit spanning travel, fitness, media, charging, and time utilities."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong 6x4 integer-span rhythm, atmospheric glows, and crisp light-vs-dark tile punctuation, slightly busy with 16 simultaneous halos."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 1,
+        "weight": 20,
+        "points": 4,
+        "evidence": [
+          "Severe semantic and unit contradictions across multiple widgets: 'Time left: 18.4 km/h', 'Duree: 134kcal', 'LHR -> LHR Istanbul', 'August 2024' with 'Nov' pill, 'Hebits', and garbled '3.2em / 18.4enuh'."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Shows active states (WiFi toggle on, playing media, charging bar, active recording dot, day/night clocks), though tiny badges and broken units impair real comprehension."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Grid spans, radii, and glow treatment are highly consistent, while language (English/French), unit syntax, and typography quality break down inside several tiles."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Combining dark luminous glass tiles with selective bright light-mode accent widgets (Battery, Analog Clock, Day Tokyo) creates a striking visual signature."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 8.59:1; secondary text min 2.07:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 61,
+    "critical_failures": [
+      {
+        "code": "CF3",
+        "description": "Core metric labels and dates are directly contradicted by their values across multiple widgets",
+        "borderline": false,
+        "detail": [
+          "Navigation widget shows 'Time left: 18.4 km/h' (speed instead of time)",
+          "Electric Scooter widget shows 'Duree: 134kcal', 'Distance: 3.2em', 'Vitesse moyenne: 18.4enuh'",
+          "Daily Activity calendar header reads 'August 2024' while day 1 displays a 'Nov' badge",
+          "Flight widget displays 'LHR London -> LHR Istanbul' (identical airport code for destination)"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 61,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-009",
+      "relation": "dark translucent mobile system widget with glowing meter"
+    },
+    {
+      "id": "vixen-ui-040",
+      "relation": "modular live desktop/OS widget collection"
+    },
+    {
+      "id": "vixen-ui-026",
+      "relation": "multi-widget UI kit showcase sheet"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "dark-mode bento panel system"
+    }
+  ],
+  "lessons": [
+    "Strict 1x1 / 2x1 / 2x2 integer grid ratios plus 2-3 strategic light-surface anchor tiles make dense dark widget matrices feel structured and rhythmic.",
+    "Never let visual glow mask broken data semantics: mismatched units ('Time left: 18.4 km/h', 'Duree: 134kcal'), conflicting months ('August 2024' + 'Nov'), and duplicate airport codes ('LHR -> LHR') trigger CF3.",
+    "Avoid white text inside bright mint-green or coral micro-pills—use dark ink on bright pastel badges."
+  ],
+  "tags": [
+    "bento",
+    "widgets",
+    "dark-mode",
+    "glassmorphism",
+    "ios-widgets",
+    "glow",
+    "data-contradiction",
+    "ui-kit"
+  ],
+  "open_questions": [
+    "Creator confirmation (possible relation to 'kawsars_wifi' SSID)?"
+  ]
+}

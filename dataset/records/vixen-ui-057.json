@@ -1,0 +1,373 @@
+{
+  "id": "vixen-ui-057",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Crypto wallet & swap pair: split-polarity home sheet with notched swap cards",
+  "category": "mobile fintech / crypto wallet",
+  "source_files": [
+    "batch-05/img-11"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1089308228657309142/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "No creator or product brand visible; presentation tags read 'finance', 'ui', 'app', 'tracking', 'Mobile Application', and 'Crypto Assets'.",
+  "contains_third_party_content": "Cryptocurrency network/token icons (BTC, ETH, USDT, Binance, Solana) and a user avatar photograph.",
+  "measured": {
+    "image_dimensions": "1504x1128",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#BBBBBB",
+        "surface/tone (~64.7%, lum 0.497)"
+      ],
+      [
+        "#D8DFE9",
+        "surface/tone (~11.1%, lum 0.732)"
+      ],
+      [
+        "#292929",
+        "surface/tone (~11.7%, lum 0.022)"
+      ],
+      [
+        "#F36B79",
+        "surface/tone (~4.5%, lum 0.309)"
+      ],
+      [
+        "#FEFEFF",
+        "surface/tone (~1.6%, lum 0.994)"
+      ],
+      [
+        "#020101",
+        "surface/tone (~0.9%, lum 0)"
+      ],
+      [
+        "#F36B79",
+        "saturated accent (~5%, sat 0.56)"
+      ],
+      [
+        "#F79CA5",
+        "saturated accent (~0.2%, sat 0.37)"
+      ]
+    ],
+    "color_roles": "Tri-tone palette: matte dark charcoal for primary dark surfaces, pale ice-blue for the upper home panel and 'Pay with' leg, coral-pink for the 'Receive' leg, slider fill, and Ethereum card; mint green reserved for positive delta badges.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Greeting 'Hello, Wiki!'",
+        "role": "primary",
+        "bg": "#D8DFE9",
+        "fg": "#000000",
+        "ratio": 15.58,
+        "ratio_low": 15.58,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Weekly metric '$24,635'",
+        "role": "primary",
+        "bg": "#D7DEE8",
+        "fg": "#000000",
+        "ratio": 15.56,
+        "ratio_low": 15.56,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Drawer balance '$64,891.04'",
+        "role": "primary",
+        "bg": "#292929",
+        "fg": "#FFFFFF",
+        "ratio": 14.59,
+        "ratio_low": 14.59,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA button 'Swap'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "ratio": 20.96,
+        "ratio_low": 20.96,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Label 'Pay with' on ice card",
+        "role": "secondary",
+        "bg": "#D8DFE9",
+        "fg": "#010202",
+        "ratio": 15.47,
+        "ratio_low": 13.88,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Label 'Receive' on coral card",
+        "role": "secondary",
+        "bg": "#F36B79",
+        "fg": "#000000",
+        "ratio": 7.21,
+        "ratio_low": 7.21,
+        "fg_assumed": "black",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Mid-grey presentation canvas with two staggered frameless iPhone screens. Left screen splits vertically at a centered upward-chevron notch: upper ice-blue half shows iOS status bar, greeting 'Hello, Wiki!' with waving hand, 'Your income for today +2,5%', circular user avatar, 5-day bar chart (Mon-Fri) with diagonal-hatched upper segments and delta pills ('+4%', '+2,5%'), plus side-by-side 'Weekly $24,635' and 'Monthly $61,659' figures with mint/coral delta pills. Lower dark charcoal drawer shows 'Set your balance' with info icon, a coral-and-hatched slider with a hand-cursor thumb, '$64,891.04' with '+2,5% (+$27,4)', and two side-by-side asset cards: charcoal 'Bitcoin(BTC) +$541,2' and coral 'Ethereum(ETH) +$357,8'. Right screen is full charcoal: white back pill, two circular utility buttons (inbox, 9-dot grid), two mini-cards ('0x467...f8h4' copyable address + wallet/add buttons; 'Budget planning' with '+2,5%' coral-hatched bar), a stacked swap pair—ice-blue 'Pay with' card (ETH, '2.04 ~$8.127', 'Balance 5.07ETH', 'MAX') and coral 'Receive' card (USDT, '8.134 ~$8.125', 'Fee: $3.45', 'FAST') joined by a centered circular white swap-direction button seated inside circular card notches—and a full-width white 'Swap' pill CTA.",
+    "hierarchy": "On Home: greeting, Fri-highlighted chart and Weekly/Monthly totals, then the dark balance figure and asset cards. On Swap: large Pay/Receive amounts, centered swap toggle, then full-width white 'Swap' button.",
+    "typography": "Clean geometric sans-serif with tight tracking on large numerals; thin outline-weight presentation labels outside the phones. Typeface unconfirmed.",
+    "iconography": "Thin-stroke outline utility icons, crypto coin emblems, directional diagonal arrows, and a hand-pointer glyph on the balance slider.",
+    "materials": "Flat matte surfaces with large rounded corners, diagonal stripe hatching for unfilled/projected ranges, and concave circular cutouts around the swap toggle.",
+    "background": "Flat neutral mid-grey presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Editorial neo-fintech crypto aesthetic blending Swiss-grid geometry with tactile, high-contrast color blocking.",
+    "implementation_notes": [
+      "Concave seam on Home drawer and circular notches on Pay/Receive cards can be implemented with SVG clip-paths or CSS radial-gradient masks.",
+      "Diagonal hatched fills use repeating-linear-gradient patterns aligned across bar caps and slider tracks."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Unifies tracking and token exchange by mapping a single tri-tone surface language (charcoal, ice-blue, coral) across a split-polarity home sheet and a notched swap pair.",
+    "what_makes_it_work": [
+      "Distinct Pay (ice-blue) vs Receive (coral) surface color immediately separates swap legs without heavy borders.",
+      "Centered circular swap-direction button notched into both cards makes reversal spatially self-evident.",
+      "Diagonal hatching creates a consistent visual code for projected/remaining capacity across bars, budget tracker, and slider."
+    ],
+    "gaps_to_make_it_work": [
+      "Inconsistent numeric locale formatting mixes US and European separators ('$64,891.04' vs '+$541,2', '2.04' ETH vs '8.134' USDT for ~$8,125).",
+      "The 'Set your balance' slider is conceptually ambiguous on a real crypto ledger without visible explanation of whether it sets a target, allocation, or spending cap.",
+      "Wallet address '0x467...f8h4' contains a non-hex character ('h'), and Home omits a bottom navigation bar.",
+      "No slippage tolerance, price-impact warning, or confirmation step is shown for the Swap action."
+    ]
+  },
+  "components": [
+    {
+      "name": "Split-polarity home drawer",
+      "role": "separates income analytics from balance controls and asset cards",
+      "states_shown": [
+        "partially expanded with upward chevron"
+      ],
+      "connects_to": [
+        "Balance slider",
+        "Asset cards"
+      ]
+    },
+    {
+      "name": "Hatched daily bar chart",
+      "role": "5-day income overview",
+      "states_shown": [
+        "Fri active solid/coral bar",
+        "Mon-Thu projected hatched caps"
+      ],
+      "connects_to": [
+        "Weekly/Monthly summary stats"
+      ]
+    },
+    {
+      "name": "Balance slider",
+      "role": "interactive numeric target/cap adjustment",
+      "states_shown": [
+        "drag/hover hand thumb active"
+      ],
+      "connects_to": [
+        "Drawer balance readout"
+      ]
+    },
+    {
+      "name": "Notched swap card pair",
+      "role": "configure Pay and Receive assets, networks, amounts, and fees",
+      "states_shown": [
+        "populated quote (ETH to USDT)",
+        "MAX and FAST chips"
+      ],
+      "connects_to": [
+        "Swap direction toggle",
+        "Swap CTA"
+      ]
+    },
+    {
+      "name": "Wallet address & budget mini-cards",
+      "role": "quick address copy and budget progress glance",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Notched swap card pair"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "charcoal dark surface",
+      "ice-blue cool surface",
+      "coral-pink accent surface",
+      "diagonal stripe hatch fill",
+      "large card radius (~24-28px)",
+      "outlined pill chips (MAX, FAST)"
+    ],
+    "links": [
+      "Ice-blue and coral-pink repeat from Home's chart/asset cards into Swap's Pay/Receive cards.",
+      "Diagonal hatching links unfilled chart segments, the balance slider track, and the budget progress bar."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Tokenized tri-tone surface variables with WCAG-checked foreground pairs",
+      "SVG or CSS mask-image cutouts for the swap card notches and drawer chevron seam",
+      "Reusable repeating-linear-gradient hatch utility for progress and bar caps"
+    ],
+    "risks": [
+      "Locale-inconsistent decimal/thousands formatting can cause costly misreads during token swaps",
+      "Notched card geometry requires careful responsive testing across narrow viewports",
+      "Dark text on saturated coral-pink can dip near contrast thresholds at small label sizes"
+    ]
+  },
+  "pattern": {
+    "name": "Color-coded notched swap stack",
+    "use_when": [
+      "Users exchange two assets (crypto, FX, points) and must instantly distinguish source from destination",
+      "A wallet app benefits from clear polarity separation between passive analytics and active controls"
+    ],
+    "avoid_when": [
+      "Multi-leg swaps or complex order books require tabular precision over large color blocks",
+      "Brand guidelines forbid high-saturation card fills under numeric inputs"
+    ],
+    "must_preserve": [
+      "Distinct surface color between Pay and Receive cards",
+      "Centered bidirectional toggle bridging both cards",
+      "Inline balance, MAX shortcut, and explicit fee readout before the primary CTA"
+    ],
+    "free_to_vary": [
+      "Specific accent hues (provided text contrast holds)",
+      "Hatched vs solid progress fill style",
+      "Top utility mini-cards above the swap stack"
+    ],
+    "adaptation_examples": [
+      "Cross-border FX converter using cool slate for source currency and warm sand for destination currency.",
+      "Energy trading or loyalty-points exchange mobile flow with centered swap notch."
+    ],
+    "failure_modes": [
+      "Mixing comma and period decimal separators inside the same swap quote",
+      "Omitting slippage or exchange-rate lock timer next to the quote",
+      "Unclear interactive controls ('Set your balance') lacking unit or purpose"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Crypto income tracking and ETH-to-USDT token swap flows are clear in seconds; minor ambiguity around what the 'Set your balance' slider controls on a crypto wallet."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong tri-tone surface hierarchy (charcoal, ice-blue, coral), crisp notched card seams, and cohesive diagonal-hatch charting."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Swap anatomy (Pay/Receive, network selector, MAX, fee, FAST) is solid, but locale punctuation mixes commas and periods inconsistently ('2.04' vs '8.134', '$64,891.04' vs '+$541,2') and '0x467...f8h4' contains non-hex 'h'."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Swap affordances (MAX, reverse toggle, Swap CTA) are clear, but Home has no visible navigation bar, slider purpose is unexplained, and slippage/error states are absent."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Tri-tone tokens, pill chips, corner radii, and diagonal hatching unify both screens cleanly; only numeric formatting breaks consistency."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Distinctive split-polarity chevron sheet, diagonal-hatched progress caps, and notched swap cards that functionally reinforce bidirectional exchange."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 14.59:1; secondary text min 7.21:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 75,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 75,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-058",
+      "relation": "split-polarity mobile wallet home sheet"
+    },
+    {
+      "id": "vixen-ui-065",
+      "relation": "mobile investing & asset tracking"
+    },
+    {
+      "id": "vixen-ui-010",
+      "relation": "dark crypto/finance mobile navigation"
+    }
+  ],
+  "lessons": [
+    "Enforce a single numeric locale formatter across every balance, quote, and delta in fintech UIs.",
+    "Distinct surface colors plus a notched reverse button make two-leg swap flows instantly scannable.",
+    "Every interactive control on a financial ledger ('Set your balance') needs a concrete label describing its real effect."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "crypto",
+    "wallet",
+    "swap",
+    "split-polarity",
+    "dark-mode",
+    "notched-cards"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What financial state does the 'Set your balance' slider modify (monthly cap, target, or transfer amount)?"
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "id": "vixen-ui-078",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Minimalist AI chat card with warm gradient orb and contradicted framing copy",
+  "category": "ai-interface / prompt component",
+  "source_files": [
+    "batch-05/img-34"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1034209501937788106/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Product reference 'Neo AI' inside body copy; no creator credit visible.",
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2731x4096",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FBFCFD",
+        "surface/tone (~97.4%, lum 0.969)"
+      ],
+      [
+        "#868EA3",
+        "surface/tone (~0.4%, lum 0.269)"
+      ],
+      [
+        "#FFE9D8",
+        "surface/tone (~0.1%, lum 0.845)"
+      ],
+      [
+        "#192232",
+        "surface/tone (~0.1%, lum 0.016)"
+      ],
+      [
+        "#363B45",
+        "surface/tone (~0.1%, lum 0.043)"
+      ],
+      [
+        "#E4E7EA",
+        "surface/tone (~0.1%, lum 0.794)"
+      ]
+    ],
+    "color_roles": "Ultra-pale ice-white page canvas, pure white rounded showcase card, warm sunset-orange/coral/cream radial orb as sole saturated focal accent, charcoal body text, very faint cool-grey secondary controls ('Search'), pale sky-blue framing header, and deep navy circular primary send button.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Central copy 'Neo AI's legacy few ideas...'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#1C232E",
+        "ratio": 15.73,
+        "ratio_low": 14.62,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Composer text 'pixelate a few ideas...'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#222832",
+        "ratio": 14.7,
+        "ratio_low": 13.1,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Composer toggle 'Search'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#BBBDC0",
+        "ratio": 1.88,
+        "ratio_low": 1.82,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Attach '+' icon",
+        "role": "icon",
+        "bg": "#EFF8FF",
+        "fg": "#222A35",
+        "ratio": 13.51,
+        "ratio_low": 9.06,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Submit arrow icon",
+        "role": "icon",
+        "bg": "#192231",
+        "fg": "#FFFFFF",
+        "ratio": 15.92,
+        "ratio_low": 15.92,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Presentation caption 'AI chat UI with threads...'",
+        "role": "secondary",
+        "bg": "#F9FAFC",
+        "fg": "#848B9F",
+        "ratio": 3.25,
+        "ratio_low": 3.2,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Minimalist vertical showcase poster on a pale off-white canvas. Top centered light-blue heading 'AI Chat'; bottom centered muted blue-grey caption 'AI chat UI with threads, prompts, and quick actions.'. Center holds a pure-white rounded card (~64% width, ~54% height) containing three vertically stacked elements: a blurred circular warm-gradient orb (orange/coral/yellow), two centered lines of garbled text ('Neo AI's legacy few ideas to round out your / dashboard with a third card. Each follows the main.'), and a bottom floating white prompt composer with a soft sky-blue ambient drop shadow. Inside the composer: top line reads 'pixelate a few ideas to round out your dashboard...'; bottom toolbar holds a light-blue-tinted circular '+' button, a faint grey globe + 'Search' control, a right-aligned circular microphone button, and a solid dark-navy circular submit arrow button (↑).",
+    "hierarchy": "The warm sunset orb draws the eye first, followed by the centered dark text and the dark-navy circular submit button inside the composer.",
+    "typography": "Clean neutral sans-serif throughout; medium display weight for framing captions and small regular text inside the card. Typeface unconfirmed.",
+    "iconography": "Thin-stroke neutral UI icons (+, globe, mic, upward arrow) inside soft circular pills.",
+    "materials": "Pure-white flat card on ice-white ground, softly blurred gradient sphere, and a floating white composer framed by a faint ice-blue halo shadow.",
+    "background": "Solid near-white cool tint."
+  },
+  "interpretation": {
+    "aesthetic": "Ultra-minimalist modern SaaS / ChatGPT-inspired light component card.",
+    "implementation_notes": [
+      "Warm orb can be rendered with layered radial-gradient circles and CSS blur filter.",
+      "Composer follows the standard 2-row ChatGPT pattern (text input above, attach/search/voice/send toolbar below)."
+    ],
+    "caveat": "Inference; garbled text suggests unedited AI-generated placeholder copy."
+  },
+  "concept_work": {
+    "essence": "An ultra-clean light-mode AI prompt card pairing a warm glowing orb with a familiar two-row composer bar.",
+    "what_makes_it_work": [
+      "The composer control set (+ attach, Search mode, voice mic, solid dark-navy send arrow ↑) covers all four core prompt-input actions cleanly with a high-contrast primary submit CTA.",
+      "Warm sunset-orange orb creates a memorable focal anchor against pure white without visual clutter.",
+      "Subtle ice-blue halo around the composer cleanly separates input focus from the white card surface."
+    ],
+    "gaps_to_make_it_work": [
+      "Critical content failure (CF3): the framing caption claims 'AI chat UI with threads, prompts, and quick actions.' while showing zero threads and zero prompt suggestions, and the core center text is syntactically broken gibberish ('Neo AI's legacy few ideas to round out your dashboard with a third card. Each follows the main.').",
+      "The 'Search' toggle label inside the composer measures 1.82-1.88:1 (grey #BBBDC0 on white #FEFEFE), triggering CF1.",
+      "No thread list, prompt chips, conversation history, active Search state, or streaming response state are shown."
+    ]
+  },
+  "components": [
+    {
+      "name": "Warm gradient AI orb",
+      "role": "visual identity and idle presence",
+      "states_shown": [
+        "idle"
+      ],
+      "connects_to": [
+        "Central message text"
+      ]
+    },
+    {
+      "name": "Central message text",
+      "role": "assistant welcome/intro copy (broken)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Prompt composer"
+      ]
+    },
+    {
+      "name": "Prompt composer",
+      "role": "text input with attach, search, voice, and submit",
+      "states_shown": [
+        "draft text populated"
+      ],
+      "connects_to": [
+        "Submit arrow button"
+      ]
+    },
+    {
+      "name": "Submit arrow button",
+      "role": "primary send action",
+      "states_shown": [
+        "active/ready"
+      ],
+      "connects_to": [
+        "Prompt composer"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pure white card",
+      "24px+ outer radius",
+      "soft ice-blue focus halo",
+      "dark navy primary CTA",
+      "warm sunset orb accent"
+    ],
+    "links": [
+      "Dark-navy circular send button acts as the unambiguous single primary action in the composer.",
+      "Framing caption breaks coherence by promising threads and prompt cards that do not exist in the UI."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Simple React/CSS composer card using flexbox for the two-row input and circular icon buttons.",
+      "Replace garbled copy with real zero-state greeting, darken the 'Search' label to >= 4.5:1, and add prompt chips + thread switcher to match the stated scope."
+    ],
+    "risks": [
+      "Shipping faint grey interactive labels ('Search') makes key AI tool toggles invisible on low-contrast displays.",
+      "Empty card framing omits all multi-turn layout behavior."
+    ]
+  },
+  "pattern": {
+    "name": "Orb-plus-composer minimalist AI card",
+    "use_when": [
+      "Compact embedded AI assistant cards or modal launchers where a single focused input bar is sufficient"
+    ],
+    "avoid_when": [
+      "Full chat applications that require visible thread history, prompt templates, and multi-turn transcripts"
+    ],
+    "must_preserve": [
+      "High-contrast solid submit arrow (↑) distinct from secondary utility icons",
+      "Clear two-row composer separation (input line above, tool actions below)",
+      "Readable contrast on text toggles like 'Search'"
+    ],
+    "free_to_vary": [
+      "Orb gradient palette",
+      "Composer halo tint",
+      "Card aspect ratio"
+    ],
+    "adaptation_examples": [
+      "Dashboard copilot widget that asks a concrete question about the current page and offers 2-3 one-click metric prompts.",
+      "Command-K AI quick-launcher with high-contrast Web Search toggle and file attachment."
+    ],
+    "failure_modes": [
+      "Publishing unedited gibberish/AI-hallucinated placeholder copy inside core UI areas",
+      "Faint grey mode toggles ('Search') dropping below 3:1 contrast on white",
+      "Claiming features ('threads, prompts') in presentation copy that are absent from the design"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Presentation explicitly claims 'AI chat UI with threads, prompts, and quick actions', yet zero threads or prompt suggestions appear and the center copy is nonsensical."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean white minimalism, pleasant warm gradient orb, and crisp dark send button, undermined by excessive blank whitespace and ultra-faint 'Search' control."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Standard ChatGPT-style composer anatomy (+, Search, mic, send arrow) is correct, but garbled core text ('Neo AI's legacy few ideas... Each follows the main.') and absent promised features break discipline correctness."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Composer input, attach, mic, and high-contrast submit arrow are clear, though the faint 'Search' label is hard to read and no thread/response/loading states exist."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Card radii, spacing, and circular icon buttons are visually neat, but copy is broken and contradicts the framing caption."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Generic orb-above-composer light card with no distinctive functional contribution."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 1.82:1; secondary text min 3.2:1; icon min 9.06:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 47,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": false,
+        "detail": [
+          "Composer toggle 'Search': 1.82-1.88:1"
+        ]
+      },
+      {
+        "code": "CF3",
+        "description": "Core content is contradicted or misleading",
+        "borderline": false,
+        "detail": [
+          "Framing caption promises 'AI chat UI with threads, prompts, and quick actions' while neither threads nor prompt suggestions are shown; core center message is garbled gibberish ('Neo AI's legacy few ideas to round out your dashboard with a third card. Each follows the main.')."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 47,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-076",
+      "relation": "minimalist white AI prompt card with pastel glow"
+    },
+    {
+      "id": "vixen-ui-083",
+      "relation": "light-mode orb-plus-composer zero-state on desktop"
+    },
+    {
+      "id": "vixen-ui-079",
+      "relation": "full desktop AI chat that actually implements threads, prompts, and quick actions"
+    }
+  ],
+  "lessons": [
+    "Never publish unproofread or garbled placeholder copy in core UI slots—nonsensical text immediately invalidates an AI interface concept.",
+    "Keep text-labeled composer toggles ('Search') at >= 4.5:1 contrast; soft grey text on white fails accessibility and discoverability.",
+    "A solid dark circular send arrow (↑) provides clear primary-action hierarchy inside a minimalist light composer."
+  ],
+  "tags": [
+    "ai-interface",
+    "light-mode",
+    "minimal",
+    "prompt-composer",
+    "orb",
+    "copy-failure",
+    "contrast-failure"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was the garbled center text an AI-image generation artifact or unfinished placeholder copy?"
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "id": "vixen-ui-096",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Tabbed profile settings modal: centered avatar editor and two-column filled form",
+  "category": "form / settings",
+  "source_files": [
+    "batch-05/img-52"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/951385490037706448/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": "Portrait photo avatar.",
+  "measured": {
+    "image_dimensions": "2160x2006",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FDFEFE",
+        "surface/tone (~44.6%, lum 0.989)"
+      ],
+      [
+        "#04010A",
+        "surface/tone (~40.1%, lum 0.001)"
+      ],
+      [
+        "#4677BA",
+        "surface/tone (~1.7%, lum 0.179)"
+      ],
+      [
+        "#2B3969",
+        "surface/tone (~1.5%, lum 0.044)"
+      ],
+      [
+        "#130937",
+        "surface/tone (~1.9%, lum 0.006)"
+      ],
+      [
+        "#1C1856",
+        "surface/tone (~0.4%, lum 0.016)"
+      ],
+      [
+        "#293669",
+        "saturated accent (~3.6%, sat 0.61)"
+      ],
+      [
+        "#4575B5",
+        "saturated accent (~3%, sat 0.62)"
+      ],
+      [
+        "#19134D",
+        "saturated accent (~1.1%, sat 0.76)"
+      ],
+      [
+        "#6FB2E9",
+        "saturated accent (~0.5%, sat 0.52)"
+      ]
+    ],
+    "color_roles": "White modal sheet over a dark navy-and-cobalt abstract backdrop; dark slate-navy marks the active tab underline, avatar edit badge, and Save CTA, while medium blue highlights the 'Reset password' link and soft cool-grey fills input fields.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Modal title 'My Profile'",
+        "role": "primary",
+        "bg": "#FDFEFE",
+        "fg": "#0D1E2A",
+        "ratio": 16.86,
+        "ratio_low": 16.08,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active tab 'Edit profile'",
+        "role": "primary",
+        "bg": "#FDFEFE",
+        "fg": "#0F1D27",
+        "ratio": 16.92,
+        "ratio_low": 16,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Inactive tab 'Assigned Dashboards and Group'",
+        "role": "primary",
+        "bg": "#FDFEFE",
+        "fg": "#0F1E28",
+        "ratio": 16.85,
+        "ratio_low": 16.02,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Field label 'Phone Number'",
+        "role": "primary",
+        "bg": "#FDFEFE",
+        "fg": "#061928",
+        "ratio": 17.65,
+        "ratio_low": 16.77,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Footer link 'Reset password'",
+        "role": "primary",
+        "bg": "#FDFEFD",
+        "fg": "#2F61B7",
+        "ratio": 5.93,
+        "ratio_low": 5.5,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button 'Save'",
+        "role": "primary",
+        "bg": "#0E2A3D",
+        "fg": "#FFFFFF",
+        "ratio": 14.88,
+        "ratio_low": 14.88,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "White rounded desktop modal floating over a dark blue-black abstract light-streak background. Top header has 'My Profile' on the left and a dark 'X' close icon on the right. Below it sits a two-tab bar ('Edit profile' with a dark bottom underline rule; 'Assigned Dashboards and Group' without underline) above a full-width hairline divider. Center-aligned circular portrait avatar displays an overlapping dark-navy circular badge with a white pencil icon at bottom-right. Beneath the avatar is a 2-column, 3-row form grid with external labels above light cool-grey filled borderless inputs: Name ('Rajat test'), E-mail ('123@*****.com'), Phone Number ('0123456789'), Department ('Sales'), Job Title ('Senior SE'), Location ('Chennai'). Footer places a blue 'Reset password' text link on the left and a solid dark-navy rectangular 'Save' button on the right.",
+    "hierarchy": "Centered portrait avatar draws the eye first, followed by 'My Profile', the structured 2-column form grid, and the dark 'Save' button anchoring the bottom-right corner.",
+    "typography": "Neutral grotesque/humanist sans-serif with regular weights for tabs, labels, and field values; slightly larger title weight for 'My Profile'. Exact typeface unconfirmed.",
+    "iconography": "Minimal: thin 'X' close glyph and white pencil glyph inside the circular avatar badge.",
+    "materials": "Flat white modal card with borderless cool-grey filled input fields; subtle contrast between modal edge and dark blurred light-beam backdrop.",
+    "background": "Dark deep-navy and bright cobalt abstract light-beam gradient."
+  },
+  "interpretation": {
+    "aesthetic": "Clean, understated B2B/enterprise profile modal prioritizing clarity over decorative styling.",
+    "implementation_notes": [
+      "2-column CSS grid collapses to a single column below tablet breakpoints.",
+      "Masked email ('123@*****.com') implies a read-only or verified-identity field that should render a lock cue or explicit 'Change' trigger rather than looking identically editable.",
+      "Active tab should differentiate text weight/color in addition to the underline bar."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "A straightforward enterprise profile modal combining tabbed organization info, inline avatar editing, and a clean 2-column form.",
+    "what_makes_it_work": [
+      "Every input has a clear external label positioned directly above the field.",
+      "Centered avatar with overlapping pencil badge provides an obvious edit affordance without cluttering the form.",
+      "Single solid dark-navy 'Save' CTA establishes clear primary action priority.",
+      "Two-column layout keeps six profile fields compact without scrolling."
+    ],
+    "gaps_to_make_it_work": [
+      "No 'Cancel' or 'Discard' button sits beside 'Save'; 'Reset password' occupies the left footer slot where users often expect a cancel control.",
+      "Active tab ('Edit profile') and inactive tab ('Assigned Dashboards and Group') have near-identical dark ink and weight, relying only on a thin underline bar.",
+      "Masked E-mail value ('123@*****.com') sits inside the exact same input style as editable fields with no lock/read-only indicator, and raw QA-style strings ('Rajat test', '0123456789') weaken realism.",
+      "No focus ring, validation error, dirty/pristine button state, or dropdown chevrons for constrained fields like Department or Location."
+    ]
+  },
+  "components": [
+    {
+      "name": "Modal header & tab bar",
+      "role": "titles the dialog, offers close 'X', and switches between profile editing and dashboard/group assignments",
+      "states_shown": [
+        "active tab (Edit profile)",
+        "inactive tab"
+      ],
+      "connects_to": [
+        "Profile form grid"
+      ]
+    },
+    {
+      "name": "Avatar editor",
+      "role": "displays user portrait with circular pencil trigger to change photo",
+      "states_shown": [
+        "default (image loaded)"
+      ],
+      "connects_to": [
+        "Profile form grid"
+      ]
+    },
+    {
+      "name": "Profile form grid",
+      "role": "2x3 grid of labeled cool-grey filled text fields for identity and org metadata",
+      "states_shown": [
+        "filled"
+      ],
+      "connects_to": [
+        "Modal footer bar"
+      ]
+    },
+    {
+      "name": "Modal footer bar",
+      "role": "separates secondary security link ('Reset password') on the left from primary 'Save' button on the right",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Profile form grid"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "dark slate-navy accent for active tab underline, avatar edit badge, and Save CTA",
+      "light cool-grey borderless input fills on pure white card",
+      "4px-6px subtle corner radii on inputs and primary button",
+      "1px horizontal divider separating tabs from content"
+    ],
+    "links": [
+      "Dark slate-navy ties the active tab indicator, avatar edit badge, and 'Save' action into one cohesive control accent.",
+      "Top tab bar avoids needing a persistent left sidebar when settings only have two sections."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Accessible dialog with ARIA tablist/tabpanel for the two top tabs",
+      "2-column CSS grid for inputs with explicit <label htmlFor> pairings",
+      "Add read-only/disabled styling for masked email and dirty-state tracking to enable/disable Save"
+    ],
+    "risks": [
+      "Users may confuse masked E-mail for an editable input and attempt to overwrite asterisks",
+      "Lack of explicit Cancel button increases hesitation when editing multiple fields",
+      "Weak text contrast distinction between active and inactive tab labels"
+    ]
+  },
+  "pattern": {
+    "name": "Top-tabbed profile settings modal",
+    "use_when": [
+      "Account modals with only 2-3 settings sections where a full left sidebar would waste width",
+      "Enterprise user profiles combining editable personal info with read-only org assignments"
+    ],
+    "avoid_when": [
+      "Settings suites with 5+ categories (use a vertical split menu as in vixen-ui-018 and vixen-ui-098)"
+    ],
+    "must_preserve": [
+      "Visible external labels above every field",
+      "Clear distinction between editable and masked/read-only identity fields",
+      "Single dominant Save CTA paired with a clear cancel/discard path"
+    ],
+    "free_to_vary": [
+      "1-column vs 2-column field grid",
+      "avatar alignment (centered vs top-left)",
+      "primary dark/brand button color"
+    ],
+    "adaptation_examples": [
+      "Mobile viewport: stack inputs into a single column and pin Save/Cancel to a sticky bottom bar.",
+      "Self-service SaaS: replace masked email input with a read-only row plus 'Change email' action."
+    ],
+    "failure_modes": [
+      "Putting unrelated links (Reset password) in the Cancel slot without a Discard control",
+      "Styling active and inactive tabs in identical ink",
+      "Leaving QA placeholder text ('Rajat test', '0123456789') in presentation artifacts"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Profile editing purpose and org-metadata fields are immediately clear with a single Save action."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Orderly 2-column rhythm and clean whitespace, but flat input styling, weak tab differentiation, and raw test copy ('Rajat test') make execution feel unpolished."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "External labels and single Save CTA follow form conventions, but missing Cancel/Discard button, Reset password in the cancel slot, and ambiguous masked email input reduce correctness."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Main path to edit fields and click Save is clear, but active/inactive tabs barely differ in ink, focus/validation/dirty states are missing, and email editability is ambiguous."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Consistent radii, cool-grey input fills, label typography, and dark-navy accent role across header underline, avatar badge, and Save button."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Conventional enterprise modal layout with standard filled inputs and generic dark gradient presentation wallpaper."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 5.5:1; secondary text min n/a:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 67,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 67,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-018",
+      "relation": "dark-mode split-sidebar profile settings modal for comparison"
+    },
+    {
+      "id": "vixen-ui-098",
+      "relation": "multi-panel light-mode settings modal suite with sidebar navigation"
+    }
+  ],
+  "lessons": [
+    "Top tabs work well for 2-3 settings panes, but active and inactive tabs need both typographic/color contrast and an underline bar.",
+    "Never place masked identity fields inside identically styled editable inputs without a lock or read-only cue.",
+    "Pair a modal 'Save' button with an explicit 'Cancel' or 'Discard' control rather than relying solely on the top-right 'X'."
+  ],
+  "tags": [
+    "settings",
+    "profile",
+    "modal",
+    "form",
+    "tabs",
+    "enterprise",
+    "light"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Is the E-mail field intentionally read-only or masked for privacy?"
+  ]
+}

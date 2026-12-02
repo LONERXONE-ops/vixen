@@ -1,0 +1,355 @@
+{
+  "id": "vixen-ui-105",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Streetwear brand story bento: 6-cell 3x3 asymmetric grid with sneaker-styled 3D objects",
+  "category": "bento grid / landing page section",
+  "source_files": [
+    "batch-05/img-62"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/883972233114151512/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": "Nike Swoosh trademark motif integrated into all six 3D product renders (megaphone, coffee tumblers, headphones, briefcase, sneakers, backpack).",
+  "measured": {
+    "image_dimensions": "2097x2004",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E4E3E3",
+        "surface/tone (~42.7%, lum 0.769)"
+      ],
+      [
+        "#FFFEFF",
+        "surface/tone (~39.8%, lum 0.993)"
+      ],
+      [
+        "#262525",
+        "surface/tone (~1.6%, lum 0.019)"
+      ],
+      [
+        "#CAC7C5",
+        "surface/tone (~1.1%, lum 0.575)"
+      ],
+      [
+        "#B5ACA5",
+        "surface/tone (~0.5%, lum 0.422)"
+      ],
+      [
+        "#C74905",
+        "surface/tone (~0.5%, lum 0.17)"
+      ],
+      [
+        "#CE4F08",
+        "saturated accent (~2.2%, sat 0.96)"
+      ],
+      [
+        "#F26D0D",
+        "saturated accent (~0.9%, sat 0.95)"
+      ],
+      [
+        "#FA8F2F",
+        "saturated accent (~0.4%, sat 0.81)"
+      ],
+      [
+        "#B13406",
+        "saturated accent (~0.4%, sat 0.97)"
+      ]
+    ],
+    "color_roles": "Neutral cool-grey outer canvas and lighter alabaster-grey cards create an ultra-quiet monochrome stage so vibrant safety-orange accents on the custom 3D sneaker-styled objects carry 100% of the chromatic energy.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section headline 'Built for the Hustle.'",
+        "role": "primary",
+        "bg": "#E3E3E3",
+        "fg": "#1D1D1D",
+        "ratio": 13.22,
+        "ratio_low": 12.7,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Section intro subcopy",
+        "role": "secondary",
+        "bg": "#E3E3E3",
+        "fg": "#484848",
+        "ratio": 7.11,
+        "ratio_low": 6.15,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card heading 'Fuel Your Hustle'",
+        "role": "primary",
+        "bg": "#FFFEFF",
+        "fg": "#1D1A1B",
+        "ratio": 17.18,
+        "ratio_low": 16.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card body 'Stay energized...'",
+        "role": "secondary",
+        "bg": "#FFFEFE",
+        "fg": "#555253",
+        "ratio": 7.62,
+        "ratio_low": 6.52,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card heading 'Step Up Your Game'",
+        "role": "primary",
+        "bg": "#FFFEFF",
+        "fg": "#1D1B1C",
+        "ratio": 17,
+        "ratio_low": 16.32,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card body 'Walk the talk...'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#535152",
+        "ratio": 7.81,
+        "ratio_low": 6.49,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full landing section on a matte warm-grey ground. Top header pairs a left-aligned two-line display headline ('Built for the Hustle. Inspired by the Streets.') with a right-aligned three-line intro paragraph. Beneath sits a strict 3-column by 3-row (6-card) asymmetric bento grid with uniform gutters and radii: Col 1 rows 1-2 is a 1x2 tall tile ('Community Voice', megaphone at top, copy at bottom); Col 2-3 row 1 is a 2x1 wide tile ('Fuel Your Hustle', copy left, two coffee tumblers right); Col 2 row 2 ('Sound of the Streets', headphones) and Col 3 row 2 ('Work Meets Street', briefcase) are twin 1x1 squares; Col 1-2 row 3 is a 2x1 wide tile ('Step Up Your Game', copy left, pair of sneakers right); Col 3 row 3 is a 1x1 square ('Ready for Anywhere', backpack bottom-right).",
+    "hierarchy": "Section headline anchors top-left; inside the grid, the tall left megaphone tile and wide bottom sneakers tile act as primary visual anchors while the three 1x1 tiles provide rhythmic pacing.",
+    "typography": "Clean grotesque/neo-grotesque sans-serif in dark charcoal for titles and medium-grey for short 2-3 line body blurbs. Consistent 3-tier scale (section display, card heading, body copy). Typeface unconfirmed.",
+    "iconography": "None; relies exclusively on bespoke 3D product sculptures.",
+    "materials": "Flat soft off-white card surfaces on slightly darker matte grey ground; matte clay/rubber/mesh 3D shading on the sneaker-inspired objects with subtle floor shadows.",
+    "background": "Solid neutral warm-grey (#D4D3D4-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Editorial streetwear brand showcase using tactile 3D object design as the sole color carrier.",
+    "implementation_notes": [
+      "Canonical 3x3 CSS Grid template: `grid-template-columns: repeat(3, 1fr)` with explicit spans (`row-span-2`, `col-span-2`) producing zero orphan gaps.",
+      "Cards use `overflow: hidden` so oversized 3D renders (tumblers, headphones, briefcase, backpack) bleed cleanly past card edges, increasing perceived scale."
+    ],
+    "caveat": "Inference from static concept; Nike swoosh usage appears to be an unauthorized speculative brand exercise."
+  },
+  "concept_work": {
+    "essence": "Stripping the UI chrome down to two shades of neutral grey lets six cohesive orange-and-grey 3D sculptures turn a standard 3x3 bento grid into a museum-grade brand gallery.",
+    "what_makes_it_work": [
+      "Exemplary visual cohesion: all six 3D objects share identical sneaker-sole detailing, safety-orange accents, lighting direction, and matte finish.",
+      "Text-to-object placement adapts thoughtfully to each span shape (top-art/bottom-copy on 1x2, left-copy/right-art on 2x1, top-left copy/bottom-right bleed on 1x1).",
+      "Generous internal padding keeps copy clear of clipped 3D renders."
+    ],
+    "gaps_to_make_it_work": [
+      "Zero interactive affordances or navigation cues—no CTAs, arrows, or product links indicate whether cards open collections or are purely decorative.",
+      "Body copy size is small relative to the generous card canvas, leaving wide empty margins around short descriptions.",
+      "In 'Sound of the Streets', the orange headphone headband nearly touches the right card border awkwardly compared to intentional bottom bleeds elsewhere."
+    ]
+  },
+  "components": [
+    {
+      "name": "Asymmetric section header",
+      "role": "two-column display title and intro blurb",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "3x3 Bento feature grid"
+      ]
+    },
+    {
+      "name": "Tall 1x2 anchor tile",
+      "role": "brand story ('Community Voice') with vertical 3D object",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Wide 2x1 horizontal tile",
+      "role": "feature highlight ('Fuel Your Hustle', 'Step Up Your Game')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Compact 1x1 square tile",
+      "role": "supporting lifestyle pillar with corner-bleeding 3D asset",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "matte neutral-grey canvas",
+      "alabaster-grey card surface",
+      "uniform ~16px card radius and gutter",
+      "safety-orange 3D art accent (zero UI chrome color)",
+      "three-tier sans typography scale"
+    ],
+    "links": [
+      "Every 3D render repeats the exact same grey/orange/charcoal sneaker colorway, unifying six unrelated objects into one brand world.",
+      "Left-aligned text blocks across all six cards establish clean vertical reading rails despite varying cell spans."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Standard 3-column CSS Grid with `overflow: hidden` cards and responsive transparent PNG/WebP 3D renders",
+      "Absolute or flex-end positioning of 3D assets with negative bottom/right offsets for controlled bleed",
+      "Break to 2-column or 1-column stack below 900px while preserving text-first reading order"
+    ],
+    "risks": [
+      "Six high-resolution transparent 3D renders create heavy image payload if not compressed as AVIF/WebP",
+      "Bleed crops can collide with body copy on narrow tablet widths unless container queries adjust asset scale",
+      "Trademark infringement if Nike swoosh assets are shipped outside speculative concept work"
+    ]
+  },
+  "pattern": {
+    "name": "Monochrome-stage 3x3 asymmetric brand bento",
+    "use_when": [
+      "Consumer brand or hardware landing pages with bespoke product photography or 3D renders that carry the color identity"
+    ],
+    "avoid_when": [
+      "Commerce sections where shoppers expect prices, variant swatches, and direct add-to-cart controls"
+    ],
+    "must_preserve": [
+      "Muted neutral surfaces so product art supplies the sole accent color",
+      "Consistent lighting and colorway across every cell's visual asset",
+      "Short 2-3 line copy cap per tile to protect whitespace"
+    ],
+    "free_to_vary": [
+      "accent hue inside artwork",
+      "presence of subtle card-level arrow links",
+      "canvas darkness (light grey vs dark charcoal)"
+    ],
+    "adaptation_examples": [
+      "Audio gear brand: monochrome slate tiles showcasing matte black/yellow headphones, speakers, cables, and cases.",
+      "Coffee roaster story section: warm cream tiles with terracotta-accented grinder, mug, beans, and espresso tools."
+    ],
+    "failure_modes": [
+      "Mixing inconsistent stock 3D styles that break the monochrome stage",
+      "Adding colored card backgrounds that compete with colorful product art",
+      "Omitting any CTA across an entire product-marketing section"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Instantly communicates a cohesive streetwear lifestyle brand story, though it lacks a conversion CTA."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 5,
+        "weight": 20,
+        "points": 20,
+        "evidence": [
+          "Exemplary art direction, balanced 3x3 cell-span rhythm, uniform gutters/radii, and restrained neutral palette letting orange 3D renders shine."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean landing-section bento geometry and copy hierarchy, missing only interactive/CTA cues expected on a shoppable brand page."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Highly scannable content order, but no links, buttons, or hover/interactive states are shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Typography, radii, gutters, lighting, and 3D colorway are unified across all six cells without a single outlier."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Reimagining everyday lifestyle gear (megaphone, coffee cups, briefcase) with sneaker-sole architecture gives a classic bento grid a memorable visual hook."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 12.7:1; secondary text min 6.15:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 85,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 85,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-106",
+      "relation": "identical 6-cell 3x3 asymmetric bento topology (1x2, 2x1, 1x1, 1x1, 2x1, 1x1)"
+    },
+    {
+      "id": "vixen-ui-113",
+      "relation": "identical 6-cell 3x3 asymmetric bento topology with 3D illustrations"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "art-led bento where visual assets define the sole accent color"
+    }
+  ],
+  "lessons": [
+    "When bespoke 3D product art carries strong color, keeping the entire bento UI neutral grey maximizes polish and focus.",
+    "The 6-card 3x3 asymmetric layout (1x2 + 2x1 + 1x1 + 1x1 + 2x1 + 1x1) balances tall, wide, and square imagery effortlessly—but needs explicit CTAs if used on a conversion page.",
+    "Intentional edge-bleed cropping (`overflow: hidden`) makes small 1x1 bento tiles feel spacious rather than cramped."
+  ],
+  "tags": [
+    "bento",
+    "3x3-grid",
+    "streetwear",
+    "3d-art",
+    "landing-section",
+    "monochrome-ui",
+    "orange-accent"
+  ],
+  "open_questions": [
+    "Creator confirmation and whether this is an unofficial Nike conceptual piece?"
+  ]
+}

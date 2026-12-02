@@ -1,0 +1,388 @@
+{
+  "id": "vixen-ui-059",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Finora / Cedar Finance UI kit: warm cream & forest-green 5-screen banking flow",
+  "category": "mobile fintech / banking suite",
+  "source_files": [
+    "batch-05/img-13"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1089308228660096464/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Kit title 'Finora Finance Mobile APP UI Kits' and Figma icon on canvas; virtual card displays 'CEDAR'; no creator handle visible.",
+  "contains_third_party_content": "Figma logo; portrait avatars and merchant thumbnail imagery.",
+  "measured": {
+    "image_dimensions": "1000x1368",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#DBCBAA",
+        "surface/tone (~20.9%, lum 0.607)"
+      ],
+      [
+        "#FAF5EB",
+        "surface/tone (~22.3%, lum 0.917)"
+      ],
+      [
+        "#E9E4D6",
+        "surface/tone (~20.7%, lum 0.775)"
+      ],
+      [
+        "#17372B",
+        "surface/tone (~11.2%, lum 0.031)"
+      ],
+      [
+        "#050503",
+        "surface/tone (~2.8%, lum 0.002)"
+      ],
+      [
+        "#B8B9A8",
+        "surface/tone (~1.8%, lum 0.477)"
+      ],
+      [
+        "#164636",
+        "saturated accent (~6%, sat 0.68)"
+      ],
+      [
+        "#E7B34F",
+        "saturated accent (~1.5%, sat 0.66)"
+      ],
+      [
+        "#2A664D",
+        "saturated accent (~0.3%, sat 0.59)"
+      ]
+    ],
+    "color_roles": "Warm parchment-cream primary surface paired with deep forest-green hero/dark screens and warm ochre-gold primary CTAs and active highlights; sage green and terracotta support spending chart categories.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Hero balance '$12,480.75' on forest-green card",
+        "role": "primary",
+        "bg": "#154637",
+        "fg": "#FFFFFF",
+        "ratio": 10.64,
+        "ratio_low": 10.64,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button '+ Top up' (dark text on gold)",
+        "role": "primary",
+        "bg": "#E9B553",
+        "fg": "#000000",
+        "ratio": 11.22,
+        "ratio_low": 11.22,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Secondary button 'Send' on dark green",
+        "role": "primary",
+        "bg": "#174534",
+        "fg": "#FFFFFF",
+        "ratio": 10.83,
+        "ratio_low": 10.83,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Section label 'THIS MONTH · SPENDING'",
+        "role": "secondary",
+        "bg": "#F9F6EB",
+        "fg": "#87887C",
+        "ratio": 3.31,
+        "ratio_low": 2.92,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Transaction title 'Verde Market'",
+        "role": "primary",
+        "bg": "#F7F4EA",
+        "fg": "#020000",
+        "ratio": 19.02,
+        "ratio_low": 18.16,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction subtitle 'Groceries · Today, 3:42 PM'",
+        "role": "secondary",
+        "bg": "#F8F5EA",
+        "fg": "#908F83",
+        "ratio": 2.99,
+        "ratio_low": 2.64,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two-part UI kit showcase: upper warm-stone panel presents 'Finora Finance Mobile APP UI Kits' ('Auto Layout', 'Fully Editable', '390 x 844', Figma logo) beside three overlapping iPhones (Insights, Home centered, My Cards). Lower sand panel shows all five full screens side-by-side: (1) Home (cream): avatar 'WELCOME BACK Amara Reyes', bell icon; deep forest-green balance card ('$12,480.75', '+2.4% this week' gold pill, '•••• 4921 · Main account USD', gold '+ Top up' and dark-green 'Send' buttons); 4-icon quick row ('Send', 'Request', gold-highlighted 'Pay', 'Top Up'); 'THIS MONTH · SPENDING $2,140.60' ('16% less') with 7-day bar chart (Fri highlighted gold, 'Friday was your highest day · vs $2,560 in May'); 'Recent activity' ('Verde Market -$64.20', 'Nimbus Music -$9.99'); labeled bottom bar ('Home', 'Cards', dark-green center 'Scan' FAB, 'Insights', 'Profile'). (2) My Cards (dark forest-green): 'Virtual | Physical' segmented pill, 'CEDAR' card ('•••• 4921', 'AMARA REYES', '08/29'), 4 card controls ('Freeze', 'Limits', 'PIN', 'Details'), '$1,840.00 of $3,000 limit' bar, 'Recent on this card'. (3) Insights (cream): donut chart ('$2,140 spent'), dark-green 'SMART TIP' italic serif callout, stacked horizontal bar and 'By category' rows with counts, amounts, and shares. (4) Send money ('Step 1 of 2', cream): recipient card ('Noah Bennett', 'Change'), recent avatars, editable '$240.00', preset pills ('$50', '$100', '$200' active dark-green, 'Max'), '+ Add a note · Rent, June', numeric keypad, gold 'Review transfer →' CTA. (5) Transaction detail (dark forest-green): 'Verde Market -$64.20', 'Completed' badge, 3-step timeline ('Authorized' → 'Processing' → 'Completed'), 'Split/Receipt/Report' actions, itemized receipt ('Network fee FREE $0.00', 'Reference CDR-8842190', merchant location).",
+    "hierarchy": "On Home: balance card dominates, followed by quick actions, monthly spending trend, and recent activity. Across flows: numeric totals and primary ochre-gold CTAs consistently anchor each screen.",
+    "typography": "Clean modern sans-serif paired with uppercase micro-labels and an editorial italic serif specifically for the 'SMART TIP' insight narrative. Typeface unconfirmed.",
+    "iconography": "Consistent fine-stroke outline icons across action tiles, card controls, and bottom nav, plus circular merchant thumbnails.",
+    "materials": "Flat warm cream cards with delicate borders, deep matte forest-green containers with subtle tonal sheen, and soft amber-gold pills.",
+    "background": "Split showcase backdrop: warm stone gradient above, flat muted sand below."
+  },
+  "interpretation": {
+    "aesthetic": "Editorial organic-luxury banking aesthetic—warm parchment, botanical forest green, and brass-gold—intentionally diverging from generic electric-blue fintech.",
+    "implementation_notes": [
+      "Light (Home/Insights/Send) and dark (My Cards/Transaction) screens share the exact same color variables in inverted foreground/background pairs.",
+      "Settlement timeline uses a 3-node flexbox stepper with check icons and timestamps."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "An end-to-end 5-screen consumer banking system using warm editorial color polarity—cream for daily navigation and deep forest green for cards and receipts—with strong transactional transparency.",
+    "what_makes_it_work": [
+      "Every core financial workflow is thought through to detail: 'Step 1 of 2' transfer progress, 'Network fee FREE $0.00', 3-step settlement status, and monthly card limit tracking.",
+      "Editorial italic serif in the 'SMART TIP' card turns dry analytics into a human insight moment.",
+      "Consistent realistic data carries seamlessly across screens ('$2,140.60' spending matches Home and Insights; 'Verde Market -$64.20' matches Home and Transaction detail; '•••• 4921' matches Home, Cards, and Receipt)."
+    ],
+    "gaps_to_make_it_work": [
+      "Home duplicates 'Top up' and 'Send' both inside the hero balance card and immediately below in the 4-icon quick-action strip.",
+      "Showcase title says 'Finora Finance' while the virtual card and reference ID ('CDR-8842190') belong to 'CEDAR'.",
+      "Bottom nav switches polarity between cream (Home/Insights) and dark forest green (My Cards), which could feel inconsistent during tab switching.",
+      "Warm-grey secondary captions on cream ('THIS MONTH · SPENDING', 'Groceries · Today, 3:42 PM') measure ~2.64-2.99:1 and should be darkened slightly for WCAG readability."
+    ]
+  },
+  "components": [
+    {
+      "name": "Forest-green balance card",
+      "role": "displays primary account balance, weekly delta, and inline actions",
+      "states_shown": [
+        "default with USD badge"
+      ],
+      "connects_to": [
+        "Quick action row",
+        "My Cards"
+      ]
+    },
+    {
+      "name": "Weekly spending bar widget",
+      "role": "highlights peak spending day vs prior month",
+      "states_shown": [
+        "Friday peak highlighted in gold"
+      ],
+      "connects_to": [
+        "Insights screen"
+      ]
+    },
+    {
+      "name": "Card management panel",
+      "role": "toggles Virtual/Physical cards and card security controls",
+      "states_shown": [
+        "Virtual active",
+        "61% of monthly limit bar"
+      ],
+      "connects_to": [
+        "Recent on this card"
+      ]
+    },
+    {
+      "name": "Transfer composer",
+      "role": "recipient selection, preset amounts, note, and custom keypad",
+      "states_shown": [
+        "Step 1 of 2",
+        "$200 preset selected"
+      ],
+      "connects_to": [
+        "Review transfer CTA"
+      ]
+    },
+    {
+      "name": "Transaction settlement receipt",
+      "role": "verifies payment status, fees, reference ID, and dispute actions",
+      "states_shown": [
+        "Completed (3/3 steps checked)"
+      ],
+      "connects_to": [
+        "Split / Receipt / Report actions"
+      ]
+    },
+    {
+      "name": "Labeled bottom bar with Scan FAB",
+      "role": "top-level navigation across 4 tabs plus QR scan",
+      "states_shown": [
+        "Home active",
+        "Cards active",
+        "Insights active"
+      ],
+      "connects_to": [
+        "Home",
+        "My Cards",
+        "Insights",
+        "Profile"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "warm parchment cream",
+      "deep forest green",
+      "ochre-gold primary CTA",
+      "editorial italic serif insight voice",
+      "pill-shaped status chips",
+      "labeled 4-tab + center FAB bar"
+    ],
+    "links": [
+      "Cross-screen data integrity links 'Verde Market -$64.20', '$2,140.60' monthly spend, and card '•••• 4921' across Home, Cards, Insights, and Receipt.",
+      "Ochre-gold consistently designates the single highest-priority CTA or focal bar on every screen."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Shared semantic theme tokens supporting both cream light screens and forest-green dark screens",
+      "Custom numeric keypad component synchronized with preset amount chips and balance validation",
+      "Modular SVG donut/bar charts and 3-stage settlement stepper component"
+    ],
+    "risks": [
+      "Duplicated Send/Top Up triggers on Home waste prime above-the-fold real estate",
+      "Dark text on ochre-gold needs verification at smaller badge sizes (e.g., '2.4% this week')",
+      "Switching light/dark bottom bar polarity between tabs can feel abrupt during transitions"
+    ]
+  },
+  "pattern": {
+    "name": "Editorial warm-palette consumer banking suite",
+    "use_when": [
+      "A consumer banking or wealth app wants warmth, calm trust, and strong cross-screen continuity across home, cards, insights, transfers, and receipts"
+    ],
+    "avoid_when": [
+      "High-frequency trading or dense institutional tools require ultra-compact tabular layouts"
+    ],
+    "must_preserve": [
+      "Cross-screen numeric and entity consistency (balances, card last-4, recent merchants)",
+      "Explicit transfer step counter, fee disclosure, and 3-stage settlement receipt",
+      "One consistent primary CTA accent (gold) across light and dark surfaces"
+    ],
+    "free_to_vary": [
+      "Specific warm base and deep jewel-tone pair",
+      "Whether card/receipt screens stay light or invert to dark",
+      "Serif vs sans treatment for narrative insight tips"
+    ],
+    "adaptation_examples": [
+      "Private wealth or sustainable neobank using warm alabaster, deep navy, and copper accent.",
+      "Family budgeting app adopting the Smart Tip serif callout and 3-step payment settlement timeline."
+    ],
+    "failure_modes": [
+      "Repeating the same quick actions (Send/Top up) in two stacked rows",
+      "Leaving mismatched brand names ('Finora' vs 'CEDAR') across kit screens"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 5,
+        "weight": 15,
+        "points": 15,
+        "evidence": [
+          "End-to-end 5-screen consumer banking flow is immediately clear, with realistic cross-screen data and every module serving a concrete user job."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 5,
+        "weight": 20,
+        "points": 20,
+        "evidence": [
+          "Cohesive warm cream, deep forest-green, and ochre-gold palette with refined typographic hierarchy, balanced whitespace, and an editorial serif insight callout."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong banking rigor (step counter, fee disclosure, 3-step settlement timeline, card limit bar, matching cross-screen totals); minor ding for duplicating Send/Top up on Home and mixing 'Finora' with 'CEDAR'."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 5,
+        "weight": 15,
+        "points": 15,
+        "evidence": [
+          "Clear affordances and rich states shown across all 5 screens: labeled active tabs, Virtual/Physical toggle, active preset chip, keypad entry, card controls, and 3-stage settlement confirmation."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform spacing, radii, icons, and warm palette tokens unify all 5 screens; slight inconsistency in product name ('Finora' vs 'CEDAR') and light/dark bottom bar switching."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Distinctive warm-editorial banking direction with italic serif insight tips and dual cream/forest-green screen polarity that enhances clarity rather than harming it."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 10.64:1; secondary text min 2.64:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 88,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 88,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-066",
+      "relation": "green multi-screen personal finance suite (also named Finora)"
+    },
+    {
+      "id": "vixen-ui-058",
+      "relation": "consumer banking home & analytics"
+    },
+    {
+      "id": "vixen-ui-063",
+      "relation": "forest-green & lime banking palette"
+    }
+  ],
+  "lessons": [
+    "Keep sample numbers, card suffixes, and merchant rows consistent across every screen of a concept kit—it multiplies perceived product rigor.",
+    "Never duplicate the same primary actions (Send, Top up) inside a hero card and again in the quick-action row immediately below it.",
+    "Transparent transfer cues ('Step 1 of 2', 'FREE $0.00', 3-step settlement timeline) elevate fintech usability."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "banking",
+    "ui-kit",
+    "warm-palette",
+    "forest-green",
+    "transfers",
+    "receipt"
+  ],
+  "open_questions": [
+    "Creator confirmation and original Figma kit source?",
+    "Is the product intended to be branded Finora or Cedar?"
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "id": "vixen-ui-062",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Cobalt wallet UI kit: 12-screen light flow plus dark-mode parity showcase",
+  "category": "mobile fintech / wallet ui kit",
+  "source_files": [
+    "batch-05/img-16"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1132022056371456233/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "No creator or product logo visible; marketing pills read 'And More...' and 'Light and dark mode avaible'.",
+  "contains_third_party_content": "PayPal logo, Citi Bank Visa Card mention, illustrated user avatars.",
+  "measured": {
+    "image_dimensions": "2112x5000",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E4ECF9",
+        "surface/tone (~72.9%, lum 0.833)"
+      ],
+      [
+        "#1D1E25",
+        "surface/tone (~6.4%, lum 0.013)"
+      ],
+      [
+        "#4363FF",
+        "surface/tone (~5.3%, lum 0.174)"
+      ],
+      [
+        "#40BCFC",
+        "surface/tone (~1.9%, lum 0.442)"
+      ],
+      [
+        "#2E4EE7",
+        "surface/tone (~1.8%, lum 0.118)"
+      ],
+      [
+        "#898E95",
+        "surface/tone (~1.8%, lum 0.268)"
+      ],
+      [
+        "#4666FF",
+        "saturated accent (~9.6%, sat 0.73)"
+      ],
+      [
+        "#40BCFC",
+        "saturated accent (~2.7%, sat 0.74)"
+      ],
+      [
+        "#6E8CF9",
+        "saturated accent (~0.8%, sat 0.56)"
+      ],
+      [
+        "#2D4AD2",
+        "saturated accent (~0.6%, sat 0.79)"
+      ]
+    ],
+    "color_roles": "Pure white light screens (and dark slate-charcoal dark-mode previews) accented by vivid cobalt blue for primary CTAs and hero cards, paired with bright sky-cyan for secondary cards, floating '+' FAB, and success-screen CTA.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Home card balance '$ 1,200.82' on cobalt card",
+        "role": "primary",
+        "bg": "#4767FF",
+        "fg": "#FFFFFF",
+        "ratio": 4.52,
+        "ratio_low": 4.52,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Statistic caption 'Total Balance'",
+        "role": "secondary",
+        "bg": "#FBFCFF",
+        "fg": "#8F939F",
+        "ratio": 2.99,
+        "ratio_low": 2.99,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Statistic figure '$12,549.00'",
+        "role": "primary",
+        "bg": "#FBFCFF",
+        "fg": "#0E1446",
+        "ratio": 16.98,
+        "ratio_low": 16.98,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Profile phone '+62 8123456789'",
+        "role": "secondary",
+        "bg": "#FBFCFF",
+        "fg": "#8F939F",
+        "ratio": 2.99,
+        "ratio_low": 2.99,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Transfer CTA 'Continue' (white on cobalt)",
+        "role": "primary",
+        "bg": "#4162FF",
+        "fg": "#FFFFFF",
+        "ratio": 4.75,
+        "ratio_low": 4.75,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Success CTA 'Back to home' (white on sky-cyan)",
+        "role": "primary",
+        "bg": "#40BCFC",
+        "fg": "#FFFFFF",
+        "ratio": 2.14,
+        "ratio_low": 2.14,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Tall vertical UI-kit catalog on pale ice-blue background displaying 12 light-mode screens in a 4x3 grid, followed by a cobalt 'And More...' button, grey 'Light and dark mode avaible' pill, and 5 cropped dark-mode screens at the bottom (Wallet, Statistic, Home, Profile, Scan Qr Code). Row 1: (1) Home—'Good Morning Arya Wijaya', cobalt virtual card ('$ 1,200.82', '2600', '11/24'), 'Featured' 4 actions ('Transfer', 'Request', 'Top Up', 'Bill'), 'Last activity' ('Paypal Income +Rp. 500K'), icon-only bottom nav with floating cyan '+' FAB; (2) Statistic—'Total Balance $12,549.00', 'D W M Y' toggle ('M' active), grouped cobalt/cyan bar chart, '$5,440 Income' / '$2,209 Outcome', 'Make Finance More Efficient' card + donut ('Outcome' / 'Icome'); (3) Wallet—card, 'Withdraw' row, 'Total Spending' donut; (4) Profile—avatar, 'Arya Wijaya', '+62 8123456789', 6 settings rows. Row 2: (5) Select Card—3 identically numbered '$ 1,200.82' cards in cobalt, cyan, and periwinkle; (6) Transfer—phone input, 'Recent Payees', '$275.00' with preset pills, message, 'Continue'; (7) Request—large QR code ('Show this barcode at the store'), 'Request to Contact'; (8) Confirm Transfer—recipient 'Arya Wijaya', cyan '$275.00' pill, 'Message: For your mother father eating eating', cobalt 'Transfer' CTA. Row 3: (9) Bill Pay—'$20.00' unpaid bill + 'Pay Now', 4 bill categories ('Electricity' active), 3 'Last activity' rows; (10) Confirm Card—'Scan completed, now verify your data', cyan card preview ('Balance $0', 'Arya Wijaya'), form fields ('Cardholder Name Bianca Cooper', 16-digit card number, '11/24', '531'), 'Continue'; (11) Pay to—Electricity, 'Citi Bank Visa Card', 'Enter Token QCU12GH3', '$275.00', 'Pay Bill'; (12) Transfer Success—cobalt geometric art screen, 'Transfer Success', 'You Have Successfully top up the wallet', sky-cyan 'Back to home' pill.",
+    "hierarchy": "Screen title and primary blue card or numeric amount sit at top, supporting lists/forms in the center, and full-width cobalt or cyan rounded CTA pills at bottom.",
+    "typography": "Standard geometric sans-serif with clean size progression; multiple spelling and grammar defects across copy. Typeface unconfirmed.",
+    "iconography": "Flat filled and duotone blue/cyan icons on pale rounded tiles, cartoon avatar illustrations, and unlabeled bottom-bar glyphs.",
+    "materials": "Flat crisp white cards with subtle shadow/tints, saturated cobalt and sky-cyan gradients on cards and success graphic, and dark charcoal surfaces in the dark-mode preview.",
+    "background": "Soft ice-blue showcase canvas."
+  },
+  "interpretation": {
+    "aesthetic": "Commercial multi-screen fintech UI kit template designed for broad wallet coverage and light/dark theming.",
+    "implementation_notes": [
+      "12-screen architecture maps cleanly onto a tabbed mobile shell (Home, Statistic, Wallet, Profile) plus modal stack flows (Transfer, Request, Bill Pay, Card Scan).",
+      "Dark mode swaps white surfaces to near-black while keeping cobalt and sky-cyan accents unchanged."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Maps out a complete 12-screen digital wallet ecosystem with dark-mode parity, but suffers from severe copy contradictions, low-contrast sky-cyan buttons, and careless placeholder data.",
+    "what_makes_it_work": [
+      "Broad end-to-end flow coverage: card selection, P2P transfer with presets, QR payment request, bill-pay token entry, card verification, and dark-mode parity.",
+      "Consistent visual grammar (cobalt primary buttons, uniform card radii, clear form spacing) ties 17 shown screens together."
+    ],
+    "gaps_to_make_it_work": [
+      "Contradictory confirmation content: 'Transfer Success' body reads 'You Have Successfully top up the wallet', and 'Confirm Card' displays 'Arya Wijaya' on the card preview while the verification form below reads 'Cardholder Name: Bianca Cooper'.",
+      "White text on bright sky-cyan ('Back to home' CTA and '$275.00' pill) produces low contrast.",
+      "Mixed currencies and sloppy placeholder copy: USD '$ 1,200.82' card alongside '+Rp. 500K' PayPal income, 'For your mother father eating eating', 'Icome', 'avaible', 'barcode' for a QR code, and 3 identical cards in Select Card.",
+      "Bottom tab bar uses unlabeled small icons with subtle active distinction."
+    ]
+  },
+  "components": [
+    {
+      "name": "Virtual card stack",
+      "role": "displays account card balance, masked number, and expiry",
+      "states_shown": [
+        "cobalt",
+        "sky-cyan",
+        "periwinkle",
+        "dark-mode"
+      ],
+      "connects_to": [
+        "Select Card",
+        "Wallet"
+      ]
+    },
+    {
+      "name": "Transfer & confirmation flow",
+      "role": "select payee, enter amount/presets, review, and submit transfer",
+      "states_shown": [
+        "input form",
+        "confirm screen",
+        "success screen"
+      ],
+      "connects_to": [
+        "Select Card",
+        "Transfer Success"
+      ]
+    },
+    {
+      "name": "QR payment request screen",
+      "role": "displays scannable user QR code and contact shortcuts",
+      "states_shown": [
+        "default QR display"
+      ],
+      "connects_to": [
+        "Scan Qr Code (dark preview)"
+      ]
+    },
+    {
+      "name": "Bill pay & token entry flow",
+      "role": "pays recurring utilities via saved bank card and meter token",
+      "states_shown": [
+        "unpaid banner",
+        "Electricity category active",
+        "Pay to form"
+      ],
+      "connects_to": [
+        "Last activity"
+      ]
+    },
+    {
+      "name": "Card scan verification form",
+      "role": "verifies OCR-scanned cardholder name, number, expiry, and CVV",
+      "states_shown": [
+        "populated fields"
+      ],
+      "connects_to": [
+        "Continue CTA"
+      ]
+    },
+    {
+      "name": "Icon-only bottom bar with '+' FAB",
+      "role": "switches between 4 main tabs plus quick action",
+      "states_shown": [
+        "Home active",
+        "Statistic active",
+        "Wallet active",
+        "Profile active",
+        "dark mode"
+      ],
+      "connects_to": [
+        "Home",
+        "Statistic",
+        "Wallet",
+        "Profile"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "cobalt blue primary CTA",
+      "sky-cyan secondary accent",
+      "pill-shaped full-width buttons",
+      "pale blue-tinted icon tiles",
+      "light and dark surface polarity"
+    ],
+    "links": [
+      "All 4 core tabs share the bottom bar with elevated cyan '+' button across both light and dark modes.",
+      "Linear task flows (Transfer -> Confirm -> Success; Bill Pay -> Pay to) share the same top back-arrow header and bottom pill CTA placement."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Semantic light/dark theme tokens replacing sky-cyan+white buttons with accessible dark-on-cyan or darker cobalt pairs",
+      "Unified currency and state store so card previews and verification forms bind to the same data model",
+      "Add text labels to the 4 bottom navigation tabs"
+    ],
+    "risks": [
+      "White text on sky-cyan ('Back to home') fails WCAG contrast thresholds",
+      "Contradictory confirmation copy ('Transfer Success' vs 'top up the wallet') and mismatched cardholder names cause user panic in real fintech apps",
+      "Unlabeled bottom navigation reduces discoverability for non-expert users"
+    ]
+  },
+  "pattern": {
+    "name": "Full-lifecycle mobile wallet kit with light/dark parity",
+    "use_when": [
+      "Scaffolding a consumer e-wallet covering P2P transfers, QR payments, utility bill pay, and card onboarding"
+    ],
+    "avoid_when": [
+      "Shipping directly from template copy without domain QA and contrast auditing"
+    ],
+    "must_preserve": [
+      "Consistent header back-navigation and bottom-anchored full-width CTA across multi-step flows",
+      "Preset amount pills on transfer screens and explicit card-verification review after scanning",
+      "Light and dark surface parity across all core tabs"
+    ],
+    "free_to_vary": [
+      "Brand primary blue vs warmer or darker fintech palettes",
+      "Avatar style (photographic vs illustrated)",
+      "Whether bottom FAB triggers transfer, scan, or quick menu"
+    ],
+    "adaptation_examples": [
+      "Regional mobile money app supporting prepaid electricity token payments and QR merchant checkout.",
+      "Neobank onboarding kit binding OCR card scan output directly to the confirmation form preview."
+    ],
+    "failure_modes": [
+      "Using white labels on bright cyan buttons",
+      "Leaving contradictory copy between headlines, previews, and form inputs on financial confirmation screens",
+      "Mixing currencies ('$' and 'Rp.') on the same home screen"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Comprehensive 12-screen digital wallet kit covering home, stats, wallet, transfer, QR request, bill pay, card scan, and dark mode."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean cobalt/white grid and solid dark-mode parity, but visually conventional and weakened by low-contrast sky-cyan buttons."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Severe financial correctness flaws: 'Transfer Success' says 'top up the wallet', 'Confirm Card' shows 'Arya Wijaya' on card vs 'Bianca Cooper' in form, Home mixes '$' and 'Rp.', 'barcode' labels a QR code, and typos ('Icome', 'avaible') appear throughout."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Multi-step flows (presets, QR, token entry, review, success, dark mode) are mapped out, but icon-only bottom nav and contradictory confirmation screens undermine trust."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Layout grid, radii, and light/dark tokens hold across 17 screens, while currency symbols, balances, and voice break down."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Familiar cobalt-blue mobile wallet UI kit pattern with standard component treatments."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.14:1; secondary text min 2.99:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 53,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": false,
+        "detail": [
+          "Success CTA 'Back to home' (white on sky-cyan): 2.14-2.14:1"
+        ]
+      },
+      {
+        "code": "CF3",
+        "description": "Core financial confirmation content contradicts itself across visible screens",
+        "borderline": false,
+        "detail": [
+          "Confirm Card preview shows cardholder 'Arya Wijaya' while the verification form below reads 'Bianca Cooper'",
+          "Transfer Success headline says 'Transfer Success' while body copy reads 'You Have Successfully top up the wallet'"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 53,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-059",
+      "relation": "multi-screen mobile banking kit with strong cross-screen consistency"
+    },
+    {
+      "id": "vixen-ui-066",
+      "relation": "8-screen consumer finance suite"
+    }
+  ],
+  "lessons": [
+    "Never let confirmation screens contradict themselves—bind card previews and verification forms to a single source of truth.",
+    "Avoid white text on bright sky-cyan buttons; use dark ink on cyan or reserve white text for deep cobalt.",
+    "Proofread every status string, currency symbol, and chart legend before showcasing a fintech UI kit."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "wallet",
+    "ui-kit",
+    "light-dark",
+    "qr-pay",
+    "bill-pay",
+    "icon-only-nav"
+  ],
+  "open_questions": [
+    "Creator confirmation and original UI kit source?",
+    "Which regional currency (USD or IDR) is the primary target market?"
+  ]
+}

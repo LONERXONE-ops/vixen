@@ -1,0 +1,346 @@
+{
+  "id": "vixen-ui-103",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Compact onboarding checklist popover and minimized remaining-step launcher pill",
+  "category": "onboarding / widget",
+  "source_files": [
+    "batch-05/img-60"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1094796990706770571/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": "Rocket emoji.",
+  "measured": {
+    "image_dimensions": "1200x1200",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#D0DACF",
+        "surface/tone (~59.9%, lum 0.681)"
+      ],
+      [
+        "#FEFEFE",
+        "surface/tone (~37.1%, lum 0.995)"
+      ],
+      [
+        "#75B29B",
+        "surface/tone (~0.6%, lum 0.38)"
+      ],
+      [
+        "#282828",
+        "surface/tone (~0.4%, lum 0.021)"
+      ],
+      [
+        "#767676",
+        "surface/tone (~0.3%, lum 0.181)"
+      ],
+      [
+        "#E8E9E7",
+        "surface/tone (~0.2%, lum 0.814)"
+      ]
+    ],
+    "color_roles": "Pure white floating cards on a soft sage-green canvas; muted sage-teal drives the progress fill, completed checkmark circle, active step-2 ring, and minimized remaining-count badge ('3'), keeping chrome calm and non-intrusive.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Popover title 'Hey, Let's Start Now!'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#1A1A1A",
+        "ratio": 17.17,
+        "ratio_low": 16.32,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Progress label '25%'",
+        "role": "secondary",
+        "bg": "#FDFDFD",
+        "fg": "#656565",
+        "ratio": 5.71,
+        "ratio_low": 5.23,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active step 'Create Resource'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#161616",
+        "ratio": 17.9,
+        "ratio_low": 16.77,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Upcoming step 'Create Service'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#676767",
+        "ratio": 5.61,
+        "ratio_low": 5.23,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Launcher pill 'Let's Start'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#181818",
+        "ratio": 17.57,
+        "ratio_low": 16.63,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Remaining badge '3'",
+        "role": "primary",
+        "bg": "#74B29B",
+        "fg": "#FFFFFF",
+        "ratio": 2.44,
+        "ratio_low": 2.44,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two stacked floating white rounded widgets presented on a solid pale sage-green background. Top widget is an expanded onboarding checklist popover: header pairs bold dark 'Hey, Let's Start Now!' on the left with a grey 'X' close/minimize icon on the right; beneath sits a progress row with a rocket emoji, rounded light-grey progress track filled ~25% in sage-green, and '25%' text on the right; below are four numbered checklist rows: (1) solid sage-green circle with white checkmark + dark 'Set Up Company' (no chevron), (2) sage-green outlined circle with '2' + dark 'Create Resource' + right chevron '>', (3) faint light-grey circle with '3' + medium-grey 'Create Service' + right chevron '>', and (4) faint light-grey circle with '4' + medium-grey 'Link Service with Resource' (no chevron). Beneath the expanded card sits its collapsed floating launcher pill reading bold 'Let's Start' beside a solid sage-green circular badge displaying white '3'.",
+    "hierarchy": "Expanded title and green progress bar orient completion status immediately; the green-ringed '2' + dark text + chevron guides the eye to 'Create Resource', while the collapsed 'Let's Start [3]' pill below clearly demonstrates the minimized state.",
+    "typography": "Clean geometric/humanist sans-serif with bold titles, regular dark ink for completed/current steps, and medium-grey ink for future steps. Exact typeface unconfirmed.",
+    "iconography": "Rocket emoji, white checkmark inside sage circle, numbered circular step badges (2, 3, 4), subtle right chevrons ('>'), and 'X' close/minimize glyph.",
+    "materials": "Softly elevated pure-white cards with generous rounded corners and subtle diffused drop shadows over a matte sage backdrop.",
+    "background": "Solid muted sage-green presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Friendly, unobtrusive in-app onboarding widget that sits gently in a corner without blocking the main workspace.",
+    "implementation_notes": [
+      "Darken the sage-green badge fill slightly so white numerals ('3') and checkmarks clear >=4.5:1 contrast comfortably.",
+      "Add a lock icon or brief tooltip on step 4 ('Link Service with Resource') to explain why it has no chevron yet.",
+      "Subtly recede completed step 1 text (muted ink or light strikethrough) so the active next step ('Create Resource') clearly leads the list.",
+      "Clarify whether 'X' minimizes to the 'Let's Start [3]' pill vs permanently dismissing onboarding."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Show both the expanded progressive checklist and its minimized remaining-count launcher pill so users can weave setup steps naturally into exploring the app.",
+    "what_makes_it_work": [
+      "Explicitly designs both expanded and collapsed widget states, pairing the checklist with a compact 'Let's Start [3]' launcher badge.",
+      "Four-step progress bar + '25%' readout + pre-completed step 1 ('Set Up Company') deliver immediate endowed progress.",
+      "Distinguishes completed (solid green check), current next (green outline '2' + dark ink + chevron), available upcoming ('3' + grey ink + chevron), and dependent ('4' without chevron) rows cleanly.",
+      "Compact footprint suits a persistent bottom-left or bottom-right corner popover without hijacking the full viewport."
+    ],
+    "gaps_to_make_it_work": [
+      "White numeral '3' on the muted sage-green badge (#74B29B) measures 2.44:1 (CF1 critical contrast failure); darkening the badge fill is required for legibility.",
+      "Completed step 1 ('Set Up Company') uses the exact same dark text weight as active step 2 ('Create Resource'), reducing focus on the next step.",
+      "Step 4 ('Link Service with Resource') omits the chevron to hint at dependency, but lacks a lock icon or helper text explaining why it is unavailable.",
+      "Top-right 'X' is ambiguous between minimizing to the pill versus permanently dismissing the checklist, and domain nouns ('Resource', 'Service') lack one-line hints."
+    ]
+  },
+  "components": [
+    {
+      "name": "Checklist popover header & progress bar",
+      "role": "greets user, offers 'X' collapse/dismiss, and shows rocket icon + 25% filled progress track",
+      "states_shown": [
+        "25% complete"
+      ],
+      "connects_to": [
+        "Sequential step rows"
+      ]
+    },
+    {
+      "name": "Sequential step rows",
+      "role": "4 ordered onboarding tasks encoding completion, next-action focus, upcoming availability, and dependency",
+      "states_shown": [
+        "completed (step 1)",
+        "active/next (step 2)",
+        "upcoming (step 3)",
+        "dependent/no chevron (step 4)"
+      ],
+      "connects_to": [
+        "Minimized launcher pill"
+      ]
+    },
+    {
+      "name": "Minimized launcher pill",
+      "role": "compact floating trigger ('Let's Start') with live remaining-task count badge ('3')",
+      "states_shown": [
+        "collapsed (3 remaining)"
+      ],
+      "connects_to": [
+        "Checklist popover header & progress bar"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pure white elevated floating cards with generous ~18px-20px corner radii",
+      "muted sage-teal accent shared across progress track, completion check, active ring, and remaining-count badge",
+      "consistent geometric sans typography across popover and launcher pill"
+    ],
+    "links": [
+      "The '3' badge on the collapsed launcher pill stays numerically synchronized with the 3 incomplete steps inside the expanded 25% checklist.",
+      "Direct compact corner-widget counterpart to the full-page SaaS onboarding checklist in vixen-ui-097."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Persistent floating popover anchored to viewport corner with smooth expand/collapse transition into the launcher pill",
+      "Compute progress percentage and remaining-count badge from a single checklist state array",
+      "Add explicit disabled/locked aria-disabled state with tooltip for dependent step 4 and a separate 'Dismiss guide' footer link"
+    ],
+    "risks": [
+      "White text/checkmarks on muted sage-green risk failing 3:1 / 4.5:1 contrast thresholds",
+      "Ambiguity between 'X' (minimize vs permanently hide) may make users afraid to close the popover",
+      "Missing step explanations can stall users unfamiliar with 'Resource' vs 'Service' terminology"
+    ]
+  },
+  "pattern": {
+    "name": "Collapsible floating onboarding checklist with remaining-count launcher",
+    "use_when": [
+      "4-6 step SaaS setup guides that users complete asynchronously while navigating the live application"
+    ],
+    "avoid_when": [
+      "Mandatory blocking setup before workspace creation (use vixen-ui-102) or large 15+ step checklists needing grouped accordions (use vixen-ui-097)"
+    ],
+    "must_preserve": [
+      "Synchronized progress bar/percentage and collapsed remaining-count badge",
+      "Unambiguous distinction between completed, next active, and locked steps",
+      "Clear minimize vs permanent dismiss controls"
+    ],
+    "free_to_vary": [
+      "accent palette (ensure >=4.5:1 badge text contrast)",
+      "presence of celebratory emoji/illustration",
+      "inline expandable step details vs direct route links"
+    ],
+    "adaptation_examples": [
+      "Full-page hub: expand into multi-phase accordions with descriptions and buttons as in vixen-ui-097.",
+      "Mobile app: dock the 'Let's Start [3]' launcher as a sticky top banner that opens a bottom sheet."
+    ],
+    "failure_modes": [
+      "Pastel/muted badge fills with white numerals falling below 3:1 contrast",
+      "Unexplained disabled/locked rows with no lock cue or tooltip",
+      "No way to tell if 'X' minimizes or permanently deletes the checklist"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Compact floating onboarding widget clearly communicates 25% progress, step order, and minimized remaining-task badge."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Calm sage-and-white palette, generous padding, clean card elevation, and clear visual pairing of expanded and collapsed states."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Pairs progress bar + percentage, numbered sequence, completed check, and synced collapsed count badge; minor gaps are ambiguous 'X' minimize/dismiss behavior and unmarked lock dependency on step 4."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Documents both expanded and collapsed widget states plus multiple step progression states; lacks step descriptions and explicit lock cue on step 4."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform rounded geometry, soft shadows, sage-green accent, and typography across both popover and launcher pill."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Pairing a compact progressive checklist with a synchronized remaining-count launcher pill is a thoughtful, well-resolved onboarding widget pattern."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.44:1; secondary text min 5.23:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 74,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": false,
+        "detail": [
+          "Remaining badge '3': 2.44-2.44:1"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": true,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-097",
+      "relation": "full-page SaaS onboarding checklist counterpart for larger multi-phase setups"
+    },
+    {
+      "id": "vixen-ui-102",
+      "relation": "blocking split-screen onboarding wizard alternative before entering the app"
+    }
+  ],
+  "lessons": [
+    "Always design the collapsed launcher state alongside a floating onboarding checklist—pairing 'Let's Start' with a live remaining-count badge preserves momentum without blocking the UI.",
+    "Pastel/sage-green badges look calm, but white numbers on medium-value green often drop below 3:1 contrast; darken the badge surface or use dark ink.",
+    "Differentiate completed rows from the next active step (via muted ink or checkmark + strikethrough) and explicitly mark locked/dependent steps with a lock cue."
+  ],
+  "tags": [
+    "onboarding",
+    "checklist",
+    "widget",
+    "popover",
+    "launcher",
+    "progress",
+    "light"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Does clicking 'X' minimize into the 'Let's Start [3]' pill or permanently dismiss onboarding?"
+  ]
+}

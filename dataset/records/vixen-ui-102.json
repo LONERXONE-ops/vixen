@@ -1,0 +1,349 @@
+{
+  "id": "vixen-ui-102",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Split-screen workspace onboarding: dark brand-and-proof rail paired with single-select goal cards",
+  "category": "web onboarding",
+  "source_files": [
+    "batch-05/img-59"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1107252258453200452/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Quillstone (brand wordmark in sidebar and question copy)",
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2700x1795",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FFFFFF",
+        "surface/tone (~62.2%, lum 0.999)"
+      ],
+      [
+        "#0C1B2B",
+        "surface/tone (~34.7%, lum 0.01)"
+      ],
+      [
+        "#E5E5E5",
+        "surface/tone (~0.5%, lum 0.781)"
+      ],
+      [
+        "#0A0A0A",
+        "surface/tone (~0.4%, lum 0.003)"
+      ],
+      [
+        "#757575",
+        "surface/tone (~0.3%, lum 0.177)"
+      ],
+      [
+        "#70A7E9",
+        "surface/tone (~0.2%, lum 0.37)"
+      ],
+      [
+        "#6FA7E9",
+        "saturated accent (~0.2%, sat 0.52)"
+      ]
+    ],
+    "color_roles": "High-contrast split polarity: deep midnight-navy left brand panel with sky-blue highlights and slate-grey secondary copy paired with a pure white right workspace where electric blue marks the selected radio card and midnight-navy anchors the step badge and primary CTA.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Left headline 'Let's set up your'",
+        "role": "primary",
+        "bg": "#0C1B2B",
+        "fg": "#FFFFFF",
+        "ratio": 17.37,
+        "ratio_low": 17.37,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Left body copy 'We'll personalize...'",
+        "role": "secondary",
+        "bg": "#0C1B2A",
+        "fg": "#919DA7",
+        "ratio": 6.29,
+        "ratio_low": 6.18,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Right headline 'What brings you to Quillstone?'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#070707",
+        "ratio": 20.1,
+        "ratio_low": 19.97,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Skip link 'Skip for now'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#A1A1A1",
+        "ratio": 2.59,
+        "ratio_low": 2.55,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Selected card title 'Manage my team'",
+        "role": "primary",
+        "bg": "#EFF7FE",
+        "fg": "#050709",
+        "ratio": 18.64,
+        "ratio_low": 18.49,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button 'Continue ->'",
+        "role": "primary",
+        "bg": "#0C1B2B",
+        "fg": "#FFFFFF",
+        "ratio": 17.36,
+        "ratio_low": 17.36,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full-bleed desktop split-screen onboarding flow (~35.5% deep-navy left panel, ~64.5% white right panel). Left panel shows a sky-blue four-point sparkle logo + white 'Quillstone' wordmark at top, bold white 'Let's set up your workspace' with muted slate body copy ('We'll personalize your experience based on how you plan to use the platform. This takes about 2 minutes.') vertically centered, and a bottom testimonial block (quote from 'Sarah Chen / Head of Ops, Meridian' beside an empty dark circular avatar placeholder, above a 3-segment horizontal indicator bar with segment 1 lit blue). Right panel header pairs a dark circular '1' badge + 'of 3' on the left with muted grey 'Skip for now' on the right. Below sit bold heading 'What brings you to Quillstone?', subtitle 'Pick the option that best describes your primary goal. You can always change this later.', four full-width stacked single-select radio cards — 'Manage my team' (selected: pale-blue fill, blue border, blue tinted team icon box, blue filled double-ring radio), 'Track my projects', 'Build client proposals', and 'Just exploring' (all unselected with light grey borders, grey icon boxes, empty radio circles) — and a bottom-right dark-navy rounded button 'Continue ->'.",
+    "hierarchy": "Right-hand question and the blue-highlighted selected card dominate the task area, leading straight down to the solid dark-navy 'Continue ->' CTA; the dark left column frames context and social proof without competing.",
+    "typography": "Clean modern sans-serif (Inter / Plus Jakarta-like) with strong weight contrast between display headlines, semibold card titles, and muted descriptions. Exact typeface unconfirmed.",
+    "iconography": "Minimal line icons inside rounded-square card badges (team, chart, document, question mark), 4-point brand sparkle, and right arrow inside 'Continue ->'.",
+    "materials": "Flat high-contrast dark-navy and pure-white planes; subtle pale-blue selection tint and crisp 1.5px borders on interactive cards.",
+    "background": "Split midnight-navy and pure white full-bleed viewport."
+  },
+  "interpretation": {
+    "aesthetic": "Polished modern B2B SaaS onboarding pairing reassuring editorial copywriting with crisp high-contrast polarity.",
+    "implementation_notes": [
+      "Raise contrast on 'Skip for now', 'of 3', and the left-panel testimonial role ('Head of Ops, Meridian') to comfortably clear WCAG thresholds.",
+      "Replace the empty circle beside Sarah Chen with a real portrait or monogram initials so social proof feels authentic.",
+      "Differentiate or remove the 3-segment testimonial carousel bar at bottom-left so it never visually echoes the '1 of 3' onboarding progress counter."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Combine upfront time expectation, social proof, honest single-select radio cards, a low-pressure 'Just exploring' choice, and an explicit skip path in one clean split-screen stepper.",
+    "what_makes_it_work": [
+      "Sets explicit time expectation ('This takes about 2 minutes') and displays clear '1 of 3' progress right at the top.",
+      "Reduces decision anxiety with reversibility copy ('You can always change this later.') plus a 'Just exploring' option and a 'Skip for now' escape hatch.",
+      "Proper radio-button semantics: single-select prompt ('primary goal') uses circular radio circles with exactly one highlighted active card.",
+      "Dark left panel and white right panel create immediate separation between brand/reassurance and active user input."
+    ],
+    "gaps_to_make_it_work": [
+      "'Skip for now' (#A1A1A1 on #FFFFFF) measures only 2.55-2.59:1, and 'of 3' and the left-panel testimonial subtitle ('Head of Ops, Meridian') also sit on faint low-contrast ink.",
+      "Sarah Chen's testimonial avatar is a blank solid dark circle, looking unfinished.",
+      "The 3-segment slider bar under the testimonial visually echoes the 3-step onboarding count ('1 of 3'), risking brief confusion.",
+      "No keyboard focus ring or step-2 'Back' affordance preview is shown."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark brand & social-proof rail",
+      "role": "presents workspace logo, 2-minute setup framing, and a rotating customer testimonial",
+      "states_shown": [
+        "default (slide 1 of 3)"
+      ],
+      "connects_to": [
+        "Onboarding step header"
+      ]
+    },
+    {
+      "name": "Onboarding step header",
+      "role": "displays '1 of 3' progress badge on left and 'Skip for now' exit link on right",
+      "states_shown": [
+        "step 1 of 3"
+      ],
+      "connects_to": [
+        "Single-select goal radio cards"
+      ]
+    },
+    {
+      "name": "Single-select goal radio cards",
+      "role": "4 full-width selectable cards with icon badges, titles, descriptions, and right-aligned radio rings",
+      "states_shown": [
+        "selected (Manage my team)",
+        "unselected (3 cards)"
+      ],
+      "connects_to": [
+        "Primary Continue CTA"
+      ]
+    },
+    {
+      "name": "Primary Continue CTA",
+      "role": "bottom-right dark-navy progression button with right arrow",
+      "states_shown": [
+        "enabled"
+      ],
+      "connects_to": [
+        "Single-select goal radio cards"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "midnight-navy (#0B1726) shared across left rail, step-1 badge, and Continue button",
+      "electric blue shared across brand sparkle, active testimonial bar, and selected radio card",
+      "8px-12px rounded corners on icon badges, radio cards, and primary button"
+    ],
+    "links": [
+      "Midnight-navy step badge ('1') and 'Continue ->' button visually tie the white task pane back to the dark left brand rail.",
+      "Serves as a direct discipline benchmark against vixen-ui-100: correct single-select radio cards + explicit '1 of 3' progress + 'Skip for now'."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "CSS 2-column split layout collapsing left brand rail to a compact header strip on mobile",
+      "Semantic <fieldset>/<legend> radio-card list with keyboard arrow navigation and visible focus-visible ring",
+      "Persist selected goal on Continue or route directly to default workspace on 'Skip for now'"
+    ],
+    "risks": [
+      "Low contrast on 'Skip for now' and dark-panel secondary text fails WCAG readability checks",
+      "Empty placeholder avatar weakens testimonial trust",
+      "Three-bar testimonial indicator could be misread as onboarding step progress"
+    ]
+  },
+  "pattern": {
+    "name": "Split-screen personalization wizard with time estimate and skip path",
+    "use_when": [
+      "2-4 step SaaS workspace onboarding that tailors templates, defaults, or checklists to user intent"
+    ],
+    "avoid_when": [
+      "Single-action permissions or quick tips better suited to a compact modal (see vixen-ui-101)"
+    ],
+    "must_preserve": [
+      "Explicit step count ('1 of 3') and upfront time estimate",
+      "Visible 'Skip for now' link with accessible contrast",
+      "Reversibility copy + low-commitment 'Just exploring' option",
+      "Radio circles strictly for single-select choices"
+    ],
+    "free_to_vary": [
+      "dark vs light brand rail",
+      "social proof vs interactive product preview in left rail",
+      "stacked rows vs 2x2 card grid"
+    ],
+    "adaptation_examples": [
+      "B2B sales intake: swap testimonial rail for live support contact channels as in vixen-ui-100.",
+      "Mobile onboarding: collapse left rail to brand logo + compact progress bar above stacked radio cards."
+    ],
+    "failure_modes": [
+      "Making 'Skip for now' nearly invisible via pale grey ink",
+      "Using checkboxes/radios inconsistently with single vs multi-select prompts",
+      "Putting a second 3-segment indicator on screen that collides visually with the 3-step count"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Workspace personalization goal, 2-minute expectation, step count, and skip path are immediately clear; blank testimonial avatar slightly weakens the left social-proof block."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp dark/light split polarity, balanced spacing, strong type hierarchy, and clean blue active-card framing."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Follows onboarding and form conventions cleanly (single-select radio matches 'primary goal', 1-of-3 counter, Skip for now, 'Just exploring', reversibility copy); minor ambiguity from the 3-bar testimonial indicator echoing the 3-step count."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Active selection state, skip path, time estimate, and 'Continue ->' CTA are clear; 'Skip for now' is visually faint and keyboard focus states are not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Unified midnight-navy and electric-blue tokens, consistent card radii, icon tiles, and spacing across both columns."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar SaaS split-screen onboarding archetype elevated by thoughtful copywriting and clean dark/light contrast."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 17.36:1; secondary text min 2.55:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 76,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 76,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-100",
+      "relation": "split-screen onboarding comparison contrasting radio-vs-multi-select semantics and progress indicators"
+    },
+    {
+      "id": "vixen-ui-044",
+      "relation": "onboarding explicit-decline ('Skip for now' / 'Another time') discipline"
+    }
+  ],
+  "lessons": [
+    "Pair personalization questions with four friction-reducers: a time estimate, step count ('1 of 3'), reversibility reassurance ('You can always change this later'), and a 'Just exploring' escape option.",
+    "Keep 'Skip for now' legible—faint grey decline links undercut accessibility and feel like soft dark patterns.",
+    "Avoid placing a multi-segment testimonial slider on the same screen as a multi-step onboarding counter so progress signals never collide."
+  ],
+  "tags": [
+    "onboarding",
+    "split-screen",
+    "wizard",
+    "radio-cards",
+    "personalization",
+    "saas",
+    "mixed-polarity"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Are steps 2 and 3 populated with a Back button beside Continue?"
+  ]
+}

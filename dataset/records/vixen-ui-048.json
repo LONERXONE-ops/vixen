@@ -1,0 +1,410 @@
+{
+  "id": "vixen-ui-048",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Fintech treasury bento dashboard with multi-currency wallets and hatched P&L bars (Finexy)",
+  "category": "dashboard / fintech saas",
+  "source_files": [
+    "batch-05/img-02"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/237072367883151399/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'Finexy' top-left; no designer handle visible.",
+  "contains_third_party_content": "Third-party brand marks in activity rows (App Store, Walmart, Adobe) and country flag icons.",
+  "measured": {
+    "image_dimensions": "3200x2400",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FAFAFA",
+        "surface/tone (~90.5%, lum 0.958)"
+      ],
+      [
+        "#1D1D16",
+        "surface/tone (~3.4%, lum 0.012)"
+      ],
+      [
+        "#EB542A",
+        "surface/tone (~2.1%, lum 0.242)"
+      ],
+      [
+        "#F77748",
+        "surface/tone (~0.3%, lum 0.333)"
+      ],
+      [
+        "#33322C",
+        "surface/tone (~0.5%, lum 0.032)"
+      ],
+      [
+        "#D9D9D7",
+        "surface/tone (~0.2%, lum 0.691)"
+      ],
+      [
+        "#EB552C",
+        "saturated accent (~2.4%, sat 0.81)"
+      ],
+      [
+        "#F6754A",
+        "saturated accent (~0.7%, sat 0.7)"
+      ],
+      [
+        "#F99067",
+        "saturated accent (~0.2%, sat 0.59)"
+      ]
+    ],
+    "color_roles": "Soft neutral grey canvas with white bento cards, vibrant warm vermilion-orange accent for the featured KPI/chart bars/spending bar, near-black primary pills/bars, and muted grey labels.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Active top tab 'Overview' on dark pill",
+        "role": "primary",
+        "bg": "#23231B",
+        "fg": "#FFFFFB",
+        "ratio": 15.83,
+        "ratio_low": 15.61,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Greeting heading 'Good morning, Sajibur'",
+        "role": "primary",
+        "bg": "#F6F6F6",
+        "fg": "#12110C",
+        "ratio": 17.5,
+        "ratio_low": 16.87,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Subtitle 'Stay on top of your tasks...'",
+        "role": "secondary",
+        "bg": "#F7F7F6",
+        "fg": "#555453",
+        "ratio": 7,
+        "ratio_low": 6.47,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary CTA 'Transfer' on black pill",
+        "role": "primary",
+        "bg": "#2B2B24",
+        "fg": "#FFFFFA",
+        "ratio": 14.24,
+        "ratio_low": 13.93,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Highlighted KPI '$950' on orange-red card",
+        "role": "primary",
+        "bg": "#F36739",
+        "fg": "#FFFFFF",
+        "ratio": 3.07,
+        "ratio_low": 3.07,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Highlighted KPI label 'Total Earnings' on orange-red card",
+        "role": "secondary",
+        "bg": "#F98658",
+        "fg": "#FFFFFF",
+        "ratio": 2.44,
+        "ratio_low": 2.44,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Desktop fintech dashboard framed on a light grey backdrop. Top header pairs the orange 'Finexy' mark, a centered white pill tab bar ('Overview' active in black pill, Activity, Manage, Program, Account, Reports), three utility icons (search, bell, alert), and a user chip ('Sajibur Rahman / sajibur.rahman.@gm...'). Far-left vertical floating pill rails hold a sun/moon theme switch, seven icon-only navigation buttons (grid active in black circle), and bottom help/logout icons. Below 'Good morning, Sajibur', an asymmetric bento grid spans two rows. Top row (3 columns): (1) 'Total Balance $689,372.00' with USD selector, '+5% than last month', 'Transfer' (black) and 'Request' (light) pills, and 'Wallets | Total 6 wallets' showing USD, EUR, and GBP mini-cards with Active/Inactive states; (2) 2x2 KPI sub-grid with an orange-gradient 'Total Earnings $950' card alongside grey 'Total Spending $700', 'Total Income $1,050', and 'Total Revenue $850' tiles; (3) 'Total Income' card containing a 'Profit and Loss' stacked bar chart (Jan-Aug, 00-50k) with black bottom bars and orange diagonal-hatched top bars, yet a legend showing a blue dot for 'Profit' and black dot for 'Loss'. Bottom row (2 columns): left stacks 'Monthly Spending Limit' ($1,400.00 spent out of $5,500.00 on an orange/hatched track) and 'My Cards' (dark and orange payment cards + '+ Add new'); right shows 'Recent Activities' table with Search, Filter, checkboxes (row 4 checked), Order ID, Activity, Price ($15,900-$50,200), Status dot+text, and Date, where Order ID 'INV_000073' is duplicated across rows 4 and 5.",
+    "hierarchy": "Greeting, Total Balance ($689,372.00), orange Total Earnings card, and the stacked Profit & Loss bar chart establish a strong left-to-right scanning flow above the Recent Activities ledger.",
+    "typography": "Clean modern grotesk sans-serif with crisp tabular-style numerals and tight display tracking on the greeting; typeface unconfirmed. Email displays an extra period ('sajibur.rahman.@gm...').",
+    "iconography": "Thin-stroke outline icons inside circular/pill containers on the left rail and KPI corners; brand icons in the activity ledger; country flag circles inside wallet tiles.",
+    "materials": "Flat soft-white card containers on light neutral grey, warm orange vertical gradient on the featured KPI and payment card, and diagonal-stripe pattern fills on chart bars and spending track.",
+    "background": "Soft light neutral grey (#F4F4F5 approx) inside the app shell over a light matte canvas."
+  },
+  "interpretation": {
+    "aesthetic": "Crisp contemporary neobanking bento aesthetic balancing warm vermilion energy against restrained monochrome chrome.",
+    "implementation_notes": [
+      "Nested CSS Grid: left fixed 64px icon rail + fluid 12-column bento area (approx 4/4/4 top row, 4/8 bottom row).",
+      "SVG `<pattern>` with 45-degree stripes for both the Profit bar fills and the Monthly Spending Limit remaining track.",
+      "Shared pill button and card elevation tokens across Transfer/Request, header tabs, and filter toolbar."
+    ],
+    "caveat": "Inferred from a single static frame; theme switch, card carousel scrolling, and left-rail tooltip behavior are not shown."
+  },
+  "concept_work": {
+    "essence": "A compact single-screen business treasury hub pairing multi-currency balances, quick transfers, spending limits, cards, and a filterable transaction table.",
+    "what_makes_it_work": [
+      "Diagonal-hatched textures link the Profit bars and spending-limit bar into a unified graphic signature.",
+      "Balance card puts primary actions ('Transfer', 'Request') directly beneath the headline balance and above currency wallets.",
+      "Recent Activities ledger demonstrates real operational affordances (search, filter, row checkbox selection, status dots + text)."
+    ],
+    "gaps_to_make_it_work": [
+      "Fix the direct chart legend contradiction: 'Profit' legend dot is blue while the Profit bars are orange.",
+      "Reconcile conflicting financial magnitudes and overlapping KPI labels ('Total Earnings $950', 'Total Income $1,050', 'Total Revenue $850' vs a 30k-50k 'Total Income' chart and a '$50,200 Grocery Purchase').",
+      "Eliminate duplicate Order ID 'INV_000073' and fix the 'sajibur.rahman.@gm...' email typo.",
+      "Clarify or collapse the redundant dual navigation (horizontal top tabs + unlabeled 7-icon left rail).",
+      "Darken the orange KPI card surface or adjust text treatment to guarantee >= 4.5:1 contrast for white labels and figures."
+    ]
+  },
+  "components": [
+    {
+      "name": "Top pill navigation bar",
+      "role": "Primary horizontal workspace navigation",
+      "states_shown": [
+        "active (black pill)",
+        "default"
+      ],
+      "connects_to": [
+        "Left icon rail",
+        "Bento dashboard grid"
+      ]
+    },
+    {
+      "name": "Left vertical icon rail + theme switch",
+      "role": "Secondary quick-switch shortcuts and light/dark toggle",
+      "states_shown": [
+        "active (black circle)",
+        "default",
+        "light mode active"
+      ],
+      "connects_to": [
+        "Top pill navigation bar"
+      ]
+    },
+    {
+      "name": "Total Balance & Wallets card",
+      "role": "Master cash overview, transfer/request triggers, and FX wallet tiles",
+      "states_shown": [
+        "default",
+        "wallet Active",
+        "wallet Inactive"
+      ],
+      "connects_to": [
+        "My Cards widget",
+        "Monthly Spending Limit bar"
+      ]
+    },
+    {
+      "name": "2x2 Financial KPI cluster",
+      "role": "Headline earnings, spending, income, and revenue deltas",
+      "states_shown": [
+        "featured orange",
+        "default neutral",
+        "positive/negative delta badges"
+      ],
+      "connects_to": [
+        "Profit and Loss stacked bar chart"
+      ]
+    },
+    {
+      "name": "Profit and Loss stacked bar chart",
+      "role": "Monthly revenue vs loss comparison",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "2x2 Financial KPI cluster"
+      ]
+    },
+    {
+      "name": "Monthly Spending Limit & My Cards stack",
+      "role": "Budget burn progress and payment card management",
+      "states_shown": [
+        "partial progress",
+        "active card badge"
+      ],
+      "connects_to": [
+        "Total Balance & Wallets card"
+      ]
+    },
+    {
+      "name": "Recent Activities ledger table",
+      "role": "Searchable, selectable transaction log",
+      "states_shown": [
+        "row checked",
+        "Completed",
+        "Pending",
+        "In Progress"
+      ],
+      "connects_to": [
+        "Total Balance & Wallets card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Vermilion-orange hero gradient and bar accent",
+      "Near-black primary pill fill",
+      "45-degree diagonal hatch pattern",
+      "Soft 20px bento card radius on light grey canvas"
+    ],
+    "links": [
+      "Diagonal hatch pattern visually connects the P&L chart with the Monthly Spending Limit bar.",
+      "Black pill active state links the top tab bar, Transfer CTA, active left-rail icon, and checked table checkbox."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Build as a responsive 12-column bento grid with modular card components and SVG hatch patterns.",
+      "Consolidate navigation into a single hierarchy (either top tabs or collapsible labeled sidebar) to prevent IA confusion.",
+      "Use semantic financial data models so KPI totals, chart series, and activity ledger derive from the same query."
+    ],
+    "risks": [
+      "White text over bright vermilion-orange gradients risks failing WCAG AA contrast for normal text.",
+      "Dual unlabeled icon rail + horizontal tab bar creates unclear navigation hierarchy."
+    ]
+  },
+  "pattern": {
+    "name": "Bento treasury hub with inline FX wallets and ledger",
+    "use_when": [
+      "Fintech or SMB treasury users need immediate cash position, transfer/request triggers, card limits, and recent transactions in one view."
+    ],
+    "avoid_when": [
+      "Users need deep multi-level accounting reconciliation or complex multi-page workflows where top tabs + icon rail conflict."
+    ],
+    "must_preserve": [
+      "Co-locating Transfer/Request CTAs directly under Total Balance.",
+      "Pairing status dots with explicit text labels in the transaction ledger.",
+      "Consistent hatched-vs-solid visual encoding across charts and progress bars."
+    ],
+    "free_to_vary": [
+      "Accent color (vermilion, emerald, cobalt)",
+      "Number of visible currency wallets",
+      "Table columns"
+    ],
+    "adaptation_examples": [
+      "Startup corporate card portal combining cash balance, team card limits, and live expense feed.",
+      "Cross-border freelancer wallet with USD/EUR/GBP balances and payout ledger."
+    ],
+    "failure_modes": [
+      "Legend color mismatching the actual chart series.",
+      "Near-synonymous KPI tiles (Earnings, Income, Revenue) showing contradictory numbers.",
+      "Adding an unlabeled left icon rail alongside a full top tab bar."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Immediately legible business finance and multi-currency treasury workspace with balances, transfers, cards, spending limit, and ledger."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp bento proportions, clean typographic hierarchy, tasteful diagonal hatch motif, and warm orange-on-neutral palette."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Profit legend dot is blue while chart bars are orange; Total Earnings/Income/Revenue ($850-$1,050) contradict the 30k-50k chart and $15k-$50k transactions; duplicate INV_000073; unlabeled left icon rail."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Strong action affordances (Transfer/Request, currency selector, Search/Filter, checked table row), but dual navigation relationship is unclear and left-rail icons lack labels."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform pill radii, card padding, icon stroke weight, and monochrome/orange accent system apart from the stray blue legend dot."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Well-crafted contemporary fintech bento enhanced by cohesive diagonal-stripe fills."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.07:1; secondary text min 2.44:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 63,
+    "critical_failures": [
+      {
+        "code": "CF3",
+        "description": "Core content is contradicted or misleading",
+        "borderline": false,
+        "detail": [
+          "Profit and Loss chart legend encodes 'Profit' with a blue swatch while the plotted Profit bars are orange hatched.",
+          "Total Income KPI reads '$1,050' directly beside a 'Total Income' monthly bar chart scaled 30k-50k and individual transactions up to '$50,200'."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 63,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-051",
+      "relation": "Light-mode fintech SaaS dashboard with payout controls and transaction list"
+    },
+    {
+      "id": "vixen-ui-052",
+      "relation": "Bento digital banking dashboard with cards and spending bar"
+    }
+  ],
+  "lessons": [
+    "Always verify that chart legend swatches match the exact fill colors of their plotted series.",
+    "Derive KPI summary tiles, monthly charts, and transaction rows from consistent mock figures so numbers never contradict each other.",
+    "Avoid pairing an unlabeled icon-only left rail with a full horizontal top navigation bar unless their scopes are unmistakably distinct."
+  ],
+  "tags": [
+    "dashboard",
+    "fintech",
+    "saas",
+    "bento",
+    "light-mode",
+    "wallets",
+    "stacked-bar-chart",
+    "ledger-table",
+    "orange-accent"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How do the 7 left-rail icons map to the 6 top horizontal tabs?"
+  ]
+}

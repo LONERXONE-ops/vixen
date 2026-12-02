@@ -1,0 +1,388 @@
+{
+  "id": "vixen-ui-047",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Pastel-KPI sales analytics dashboard with lime active rail and right utility column (Niond)",
+  "category": "dashboard / saas analytics",
+  "source_files": [
+    "batch-05/img-01"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/907334656170329050/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'Niond' top-left; no designer handle visible.",
+  "contains_third_party_content": "Stock portrait avatars for placeholder team members.",
+  "measured": {
+    "image_dimensions": "1200x900",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FCFCFC",
+        "surface/tone (~59.7%, lum 0.974)"
+      ],
+      [
+        "#DADBDD",
+        "surface/tone (~25.8%, lum 0.705)"
+      ],
+      [
+        "#AAC9FD",
+        "surface/tone (~1.5%, lum 0.574)"
+      ],
+      [
+        "#CDC3FD",
+        "surface/tone (~1.5%, lum 0.592)"
+      ],
+      [
+        "#1E9AA2",
+        "surface/tone (~1.3%, lum 0.26)"
+      ],
+      [
+        "#93E3B8",
+        "surface/tone (~1.1%, lum 0.645)"
+      ],
+      [
+        "#1E9AA2",
+        "saturated accent (~2.5%, sat 0.81)"
+      ],
+      [
+        "#91E3B8",
+        "saturated accent (~0.9%, sat 0.36)"
+      ],
+      [
+        "#CEF36A",
+        "saturated accent (~0.7%, sat 0.56)"
+      ]
+    ],
+    "color_roles": "Light-grey canvas with white sidebar/cards, three pastel KPI fills (lavender, sky blue, mint), bright lime active/CTA highlight, dark teal upsell card, and near-black primary text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Page heading 'Dashboard'",
+        "role": "primary",
+        "bg": "#EFF3F3",
+        "fg": "#050807",
+        "ratio": 17.9,
+        "ratio_low": 17.37,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Date subtitle '14th Aug 2023'",
+        "role": "secondary",
+        "bg": "#EFF3F4",
+        "fg": "#828687",
+        "ratio": 3.29,
+        "ratio_low": 2.91,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Active sidebar item 'Dashboard' on lime pill",
+        "role": "primary",
+        "bg": "#CDF465",
+        "fg": "#000000",
+        "ratio": 16.74,
+        "ratio_low": 16.74,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "KPI value '242.65K' on lavender tile",
+        "role": "primary",
+        "bg": "#CDC3FC",
+        "fg": "#0A0624",
+        "ratio": 12.06,
+        "ratio_low": 11.37,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Promo CTA 'Upgrade Now' on lime button",
+        "role": "primary",
+        "bg": "#CBF566",
+        "fg": "#000000",
+        "ratio": 16.77,
+        "ratio_low": 16.77,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Table header 'Store Name'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#8D8D8D",
+        "ratio": 3.29,
+        "ratio_low": 2.8,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Rounded desktop SaaS shell framed on a neutral grey canvas. Left white sidebar (~16% width) shows the 'Niond' logo, six vertical nav links ('Dashboard' active in a lime pill, Statistics, Transaction, My Team, Sell Reports, Settings), a centered user profile block ('Nora Watson / Sales Manager'), and 'Log Out'. Main workspace splits into a wide center column (~74%) and a narrow right rail (~26%). Header has 'Dashboard' / '14th Aug 2023' on the left and message, notification, and a duplicate 'Nora Watson / Sales Manager' profile chip on the right. Center column stacks three equal pastel KPI cards ('Total Earning 242.65K', 'Average Earning 17.347K', 'Conversation Rate 74.86%'), a split middle row with 'Regular Sell' grouped bar chart (Sun-Sat, 20k-50k, lime 'Export' pill) beside 'More Analysis' drill-down rows ('Store Sell Ratio', 'Top item sold'), and a 4-column 'Top Store' table (Store Name, Location, Sell, Amount) with a lime 'Share' pill. Right rail stacks a teal 'Upgrade to Pro' card ('$4.20 / Month', '$50 Billed Annually', lime 'Upgrade Now'), a 'Daily Meeting' card (avatar stack + dark 'Click for meeting link' button), and a 'Team Member' list of four staff rows with chevrons and a sky-blue '+ Add more member' pill.",
+    "hierarchy": "Page title and three pastel KPI blocks lead the eye, followed by the teal upsell card on the right, the weekly bar chart, and the bottom store table.",
+    "typography": "Geometric rounded sans-serif throughout with bold headings/KPI numerals and regular muted sublabels; exact typeface unconfirmed. Copy includes visible errors: 'Conversation Rate' instead of 'Conversion Rate', '+6.04% greater that last month', 'Regular Sell', 'Sell Reports', '102 Quantity', and 'Add more member'.",
+    "iconography": "Filled dark icons in navigation and header utility squares; small dark icon badges inside pastel KPI tiles; right-pointing chevrons on list rows; thin white line-art laptop/notebook doodles on the teal promo card.",
+    "materials": "Flat solid white and pastel card surfaces with generous corner radii, minimal border dividers, and a subtle drop shadow behind the outer app frame.",
+    "background": "Cool light grey (#F4F6F8 approx) inside the dashboard body over a darker matte grey presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Friendly, approachable SMB retail/sales analytics aesthetic blending soft pastels with energetic lime accents.",
+    "implementation_notes": [
+      "CSS Grid shell: fixed ~210px sidebar + responsive 2-column main area (approx 3fr / 1fr).",
+      "KPI cards share a single card template parameterized by pastel background token.",
+      "Grouped vertical bar chart can be built with Recharts or Chart.js using rounded bar tops."
+    ],
+    "caveat": "Inferred from a single static showcase image; interactive states, responsive collapse, and actual data semantics are not shown."
+  },
+  "concept_work": {
+    "essence": "A scannable three-zone sales overview that separates color-coded top KPIs, chart/table reporting, and a right-hand collaboration/upsell rail.",
+    "what_makes_it_work": [
+      "Three pastel KPI tiles create immediate visual separation between headline numbers and lower white reporting cards.",
+      "Lime-green active navigation pill makes current section orientation effortless.",
+      "Right-hand rail consolidates non-chart operational items (meeting link, team roster) without crowding the analytics grid."
+    ],
+    "gaps_to_make_it_work": [
+      "Fix core copy typos ('Conversation Rate' -> 'Conversion Rate', 'greater that' -> 'greater than', 'Regular Sell' -> 'Weekly Sales', '102 Quantity' -> '102 units').",
+      "Add a legend and zero-baseline indicator to the 'Regular Sell' dual-bar chart so the purple and mint series have meaning.",
+      "Include currency units on '242.65K', '17.347K', and Top Store 'Amount' values.",
+      "Remove the duplicated 'Nora Watson' profile block from either the sidebar footer or top-right header.",
+      "Harmonize CTA button hierarchy across lime, black, and sky-blue pills and add date-range/table filter controls."
+    ]
+  },
+  "components": [
+    {
+      "name": "Sidebar navigation rail",
+      "role": "Primary section switching and session exit",
+      "states_shown": [
+        "active (lime pill)",
+        "default"
+      ],
+      "connects_to": [
+        "Top bar",
+        "Main dashboard grid"
+      ]
+    },
+    {
+      "name": "Pastel KPI stat card",
+      "role": "Headline monthly sales and conversion metrics",
+      "states_shown": [
+        "lavender variant",
+        "blue variant",
+        "mint variant"
+      ],
+      "connects_to": [
+        "Regular Sell bar chart"
+      ]
+    },
+    {
+      "name": "Regular Sell grouped bar chart",
+      "role": "Day-of-week sales comparison with export action",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "More Analysis links",
+        "Top Store table"
+      ]
+    },
+    {
+      "name": "More Analysis action list",
+      "role": "Secondary report drill-down shortcuts",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Regular Sell grouped bar chart"
+      ]
+    },
+    {
+      "name": "Top Store performance table",
+      "role": "Store-level volume and revenue ranking with share CTA",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Pastel KPI stat card"
+      ]
+    },
+    {
+      "name": "Upgrade to Pro promo card",
+      "role": "In-app subscription monetization upsell",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Daily Meeting & Team Member rail cards",
+      "role": "Quick meeting join and team directory access",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Sidebar navigation rail"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Soft-rounded card radius (~14-18px)",
+      "Lime-green primary highlight fill",
+      "Pastel semantic KPI fills (lavender, sky, mint)",
+      "Light-grey canvas vs pure-white elevated cards"
+    ],
+    "links": [
+      "Lime highlight links the active nav pill, Export/Share actions, and Upgrade Now CTA.",
+      "Pastel lavender and mint from the KPI row reappear as the two bar colors in 'Regular Sell'."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Standard React/Next.js dashboard layout with CSS Grid for the 3-column KPI row, 2-column chart/drill-down split, and right sidebar rail.",
+      "Use a charting library (Recharts/ECharts) with proper legend, tooltip, and currency formatting.",
+      "Unify button variants into primary (lime/dark), secondary (outlined), and subtle tokens."
+    ],
+    "risks": [
+      "Without a chart legend or currency symbols, sales managers will misread dual-bar comparisons and raw figures.",
+      "Teal upsell card visually competes with KPI cards and may distract returning paying users."
+    ]
+  },
+  "pattern": {
+    "name": "Pastel-KPI dashboard with utility right rail",
+    "use_when": [
+      "SMB sales or store managers need 3 headline KPIs, one weekly trend chart, a ranked table, and quick team/meeting links on a single desktop viewport."
+    ],
+    "avoid_when": [
+      "Analysts need dense multi-dimensional filtering, custom date-range comparisons, or high-precision financial reporting."
+    ],
+    "must_preserve": [
+      "Clear separation between top KPI summary, middle trend visualization, bottom ranked table, and right-hand operational rail.",
+      "High-contrast dark text on pastel surfaces rather than white text on pale tints."
+    ],
+    "free_to_vary": [
+      "Pastel hue palette",
+      "Right-rail module mix (meetings, team, alerts)",
+      "Chart type (bar vs line)"
+    ],
+    "adaptation_examples": [
+      "Multi-location retail franchise dashboard showing weekly store revenue and shift leads.",
+      "Agency account dashboard pairing client billables with upcoming standup links."
+    ],
+    "failure_modes": [
+      "Unlabeled multi-series charts without legends.",
+      "Duplicating user identity blocks in both sidebar and header.",
+      "Mixing unrelated CTA button colors (lime, black, blue) without clear action hierarchy."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clearly communicates a multi-store sales analytics dashboard, though the teal 'Upgrade to Pro' promo and duplicated user profile dilute focus."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean three-zone layout and readable dark-on-pastel KPI tiles, but the saturated teal upsell card clashes with the soft pastel palette and CTA colors are fragmented."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Multiple domain-copy errors ('Conversation Rate', 'greater that last month', '102 Quantity'), missing currency symbols, no legend on the dual-series bar chart, and duplicated user profile."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Active navigation, Export/Share buttons, and drill-down chevrons are clear, but date-range filters, chart hover tooltips, and legend/sort controls are missing."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Card radii and pastel tones are coherent, yet buttons switch arbitrarily between lime, black, and sky-blue fills and Nora Watson appears twice."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Conventional SMB dashboard skeleton given a friendly pastel-plus-lime skin."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 11.37:1; secondary text min 2.8:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 4; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 56,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 56,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-053",
+      "relation": "Light-mode sidebar SaaS dashboard with right-side operational cards and promo tile"
+    },
+    {
+      "id": "vixen-ui-037",
+      "relation": "Three-column desktop dashboard layout"
+    }
+  ],
+  "lessons": [
+    "Always pair multi-series bar charts with a visible legend and include currency units inside monetary KPIs.",
+    "Avoid duplicating user profile blocks across both the sidebar footer and top header.",
+    "Proofread core domain labels rigorously—a single typo like 'Conversation Rate' undermines trust in a financial dashboard."
+  ],
+  "tags": [
+    "dashboard",
+    "saas",
+    "sales-analytics",
+    "light-mode",
+    "pastel-kpi",
+    "sidebar",
+    "bar-chart",
+    "data-table"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What do the purple vs mint bar series in 'Regular Sell' represent?"
+  ]
+}

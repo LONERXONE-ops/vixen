@@ -1,0 +1,349 @@
+{
+  "id": "vixen-ui-072",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Icon-only floating vertical pill navigation rails comparing frosted lavender glass and dark plum themes",
+  "category": "navigation / rail",
+  "source_files": [
+    "batch-05/img-27"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/823314375677390266/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1200x1500",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#686870",
+        "surface/tone (~83.6%, lum 0.14)"
+      ],
+      [
+        "#1D1C22",
+        "surface/tone (~4.9%, lum 0.012)"
+      ],
+      [
+        "#FEFEFF",
+        "surface/tone (~1.3%, lum 0.993)"
+      ],
+      [
+        "#787698",
+        "surface/tone (~2%, lum 0.193)"
+      ],
+      [
+        "#373739",
+        "surface/tone (~0.7%, lum 0.038)"
+      ],
+      [
+        "#9A9AB4",
+        "surface/tone (~0.6%, lum 0.331)"
+      ]
+    ],
+    "color_roles": "Neutral cool-slate presentation canvas; left rail uses frosted translucent lavender-purple glass with bright white specular edge highlights, white icons, and a frosted purple circular active chip; right rail uses deep charcoal-to-burgundy dark surface with crisp white circular active chip (dark icon inside) and noticeably muted grey/mauve inactive icons.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Glass rail active folder icon",
+        "role": "icon",
+        "bg": "#6B6596",
+        "fg": "#FFFFFF",
+        "ratio": 5.36,
+        "ratio_low": 5.36,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Glass rail calendar icon",
+        "role": "icon",
+        "bg": "#9797B2",
+        "fg": "#FFFFFF",
+        "ratio": 2.83,
+        "ratio_low": 2.83,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Glass rail chat icon",
+        "role": "icon",
+        "bg": "#777696",
+        "fg": "#FFFFFF",
+        "ratio": 4.36,
+        "ratio_low": 4.36,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Dark rail active folder icon",
+        "role": "icon",
+        "bg": "#FFFFFF",
+        "fg": "#141218",
+        "ratio": 18.53,
+        "ratio_low": 17.98,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dark rail chat icon",
+        "role": "icon",
+        "bg": "#1C1C21",
+        "fg": "#9FA0A4",
+        "ratio": 6.52,
+        "ratio_low": 4.26,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dark rail analytics chart icon",
+        "role": "icon",
+        "bg": "#36212C",
+        "fg": "#CEB4C0",
+        "ratio": 7.71,
+        "ratio_low": 7.61,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two standalone floating vertical capsule/pill navigation rails placed side by side on a flat cool slate-grey background: a frosted lavender-glass variant on the left and a dark obsidian-plum variant on the right. Each rail contains five evenly spaced icon-only slots with zero text labels: (1) a 4-point star/sparkle inside a faint circular cap container at the top, (2) a calendar, (3) a three-dot speech bubble, (4) an active folder inside a circular highlight chip, and (5) a boxed three-bar chart at the bottom. No text labels, hover tooltips, badges, or expand/collapse toggles are present.",
+    "hierarchy": "On the dark rail, the solid white circular chip around the folder creates unmistakable dominance; on the glass rail, the translucent purple active circle is softer and partially competes with the bright circular cap around the top 4-point sparkle.",
+    "typography": "None; purely icon-only navigation.",
+    "iconography": "Solid filled geometric icons (4-point star, duotone calendar, speech bubble with ellipsis, notched folder, boxed bar chart) centered along the vertical axis; the calendar mixes dark/white fills while the others are solid silhouettes.",
+    "materials": "Left rail exhibits glossy frosted-glass edge refraction, inner bevel highlight, and soft violet ambient shadow; right rail uses matte deep charcoal transitioning into a faint warm plum tint at the base with a flat crisp white active circle.",
+    "background": "Solid flat medium-dark slate grey (#62626A-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Minimalist material-pair study contrasting Apple-style frosted specular glass against a moody dark-plum matte rail.",
+    "implementation_notes": [
+      "Glass rim highlight can be achieved with layered inset box-shadows (top/left white alpha) + backdrop-filter: blur() + subtle linear-gradient sheen.",
+      "Dark rail inactive icons (especially the bottom bar chart and middle chat bubble) need higher foreground luminance (~#9E9EA8+) to comfortably exceed 3:1 WCAG non-text contrast.",
+      "Shipping this rail requires hover and keyboard-focus tooltips (or an expandable labeled drawer) because pure icon-only navigation fails discovery for ambiguous icons like the top sparkle."
+    ],
+    "caveat": "Inference from a static material study; tooltips, motion, and host application context are not shown."
+  },
+  "concept_work": {
+    "essence": "Test a five-slot floating vertical icon rail across two opposing material systems—translucent specular glass vs matte dark contrast inversion—using identical capsule geometry.",
+    "what_makes_it_work": [
+      "Clean pill proportions and generous vertical rhythm give each icon comfortable breathing room.",
+      "Strong dark-rail active state: solid white circular button with dark inverted folder icon is immediately legible.",
+      "Tight theme-parity framing demonstrates how material finish dramatically shifts visual hierarchy."
+    ],
+    "gaps_to_make_it_work": [
+      "Icon-only navigation with zero labels, no hover tooltips, and no expand control relies entirely on icon recognition (top 4-point sparkle is especially ambiguous: AI, brand home, or favorites?).",
+      "White icons on the lighter upper frosted lavender glass ('Calendar' at 2.83:1 on #9797B2) dip below the 3:1 WCAG non-text minimum, and inactive dark-rail silhouettes (chat bubble body, bottom mauve chart) have muted contrast.",
+      "On the glass rail, the translucent purple active circle around the folder has much weaker figure-ground contrast than the dark rail's solid white circle, and visually echoes the circular halo around the top sparkle."
+    ]
+  },
+  "components": [
+    {
+      "name": "Floating vertical pill rail",
+      "role": "Compact 5-slot floating icon dock",
+      "states_shown": [
+        "frosted lavender glass theme",
+        "dark obsidian-plum theme"
+      ],
+      "connects_to": [
+        "Top emblem/action cap",
+        "Navigation icon slots",
+        "Circular active indicator chip"
+      ]
+    },
+    {
+      "name": "Top sparkle cap slot",
+      "role": "Brand mark or AI/home anchor seated in a subtle top circular well",
+      "states_shown": [
+        "glass translucent cap",
+        "dark subtle cap"
+      ],
+      "connects_to": [
+        "Floating vertical pill rail"
+      ]
+    },
+    {
+      "name": "Navigation icon slots (Calendar, Chat, Folder, Analytics)",
+      "role": "Four primary destination triggers",
+      "states_shown": [
+        "active (Folder)",
+        "inactive (Calendar, Chat, Analytics)"
+      ],
+      "connects_to": [
+        "Circular active indicator chip"
+      ]
+    },
+    {
+      "name": "Circular active indicator chip",
+      "role": "Round pill container marking the active destination",
+      "states_shown": [
+        "glass frosted violet chip",
+        "dark solid white inverted chip"
+      ],
+      "connects_to": [
+        "Navigation icon slots"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "full-capsule vertical rail geometry (border-radius: 999px)",
+      "circular active chip nested with uniform inset padding",
+      "five evenly distributed vertical slots",
+      "top circular cap separating the sparkle emblem from lower routes"
+    ],
+    "links": [
+      "Both themes derive from identical capsule geometry and slot spacing while swapping material tokens (frosted glass rim vs solid dark matte + inverted white active disc).",
+      "The dark rail proves how much stronger polarity inversion (white disc on black) is than tonal tinting (violet disc on lavender glass) for active-state legibility."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Floating <nav> pill with flex-column gap and 9999px border-radius",
+      "Accessible tooltip popover triggered on hover and focus-visible for every icon button, plus aria-label and aria-current='page'",
+      "Increase dark-rail inactive icon luminance to >= 3.5:1 and strengthen glass-rail active chip contrast (e.g., solid white disc with violet icon)"
+    ],
+    "risks": [
+      "Pure icon-only nav without tooltips harms first-time discoverability",
+      "Low-contrast inactive icons on the dark rail (chat, analytics) fail WCAG 1.4.11 non-text 3:1",
+      "Top sparkle circular halo on the glass rail can be misread as a second active indicator"
+    ]
+  },
+  "pattern": {
+    "name": "Floating vertical icon-only pill rail (dual material study)",
+    "use_when": [
+      "Canvas-first creative tools, spatial/visionOS overlays, or floating workspace palettes where horizontal screen space is precious",
+      "Small 4-5 tool switchers paired with hover/focus tooltips"
+    ],
+    "avoid_when": [
+      "Content-heavy SaaS dashboards with abstract or unfamiliar sections",
+      "Touch-first interfaces where tooltips cannot clarify ambiguous icons"
+    ],
+    "must_preserve": [
+      "Unmistakable contrast distinction between the active circular chip and top logo/emblem well",
+      ">= 3:1 contrast on every inactive icon",
+      "Keyboard-focusable tooltips or an expand-to-labels toggle"
+    ],
+    "free_to_vary": [
+      "Material finish (frosted glass vs matte dark vs light)",
+      "Ambient edge glow and shadow",
+      "Icon style (solid vs outline)"
+    ],
+    "adaptation_examples": [
+      "Spatial design canvas: add right-aligned pill tooltips on hover/focus and brighten dark inactive icons to #A6A6B2.",
+      "AI studio toolbar: differentiate the top sparkle cap with a thin divider line so it clearly reads as brand/AI trigger rather than a second active tab."
+    ],
+    "failure_modes": [
+      "Dim inactive icons falling below 3:1 on dark tinted backgrounds",
+      "Top logo circle visually competing with the active circular chip",
+      "Ambiguous icon-only meanings without tooltips"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Compact five-icon floating vertical rail clearly fits a minimal tool or workspace switcher (sparkle, calendar, chat, files, analytics), though icon-only presentation leaves exact product context open."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Tactile frosted-lavender specular rim glassmorphism paired cleanly beside a sleek dark-plum matte rail with crisp circular active-disc inversion."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Active slot (folder) is clearly circled on the dark rail, but the glass rail's translucent active circle competes slightly with the top sparkle halo, and no labels, tooltips, or expanded state are provided."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Pure icon-only navigation with no text labels, hover tooltips, or expand toggle hurts discoverability, and inactive icons on the dark rail (chat, bottom chart) are visibly dim."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Exact geometric parity across glass and dark rails with clean vertical rhythm; minor icon-style mismatch between the duotone calendar and solid silhouettes."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Well-crafted side-by-side material exploration contrasting specular lavender glass against an obsidian-plum inverted-disc dark rail."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min n/a:1; secondary text min n/a:1; icon min 2.83:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 63,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 63,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-012",
+      "relation": "sibling icon-only light/dark navigation pair highlighting theme-parity geometry"
+    },
+    {
+      "id": "vixen-ui-071",
+      "relation": "sibling dark icon rail that adds hover flyout tooltips to solve icon-only discoverability"
+    }
+  ],
+  "lessons": [
+    "Comparing glass and solid dark themes side by side exposes a classic glassmorphism trap: a tinted translucent active circle is far weaker than an opaque inverted disc.",
+    "Never place a circular halo behind a top logo icon if circular chips also mark the active tab—separate brand marks with a divider or distinct shape."
+  ],
+  "tags": [
+    "rail",
+    "icon-only",
+    "glassmorphism",
+    "dark-mode",
+    "floating-pill",
+    "material-study",
+    "lavender"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What tooltips or expanded drawer accompany this rail in production?"
+  ]
+}

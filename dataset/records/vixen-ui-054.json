@@ -1,0 +1,362 @@
+{
+  "id": "vixen-ui-054",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Editorial serif and frosted-glass SaaS analytics workspace with golden hero card (RevenueX)",
+  "category": "dashboard / commerce analytics saas",
+  "source_files": [
+    "batch-05/img-08"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1101693127633270551/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'RevenueX' top-left; no designer handle visible.",
+  "contains_third_party_content": "Desert sunset backdrop photograph and rendered 3D consumer electronics thumbnails.",
+  "measured": {
+    "image_dimensions": "2160x3840",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FBFAF9",
+        "surface/tone (~22.8%, lum 0.958)"
+      ],
+      [
+        "#E9DBCA",
+        "surface/tone (~11.4%, lum 0.723)"
+      ],
+      [
+        "#CBC2BB",
+        "surface/tone (~3.5%, lum 0.547)"
+      ],
+      [
+        "#37261B",
+        "surface/tone (~3.5%, lum 0.023)"
+      ],
+      [
+        "#69462A",
+        "surface/tone (~2.4%, lum 0.075)"
+      ],
+      [
+        "#AA9489",
+        "surface/tone (~2.4%, lum 0.316)"
+      ],
+      [
+        "#704B2F",
+        "saturated accent (~6.4%, sat 0.58)"
+      ],
+      [
+        "#4C3525",
+        "saturated accent (~2.1%, sat 0.51)"
+      ],
+      [
+        "#F0C98A",
+        "saturated accent (~4.1%, sat 0.42)"
+      ],
+      [
+        "#D1A676",
+        "saturated accent (~0.8%, sat 0.44)"
+      ]
+    ],
+    "color_roles": "Warm desert-tinted frosted glass sidebar adjacent to a crisp off-white main surface, radiant warm gold-amber fluid hero banner, electric lime selection checkbox, and ink-black editorial typography.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Brand wordmark 'RevenueX' on frosted sidebar",
+        "role": "primary",
+        "bg": "#E5DAD0",
+        "fg": "#000000",
+        "ratio": 15.3,
+        "ratio_low": 15.3,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active sidebar item 'Dashboard' on white pill",
+        "role": "primary",
+        "bg": "#F9F6F2",
+        "fg": "#000000",
+        "ratio": 19.49,
+        "ratio_low": 19.49,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Page heading 'Performance Overview' (serif)",
+        "role": "primary",
+        "bg": "#F8F5F3",
+        "fg": "#000000",
+        "ratio": 19.39,
+        "ratio_low": 19.39,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Hero card title 'Explore your' (serif) on gold",
+        "role": "primary",
+        "bg": "#FFE997",
+        "fg": "#000000",
+        "ratio": 17.31,
+        "ratio_low": 17.31,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Selected product name 'Scope VR Glasses'",
+        "role": "primary",
+        "bg": "#FCFBFB",
+        "fg": "#000000",
+        "ratio": 20.34,
+        "ratio_low": 20.34,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Product SKU 'VSG-309'",
+        "role": "secondary",
+        "bg": "#FCFBFB",
+        "fg": "#9396A4",
+        "ratio": 2.85,
+        "ratio_low": 2.85,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Portrait marketing shot presenting a desktop SaaS window rotated ~12 degrees counter-clockwise over a desert sunset photograph, with roughly the rightmost 40% of the main dashboard cropped out of frame. Left translucent frosted-glass sidebar displays the 6-petal 'RevenueX' logo and four clearly labeled groups: 'Main' ('Dashboard' active in an elevated crisp white pill, Contracts, Analytics), 'Inboxes' (Clients, Personal, Sales Team—each paired with a US phone number), 'Other' (Messages with black '2' count pill, Performance Insights), 'Account' (Settings, Feedback), and a bottom user dropdown ('Evan Parker / evan.parker@gmail.com'). Main white canvas holds a top search bar ('Search data, reports, or products...' with '⌘ + Space' chip), an editorial serif header ('Performance Overview' + sans subtitle 'Your sales, growth, and insights — all in one place'), a large golden-silk promotional card labeled 'Analytics · Live data' with oversized serif headline 'Explore your performance' (italicized 'performance') and subtitle 'Dive into trends and product insights' (no actual metrics or CTA button inside; a real '$' KPI card to its right is cropped off), and a 'Product Performance' table below featuring multi-select checkboxes (indeterminate header minus, row 2 'Scope VR Glasses / VSG-309' checked in bright lime on a raised white row card), dark 3D product thumbnails, product names/SKUs, and cropped 'Total Ord...' unit counts. Row 5 duplicates row 1 ('Sonic Headphones / SPH-101').",
+    "hierarchy": "Oversized editorial serif 'Explore your performance' on warm gold dominates the frame, followed by 'Performance Overview', the elevated white 'Dashboard' nav pill, and the lime-checked 'Scope VR Glasses' row.",
+    "typography": "Distinctive high-contrast pairing of refined editorial serif display headings (with italic emphasis) and clean geometric sans-serif UI labels/phone numbers; exact typefaces unconfirmed.",
+    "iconography": "Crisp minimalist 1.5px monochrome line icons in sidebar and table header; dual black circular analytics badges on the gold hero; dark rounded 3D product thumbnails.",
+    "materials": "Translucent backdrop-blurred glass sidebar picking up warm sunset hues, crisp flat white workspace, luminous 3D fluid golden silk card surface, and subtle shadow lift on the selected table row.",
+    "background": "Warm desert sunset landscape behind a frosted-glass and off-white SaaS window."
+  },
+  "interpretation": {
+    "aesthetic": "Luxury editorial-meets-SaaS visual direction inspired by high-fashion print typography and macOS vibrancy.",
+    "implementation_notes": [
+      "Frosted sidebar uses CSS `backdrop-filter: blur(24px)` over an ambient wallpaper layer.",
+      "Editorial serif (e.g., Instrument Serif / Newsreader) paired with neutral sans (e.g., Inter / Geist) creates clear display-vs-utility separation.",
+      "Selected table row uses elevated white surface + lime checkbox state to clarify bulk-action targeting."
+    ],
+    "caveat": "Roughly 40% of the right-hand workspace (numeric KPI cards, order totals, revenue columns, bulk-action bar) is cropped off in the showcase presentation."
+  },
+  "concept_work": {
+    "essence": "Elevating a B2B commerce/CRM analytics dashboard with editorial serif typography, warm glass sidebar vibrancy, and tactile product-row selection.",
+    "what_makes_it_work": [
+      "Editorial serif headings immediately distinguish the product from generic sans-only SaaS templates.",
+      "Frosted warm sidebar with structured Main / Inboxes / Other / Account groups keeps phone-channel inboxes scannable.",
+      "Selected product row ('Scope VR Glasses') uses triple redundancy—lime fill, checkmark glyph, and elevated white row—for unmistakable state clarity."
+    ],
+    "gaps_to_make_it_work": [
+      "Replace or shrink the decorative 'Explore your performance' hero card—labeling it 'Analytics · Live data' while showing zero live data and no CTA button wastes prime above-the-fold real estate.",
+      "Change the search shortcut from '⌘ + Space' (reserved by macOS Spotlight) to '⌘ + K' or '/'.",
+      "Remove the duplicate 'Sonic Headphones (SPH-101)' row in Product Performance.",
+      "Show the full uncropped right side of the dashboard so real KPIs, order columns, and bulk selection actions can be evaluated."
+    ]
+  },
+  "components": [
+    {
+      "name": "Frosted-glass multi-group sidebar",
+      "role": "Primary navigation, phone-channel inboxes, unread counter, and user menu",
+      "states_shown": [
+        "active white pill (Dashboard)",
+        "unread badge (2)",
+        "default"
+      ],
+      "connects_to": [
+        "Top search bar",
+        "Product Performance table"
+      ]
+    },
+    {
+      "name": "Global search bar with shortcut",
+      "role": "Quick data, report, and product search",
+      "states_shown": [
+        "placeholder + '⌘ + Space' keycap"
+      ],
+      "connects_to": [
+        "Product Performance table"
+      ]
+    },
+    {
+      "name": "Golden editorial hero card",
+      "role": "Visual entry banner for analytics insights (currently non-interactive/data-free)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Cropped KPI card"
+      ]
+    },
+    {
+      "name": "Product Performance table",
+      "role": "Bulk-selectable SKU performance list with 3D product thumbnails",
+      "states_shown": [
+        "header indeterminate minus",
+        "row unchecked",
+        "row checked (lime + elevated white)"
+      ],
+      "connects_to": [
+        "Global search bar with shortcut"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Editorial serif display headings + geometric sans UI body",
+      "Warm frosted-glass sidebar over neutral white content surface",
+      "Soft 16-20px container radii",
+      "High-contrast ink black + electric lime selection accent"
+    ],
+    "links": [
+      "Editorial serif unites the page heading, hero banner headline, and Product Performance section title.",
+      "Elevated white card pills mark active context in both the sidebar ('Dashboard') and table ('Scope VR Glasses')."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Pair a variable display serif with a crisp UI sans and reserve serif strictly for H1/H2 headers (never numeric tables).",
+      "Convert the golden hero card into a compact KPI highlight or interactive drill-down with an explicit button.",
+      "Use standard web command-palette shortcut (`⌘K` / `Ctrl+K`) instead of `⌘ + Space`."
+    ],
+    "risks": [
+      "Frosted translucent sidebars over arbitrary user wallpapers can lose text contrast without a minimum opaque tint fallback.",
+      "Oversized decorative hero cards push operational tables below the fold on 13-inch laptop screens."
+    ]
+  },
+  "pattern": {
+    "name": "Editorial-serif SaaS workspace with frosted navigation",
+    "use_when": [
+      "Design-forward commerce, brand, or creator-economy SaaS tools want warm editorial polish without sacrificing crisp data-table legibility."
+    ],
+    "avoid_when": [
+      "High-density trading, observability, or ops consoles where decorative hero banners and glass backdrops add visual noise."
+    ],
+    "must_preserve": [
+      "Keep serif typography strictly on section headings while keeping table rows, SKUs, and numbers in clean sans-serif.",
+      "Maintain strong white-card contrast for selected rows and active navigation pills."
+    ],
+    "free_to_vary": [
+      "Backdrop warmth/tint",
+      "Hero card content (better used for live summary metrics)",
+      "Selection accent color"
+    ],
+    "adaptation_examples": [
+      "Luxury e-commerce merchant portal combining editorial headers with crisp SKU sales tables.",
+      "Boutique client CRM pairing warm frosted inbox navigation with deal pipelines."
+    ],
+    "failure_modes": [
+      "Burning 40% of above-the-fold dashboard area on a data-free marketing banner labeled 'Live data'.",
+      "Using OS-reserved shortcuts like '⌘ + Space' in web apps.",
+      "Cropping out the actual numerical data columns in concept presentations."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clearly reads as a sales/product analytics SaaS workspace, though a giant data-free promotional hero displaces real metrics above the fold."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Distinctive editorial serif-and-sans pairing, warm frosted sidebar, and refined spacing, limited by the heavy right-edge presentation crop."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean sidebar grouping and multi-select table semantics, but 'Analytics · Live data' shows no data, '⌘ + Space' collides with macOS Spotlight, and 'Sonic Headphones (SPH-101)' is duplicated."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Active nav pill, indeterminate header checkbox, and lime-selected row state are clear, but the hero lacks a CTA and the crop obscures numerical columns and bulk actions."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Cohesive serif heading rule, uniform line-icon weight, warm neutral palette, and crisp card elevation."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uncommon editorial serif typography and sunlit frosted-glass vibrancy stand out sharply from generic SaaS templates."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 15.3:1; secondary text min 2.85:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 68,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 68,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-049",
+      "relation": "SaaS dashboard mixing serif editorial accents with modern light-mode tables"
+    },
+    {
+      "id": "vixen-ui-056",
+      "relation": "Frosted-glass dashboard shell over atmospheric wallpaper"
+    }
+  ],
+  "lessons": [
+    "Editorial serif headings over clean sans-serif data tables create instant brand differentiation when kept strictly to display hierarchy.",
+    "Never label a decorative data-free banner 'Live data'—dashboards earn trust by putting real metrics above the fold.",
+    "Avoid keyboard shortcut hints that collide with OS defaults ('⌘ + Space' opens macOS Spotlight; use '⌘ + K')."
+  ],
+  "tags": [
+    "dashboard",
+    "saas",
+    "editorial-serif",
+    "frosted-glass",
+    "product-table",
+    "light-mode",
+    "cropped-showcase"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What KPI cards and table metrics appear in the cropped right 40% of the viewport?"
+  ]
+}

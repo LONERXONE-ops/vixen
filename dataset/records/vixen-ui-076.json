@@ -1,0 +1,355 @@
+{
+  "id": "vixen-ui-076",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Verba AI minimal light-mode prompt card with pastel mesh aura and starter chips",
+  "category": "ai-interface / prompt component",
+  "source_files": [
+    "batch-05/img-32"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1083678729121096393/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Product name 'Verba AI' in mockup; no creator credit visible.",
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1000x1500",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F4F4F4",
+        "surface/tone (~98.2%, lum 0.905)"
+      ],
+      [
+        "#D9DCF7",
+        "surface/tone (~0.4%, lum 0.728)"
+      ],
+      [
+        "#D9ECD9",
+        "surface/tone (~0.6%, lum 0.797)"
+      ],
+      [
+        "#454D52",
+        "surface/tone (~0.1%, lum 0.072)"
+      ],
+      [
+        "#888D90",
+        "surface/tone (~0.1%, lum 0.263)"
+      ],
+      [
+        "#71777B",
+        "surface/tone (~0.1%, lum 0.181)"
+      ]
+    ],
+    "color_roles": "Soft off-white backdrop, pure white outer shell, subtle pastel rainbow mesh gradient (peach, mint, sky blue, lilac) on the lower inner surface, charcoal primary title, warm mid-grey editorial heading and placeholder, and periwinkle-blue voice icon.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "App title 'Verba AI'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#454D52",
+        "ratio": 8.61,
+        "ratio_low": 8.61,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Subtitle 'Your AI-powered text assistant.'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#71777B",
+        "ratio": 4.53,
+        "ratio_low": 4.53,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Prompt heading 'How can I help you?'",
+        "role": "primary",
+        "bg": "#FEFEFD",
+        "fg": "#878B8C",
+        "ratio": 3.41,
+        "ratio_low": 3.37,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Chip 'Summarize this article'",
+        "role": "primary",
+        "bg": "#EAEEE8",
+        "fg": "#454D52",
+        "ratio": 7.36,
+        "ratio_low": 7.36,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Placeholder 'Ask something...'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#71777B",
+        "ratio": 4.54,
+        "ratio_low": 4.52,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Microphone button icon",
+        "role": "icon",
+        "bg": "#FBFBFB",
+        "fg": "#627CD9",
+        "ratio": 3.75,
+        "ratio_low": 3.75,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Centered vertical rounded card (~62% width, ~55% height) on a light off-white canvas. Top header region displays 'Verba AI' and subtitle 'Your AI-powered text assistant.'. Below sits a nested rounded container with a large blank white upper third transitioning into a soft pastel mesh glow at the bottom. Anchored in the lower half: serif heading 'How can I help you?', four translucent pill suggestion chips in two rows ('Summarize this article', 'Rewrite this text' / 'Translate', 'Explain'), and a bottom control row pairing a wide white pill text field ('Ask something...') with a circular white microphone button.",
+    "hierarchy": "Brand title at top, then the serif prompt question, suggestion chips, and bottom pill composer.",
+    "typography": "Clean geometric sans-serif for brand title, subtitle, chips, and placeholder paired with a high-contrast editorial serif for 'How can I help you?'. Typefaces unconfirmed.",
+    "iconography": "Single minimalist line/filled periwinkle microphone icon inside the circular right button.",
+    "materials": "Flat white outer card, softly blurred translucent pastel mesh inner card, frosted semi-transparent pill chips, and subtly elevated pure-white input pill.",
+    "background": "Solid neutral off-white studio backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Calm, editorial Apple-Intelligence-adjacent light minimalism.",
+    "implementation_notes": [
+      "Inner pastel glow achievable with layered CSS radial-gradients or blurred SVG mesh circles clipped to overflow: hidden.",
+      "Suggestion chips use semi-transparent neutral fills with subtle backdrop-filter blur over the pastel mesh."
+    ],
+    "caveat": "Inference based on static component showcase."
+  },
+  "concept_work": {
+    "essence": "A calm, distraction-free light-mode AI prompt widget that pairs editorial warmth (serif question + soft pastel glow) with four single-tap text-assistant intents.",
+    "what_makes_it_work": [
+      "Delicate pastel mesh gradient creates unmistakable 'AI magic' warmth without sacrificing light-mode calm or cluttering the surface with sci-fi gimmicks.",
+      "Starter chips ('Summarize this article', 'Rewrite this text', 'Translate', 'Explain') match the stated 'text assistant' purpose cleanly.",
+      "Pairing a serif prompt question with geometric sans UI labels gives the component a refined editorial personality."
+    ],
+    "gaps_to_make_it_work": [
+      "No text send/submit button is shown—only a voice microphone button sits next to 'Ask something...' on a product explicitly labeled a 'text assistant'.",
+      "Chips like 'Summarize this article' and 'Rewrite this text' assume source text or a URL, yet no paste, link, or file-attachment affordance exists in the composer.",
+      "Large empty white void occupies the top ~35% of the inner card with no thread history, context indicator, or status cue.",
+      "The serif heading 'How can I help you?' measures 3.37-3.41:1 (below 4.5:1 AA on white), while the periwinkle microphone icon measures 3.75:1."
+    ]
+  },
+  "components": [
+    {
+      "name": "Card header",
+      "role": "product identity and positioning",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Prompt container"
+      ]
+    },
+    {
+      "name": "Editorial prompt heading",
+      "role": "zero-state conversational invitation",
+      "states_shown": [
+        "empty/zero-state"
+      ],
+      "connects_to": [
+        "Suggestion chips"
+      ]
+    },
+    {
+      "name": "Suggestion chip group",
+      "role": "quick-intent prompt starters",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Prompt input pill"
+      ]
+    },
+    {
+      "name": "Prompt input pill",
+      "role": "freeform text entry",
+      "states_shown": [
+        "placeholder/empty"
+      ],
+      "connects_to": [
+        "Voice microphone button"
+      ]
+    },
+    {
+      "name": "Voice microphone button",
+      "role": "audio prompt trigger",
+      "states_shown": [
+        "idle"
+      ],
+      "connects_to": [
+        "Prompt input pill"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "extra-large rounded shell (~40px radius)",
+      "full-pill buttons and chips",
+      "pastel rainbow radial mesh",
+      "editorial serif + geometric sans pairing"
+    ],
+    "links": [
+      "Translucent chips visually float over the pastel mesh to tie quick intents to the AI surface.",
+      "Pure-white input pill and circular mic button share height and surface elevation to read as one bottom bar."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Single flex-column card component with layered CSS radial gradients for the ambient mesh.",
+      "Switch the circular mic button to a high-contrast submit arrow as soon as input text length > 0, and add an attach/URL button."
+    ],
+    "risks": [
+      "Low contrast on muted grey editorial heading and pastel-on-white icon states.",
+      "Users looking for a Submit button or file/article upload affordance hit friction immediately."
+    ]
+  },
+  "pattern": {
+    "name": "Pastel-aura zero-state AI prompt card",
+    "use_when": [
+      "Embedded AI sidebars, browser extensions, or lightweight writing-assistant modals where calm focus matters"
+    ],
+    "avoid_when": [
+      "Power-user workspaces requiring multi-thread history, model switching, or heavy document attachment workflows"
+    ],
+    "must_preserve": [
+      "High-legibility light surface keeping the pastel aura soft and peripheral",
+      "Domain-specific starter chips aligned with the product's core tasks",
+      "Clear visual grouping of input field and primary action button"
+    ],
+    "free_to_vary": [
+      "Serif vs sans heading style",
+      "Pastel mesh hues",
+      "Chip count and layout"
+    ],
+    "adaptation_examples": [
+      "Browser reading-companion popup that auto-attaches the active tab URL for 'Summarize this article'.",
+      "In-app document editor assistant popover for rewriting, translating, and explaining selected paragraphs."
+    ],
+    "failure_modes": [
+      "Showing only a voice mic without a text submit button or attachment affordance",
+      "Over-fading the prompt heading into low-contrast warm grey",
+      "Leaving an unexplained blank upper half in the card"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Immediately communicates a focused AI text assistant with four matching intent chips ('Summarize this article', 'Rewrite this text', 'Translate', 'Explain')."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Refined, serene light-mode composition with delicate pastel mesh and balanced radii; minor deductions for the empty upper void and soft-grey heading contrast."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean zero-state prompt-card conventions, but omits both a text submit button (showing only a mic for a text assistant) and any link/file attach control for article summarization."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Starter chips and input pill make entry obvious, but missing submit, attachment, and active conversation states leave the workflow incomplete."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Cohesive radii, translucent chip surfaces, clean spacing, and intentional serif-plus-sans hierarchy throughout."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar pastel-aura minimalist AI card pattern executed with quiet restraint."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.37:1; secondary text min 4.52:1; icon min 3.75:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 67,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 67,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-078",
+      "relation": "minimalist white AI chat card with pastel/warm glow"
+    },
+    {
+      "id": "vixen-ui-083",
+      "relation": "clean light-mode AI composer with pastel bottom aura and voice-only right CTA"
+    },
+    {
+      "id": "vixen-ui-079",
+      "relation": "light-mode desktop AI workspace with starter cards and attach control"
+    }
+  ],
+  "lessons": [
+    "A subtle pastel mesh on white communicates 'AI' far more calmly than neon dark-mode glows, provided text contrast stays crisp.",
+    "Every starter chip implying external input ('Summarize this article') needs a visible attachment, URL, or context-binding affordance.",
+    "Never omit a visible submit/send affordance on a text assistant—or show the active-typing state where the mic swaps to a Send arrow."
+  ],
+  "tags": [
+    "ai-interface",
+    "light-mode",
+    "minimal",
+    "prompt-composer",
+    "suggestion-chips",
+    "pastel-glow",
+    "writing-assistant"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Does the microphone icon morph into a send arrow once text is entered?",
+    "How does the card transition from zero-state to an active multi-turn transcript?"
+  ]
+}

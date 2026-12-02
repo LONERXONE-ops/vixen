@@ -1,0 +1,339 @@
+{
+  "id": "vixen-ui-101",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "In-app feature onboarding modal: app-connector hero banner with explicit soft-ask decline",
+  "category": "onboarding / modal",
+  "source_files": [
+    "batch-05/img-58"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/4592193946874419584/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "ChatGPT / OpenAI (app UI visible behind scrim); TestingCatalog (visible in sidebar)",
+  "contains_third_party_content": "Microsoft SharePoint, Google Drive, and Dropbox brand icons; ChatGPT desktop web interface in background.",
+  "measured": {
+    "image_dimensions": "2000x1029",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#7E7E7E",
+        "surface/tone (~80.9%, lum 0.21)"
+      ],
+      [
+        "#FEFEFE",
+        "surface/tone (~8.7%, lum 0.995)"
+      ],
+      [
+        "#C7EAF8",
+        "surface/tone (~4.6%, lum 0.779)"
+      ],
+      [
+        "#080808",
+        "surface/tone (~0.5%, lum 0.002)"
+      ],
+      [
+        "#399BFD",
+        "surface/tone (~0.8%, lum 0.315)"
+      ],
+      [
+        "#97DAFC",
+        "surface/tone (~0.3%, lum 0.639)"
+      ],
+      [
+        "#4CAFFC",
+        "saturated accent (~1.4%, sat 0.7)"
+      ],
+      [
+        "#90D8FC",
+        "saturated accent (~1.1%, sat 0.43)"
+      ]
+    ],
+    "color_roles": "Pure white modal body over a dark translucent app scrim; luminous cyan-blue gradient hero spotlights three recognizable third-party app tiles, while monochrome near-black and white pills separate the primary CTA from 'Not now'.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Modal headline 'Your apps, smarter chats'",
+        "role": "primary",
+        "bg": "#FDFDFD",
+        "fg": "#000000",
+        "ratio": 20.67,
+        "ratio_low": 20.65,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Body copy 'Find answers, summarize info...'",
+        "role": "secondary",
+        "bg": "#FDFDFD",
+        "fg": "#505050",
+        "ratio": 7.95,
+        "ratio_low": 6.76,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Secondary button 'Not now'",
+        "role": "primary",
+        "bg": "#FDFDFD",
+        "fg": "#020202",
+        "ratio": 20.52,
+        "ratio_low": 19.46,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button 'Connect apps'",
+        "role": "primary",
+        "bg": "#0B0B0B",
+        "fg": "#FFFFFF",
+        "ratio": 19.67,
+        "ratio_low": 18.88,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Close icon 'X'",
+        "role": "icon",
+        "bg": "#CDEAF6",
+        "fg": "#263D48",
+        "ratio": 9.11,
+        "ratio_low": 7.25,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full desktop ChatGPT interface dimmed behind a dark grey translucent scrim (~45% opacity) with a centered white rounded modal card. Top half is a bright cyan-to-sky-blue diagonal gradient banner containing three floating white rounded-square app icon tiles arranged in a subtle fan (SharePoint tilted left, Google Drive centered, Dropbox tilted right) and a dark 'X' close glyph at top-right. Bottom white section contains left-aligned bold headline 'Your apps, smarter chats', two-line body copy 'Find answers, summarize info, or get things done with tools you use every day.', and right-aligned pill buttons: outlined white 'Not now' beside solid black 'Connect apps'.",
+    "hierarchy": "Bright cyan hero banner and recognizable app logos grab attention first, stepping down cleanly to the bold headline, short benefit sentence, and solid black 'Connect apps' pill.",
+    "typography": "Clean sans-serif with semibold dark headline, readable medium-grey body copy, and crisp medium button labels. Exact typeface unconfirmed.",
+    "iconography": "Full-color brand marks for SharePoint, Google Drive, and Dropbox inside white tiles; minimalist 'X' close glyph.",
+    "materials": "Crisp white card with soft modal shadow over a translucent scrim; soft diffused light-blue mesh/linear gradient hero and softly shadowed floating app tiles.",
+    "background": "Dimmed live ChatGPT desktop web workspace."
+  },
+  "interpretation": {
+    "aesthetic": "Restrained, high-clarity consumer/prosumer feature-discovery modal that concentrates all color in the visual preview while keeping typography and actions strictly monochrome.",
+    "implementation_notes": [
+      "Trigger contextually after initial chat onboarding rather than blocking first-run signup.",
+      "Add a subtle one-line trust/reversibility note (e.g., 'You choose what to share — manage anytime in Settings') for enterprise/OAuth reassurance.",
+      "Give the top-right 'X' button a subtle circular hover/focus target over the gradient banner."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Introduce third-party app connectors in-context with instantly recognizable tool logos, a one-sentence value proposition, and zero-pressure accept/decline controls.",
+    "what_makes_it_work": [
+      "Three recognizable brand tiles (SharePoint, Google Drive, Dropbox) communicate integration value faster than prose alone.",
+      "Respectful decline architecture offers both an explicit 'Not now' pill and a top-right 'X' dismiss control.",
+      "Unmistakable black-filled 'Connect apps' primary pill versus white-outlined 'Not now' secondary pill.",
+      "Concise 4-word headline and 15-word description keep reading time under three seconds."
+    ],
+    "gaps_to_make_it_work": [
+      "Omits any privacy/permissions reassurance ('You control access'), which matters when asking users to connect cloud drives.",
+      "Does not tell users who click 'Not now' where to re-open Connectors later (e.g., Settings -> Connected apps).",
+      "Top-right 'X' icon sits directly on the light-cyan gradient without a subtle backing circle or visible hit-target frame."
+    ]
+  },
+  "components": [
+    {
+      "name": "Modal scrim & dialog container",
+      "role": "isolates feature announcement over the live workspace",
+      "states_shown": [
+        "open"
+      ],
+      "connects_to": [
+        "Connector logo hero banner"
+      ]
+    },
+    {
+      "name": "Connector logo hero banner",
+      "role": "blue gradient header showcasing fanned SharePoint, Google Drive, and Dropbox tiles plus top-right close 'X'",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Value-prop copy block"
+      ]
+    },
+    {
+      "name": "Value-prop copy block",
+      "role": "concise headline and single-sentence benefit summary",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Accept / decline pill pair"
+      ]
+    },
+    {
+      "name": "Accept / decline pill pair",
+      "role": "pairs outlined 'Not now' with solid-black 'Connect apps' CTA",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Value-prop copy block"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "monochrome near-black primary pill and hairline-outlined secondary pill matching the host ChatGPT UI",
+      "~16px modal corner radius with full-bleed top media header",
+      "dark translucent backdrop scrim"
+    ],
+    "links": [
+      "Applies the same soft-ask benefit-preview + explicit decline pattern seen on mobile in vixen-ui-044 to a desktop SaaS feature-discovery modal.",
+      "Matches host workspace typography and monochrome pills while isolating brand color inside the promo banner."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Focus-trapped modal dialog over workspace scrim with Escape and backdrop-click dismiss",
+      "Full-bleed CSS gradient header with three CSS-rotated SVG app tiles",
+      "Persist 'Not now' dismissal timestamp so the prompt does not nag repeatedly"
+    ],
+    "risks": [
+      "Users hesitant about OAuth cloud-drive permissions may click 'Not now' without a brief privacy reassurance",
+      "Users who dismiss may struggle to rediscover connectors later without a Settings pointer"
+    ]
+  },
+  "pattern": {
+    "name": "In-app feature-discovery soft-ask modal",
+    "use_when": [
+      "Announcing optional integrations, connectors, or permissions inside an active product session"
+    ],
+    "avoid_when": [
+      "Mandatory multi-step onboarding (use vixen-ui-102) or low-priority announcements better suited to a non-blocking banner"
+    ],
+    "must_preserve": [
+      "Concrete visual preview of the capability (real logos or UI outcome)",
+      "Short benefit-led copy",
+      "One dominant primary CTA paired with an explicit polite decline ('Not now') and close 'X'"
+    ],
+    "free_to_vary": [
+      "hero gradient palette",
+      "button alignment (right-aligned vs full-width stacked on mobile)",
+      "optional privacy reassurance footnote"
+    ],
+    "adaptation_examples": [
+      "Mobile permission soft-ask: pair a lock-screen notification preview with 'Turn on notifications' and 'Another time' as in vixen-ui-044.",
+      "Enterprise connector rollout: add a muted footnote 'Read-only until you choose files · Manage in Settings'."
+    ],
+    "failure_modes": [
+      "Dark-pattern decline copy ('No thanks, I hate productivity') or missing 'Not now' button",
+      "Interrupting users mid-task repeatedly after dismissal",
+      "Asking for sensitive OAuth access with zero clarity on what tools are supported"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Connector feature value and immediate accept/decline choices are obvious in seconds; adding a brief permissions/find-later note would make it complete."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp proportion, strong scrim separation, vibrant cyan logo banner, and unmistakable black-vs-white button contrast."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Follows soft-ask onboarding conventions (visual benefit preview, concise copy, single primary CTA, explicit 'Not now' + 'X'); minor gap is missing OAuth control reassurance."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear accept, decline, and close paths with crisp legibility; lacks indication of where to access connectors after dismissing."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Typography, pill radii, and monochrome actions match the dimmed host ChatGPT interface seamlessly."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Conventional feature-announcement modal executed with high visual restraint and clean fanned app tiles."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 18.88:1; secondary text min 6.76:1; icon min 7.25:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 80,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 80,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-044",
+      "relation": "mobile soft-ask onboarding modal sharing visual-benefit preview and explicit decline pattern"
+    },
+    {
+      "id": "vixen-ui-095",
+      "relation": "centered single-focus desktop onboarding modal framing"
+    }
+  ],
+  "lessons": [
+    "In feature-discovery modals, put all visual color in a concrete preview of the benefit (such as supported app logos) and keep buttons high-contrast monochrome.",
+    "Always pair a feature soft-ask with an honest, low-friction decline ('Not now') plus a close 'X', and hint where users can find the feature later.",
+    "When prompting users to connect external cloud storage, add a short privacy/control line to reduce OAuth hesitation."
+  ],
+  "tags": [
+    "onboarding",
+    "feature-discovery",
+    "modal",
+    "soft-ask",
+    "connectors",
+    "ai",
+    "light"
+  ],
+  "open_questions": [
+    "Original designer attribution within OpenAI/ChatGPT?",
+    "Does clicking 'Connect apps' open an inline connector picker or route to Settings?"
+  ]
+}

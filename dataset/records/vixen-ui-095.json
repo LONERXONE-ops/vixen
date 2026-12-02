@@ -1,0 +1,351 @@
+{
+  "id": "vixen-ui-095",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "2FA setup modal: QR scanner frame, manual key copy, and two-step footer",
+  "category": "authentication / onboarding",
+  "source_files": [
+    "batch-05/img-51"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/939282066046029302/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1200x900",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E7E7E7",
+        "surface/tone (~71.9%, lum 0.799)"
+      ],
+      [
+        "#FDFCFE",
+        "surface/tone (~25.1%, lum 0.978)"
+      ],
+      [
+        "#040307",
+        "surface/tone (~0.8%, lum 0.001)"
+      ],
+      [
+        "#161518",
+        "surface/tone (~0.3%, lum 0.008)"
+      ],
+      [
+        "#875BF8",
+        "surface/tone (~0.2%, lum 0.194)"
+      ],
+      [
+        "#998BBD",
+        "surface/tone (~0.1%, lum 0.289)"
+      ],
+      [
+        "#875BF8",
+        "saturated accent (~0.3%, sat 0.63)"
+      ]
+    ],
+    "color_roles": "Crisp white modal surface on pale neutral backdrop with a faint lavender top wash; saturated violet reserved for QR framing, secret-key border, active step dot, and the single primary Continue button.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Modal title '2FA setup'",
+        "role": "primary",
+        "bg": "#F9F7FD",
+        "fg": "#000004",
+        "ratio": 19.73,
+        "ratio_low": 19.73,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Subtitle 'Scan the image below...'",
+        "role": "secondary",
+        "bg": "#FBFAFE",
+        "fg": "#1A191E",
+        "ratio": 16.83,
+        "ratio_low": 14.66,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Manual secret key 'LKS7-28HS...'",
+        "role": "primary",
+        "bg": "#F7F4FE",
+        "fg": "#2F1177",
+        "ratio": 13.18,
+        "ratio_low": 12.01,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Secondary button 'Copy'",
+        "role": "primary",
+        "bg": "#FDFDFE",
+        "fg": "#0A0A0B",
+        "ratio": 19.55,
+        "ratio_low": 18.36,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Support button 'Need help?'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#060609",
+        "ratio": 20.01,
+        "ratio_low": 18.79,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button 'Continue'",
+        "role": "primary",
+        "bg": "#865BF8",
+        "fg": "#FFFFFF",
+        "ratio": 4.31,
+        "ratio_low": 4.31,
+        "fg_assumed": "white",
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Centered white rounded modal card on a light grey backdrop with an overlapping circular white close ('X') button at top-right. Stacked vertically: centered title '2FA setup', subtitle 'Scan the image below with your 2FA authenticator.', a square QR code framed by four rounded purple corner brackets and bisected by a horizontal violet line with a soft downward purple glow, a hairline horizontal divider with centered 'OR', label 'Manually enter the code below.', a side-by-side row pairing a purple-bordered pale-lavender secret-code field ('LKS7-28HS-J910-HAXX-72LA') with an outlined white 'Copy' button with dual-page icon, and a hairline-separated footer containing an outlined 'Need help?' button with lifebuoy icon on the left, a two-dot step indicator (first dot purple, second pale grey) center-right, and a filled violet 'Continue' button on the right.",
+    "hierarchy": "Centered QR code is the visual anchor, followed by the bold '2FA setup' heading, the purple-accented manual secret key, and the solid violet 'Continue' CTA over outlined 'Copy' and 'Need help?' controls.",
+    "typography": "Clean geometric sans-serif for headings, body, and buttons; spaced uppercase monospace-like rendering in deep violet for the hyphenated manual setup code. Exact typeface unconfirmed.",
+    "iconography": "Thin-stroke outline icons for close ('X'), clipboard copy, and lifebuoy help; geometric rounded corner brackets framing the QR code.",
+    "materials": "Soft diffused card elevation, subtle top-edge lavender gradient tint, and a translucent purple horizontal scan glow overlaid across the lower half of the QR code.",
+    "background": "Solid neutral light grey."
+  },
+  "interpretation": {
+    "aesthetic": "Modern SaaS security modal with polished micro-detail (subtle lavender tint and scan-line visual cue) keeping a technical setup task approachable.",
+    "implementation_notes": [
+      "QR code should be generated client-side or via an authenticated otpauth:// URI, keeping any decorative scan animation translucent or disabled on hover/focus so phone cameras can lock reliably.",
+      "Manual secret field should use read-only selection plus navigator.clipboard.writeText with an inline 'Copied' confirmation state on the Copy button.",
+      "Step indicator implies a 2-step wizard where step 2 collects the 6-digit verification code before enabling 2FA."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Unite primary QR enrollment and manual-key fallback in one calm, single-focus modal with clear help and progression affordances.",
+    "what_makes_it_work": [
+      "Provides both QR scanning and a hyphenated manual entry key paired with a dedicated Copy button.",
+      "Clear single primary CTA ('Continue') contrasted against outlined secondary actions ('Copy', 'Need help?').",
+      "Includes both a top-right dismiss control ('X') and a contextual 'Need help?' escape hatch for users unfamiliar with authenticator apps.",
+      "Two-dot progress indicator signals that scanning is step 1 of a short 2-step sequence."
+    ],
+    "gaps_to_make_it_work": [
+      "The decorative violet laser-scan line and purple glow sit directly over QR code modules, which can interfere with mobile camera recognition in production.",
+      "The read-only secret code container uses a violet border that closely resembles an active text-input focus ring.",
+      "No 'Copied' confirmation feedback state or step 2 (code verification) view is shown.",
+      "The two-dot progress indicator lacks text labels (e.g., '1. Scan · 2. Verify') and the inactive grey dot is visually faint.",
+      "Primary 'Continue' button (#FFFFFF on #865BF8) measures 4.31:1 (just shy of WCAG AA 4.5:1); darkening the violet slightly clears AA easily."
+    ]
+  },
+  "components": [
+    {
+      "name": "Modal header & dismiss button",
+      "role": "frames the 2FA setup task and provides an overlapping circular close control",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "QR scanner block"
+      ]
+    },
+    {
+      "name": "QR scanner block",
+      "role": "displays scannable TOTP QR code with corner viewfinder brackets and scan-line accent",
+      "states_shown": [
+        "default (scan graphic active)"
+      ],
+      "connects_to": [
+        "Manual key fallback row"
+      ]
+    },
+    {
+      "name": "Manual key fallback row",
+      "role": "displays hyphenated setup secret with one-click Copy button after an 'OR' divider",
+      "states_shown": [
+        "default (uncopied)"
+      ],
+      "connects_to": [
+        "Modal footer navigation"
+      ]
+    },
+    {
+      "name": "Modal footer navigation",
+      "role": "pairs 'Need help?' support trigger, 2-step dot progress, and primary 'Continue' CTA",
+      "states_shown": [
+        "step 1 of 2 active"
+      ],
+      "connects_to": [
+        "Manual key fallback row"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "white modal surface with pale-lavender top wash",
+      "single violet brand accent for brackets, key border, active dot, and primary CTA",
+      "8px-10px control radii inside a larger ~18px modal radius",
+      "1px cool-grey hairline dividers and secondary button outlines"
+    ],
+    "links": [
+      "Violet accent links the QR scan frame, manual secret key, step-1 progress dot, and the primary 'Continue' action into one visual path.",
+      "Hairline 'OR' divider structurally separates camera scan from manual clipboard entry."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Centered dialog with focus trap and top-right close button",
+      "Render QR code with generous quiet zone and place any scan accent strictly outside or at minimal opacity",
+      "Read-only input/code block wired to Clipboard API with transient 'Copied!' state",
+      "Two-step modal state machine transitioning to 6-digit OTP verification on Continue"
+    ],
+    "risks": [
+      "Overlaying a colored gradient glow across QR modules can break low-light camera scanning",
+      "Users may try to type into the violet-bordered secret field instead of copying it",
+      "White text on bright violet primary button should be verified for >=4.5:1 WCAG AA contrast"
+    ]
+  },
+  "pattern": {
+    "name": "Dual-path 2FA enrollment modal (QR + copyable manual secret)",
+    "use_when": [
+      "Enrolling users in TOTP authenticator-app two-factor authentication",
+      "Security onboarding flows where some users cannot scan a QR code on the same device"
+    ],
+    "avoid_when": [
+      "Mobile-only native flows where scanning the device's own screen is impossible (lead with deep-link + manual copy instead)"
+    ],
+    "must_preserve": [
+      "QR code with unobstructed quiet zone alongside manual fallback key and Copy button",
+      "Clear distinction between primary Continue and secondary Help/Copy controls",
+      "Visible dismiss and support paths"
+    ],
+    "free_to_vary": [
+      "brand accent color",
+      "corner bracket decoration",
+      "step indicator style (dots vs numbered labels)"
+    ],
+    "adaptation_examples": [
+      "Mobile browser: collapse QR by default and elevate 'Open authenticator app' + 'Copy setup key'.",
+      "Enterprise SSO setup: add named step labels ('1. Pair device', '2. Verify code', '3. Save recovery codes')."
+    ],
+    "failure_modes": [
+      "Decorative graphics obscuring QR code modules",
+      "Missing manual secret fallback for same-device users",
+      "No clipboard confirmation state after clicking Copy"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "2FA enrollment purpose, dual QR/manual options, help link, and step progression are clear within seconds."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean card proportions, restrained lavender-violet accent, and crisp alignment; only minor flaw is the scan glow overlapping QR modules."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Follows 2FA setup conventions (QR + manual fallback + Copy + Help + dismiss + step dots); minor deduction for focus-ring styling on a read-only secret box and graphic overlay across QR modules."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Primary, fallback, help, and dismiss paths are obvious; copied confirmation feedback and step 2 error/verification states are not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform radii, thin icon stroke weight, hairline dividers, and single violet accent role across the modal."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Conventional 2FA enrollment modal refined with corner viewfinder brackets and a subtle top lavender wash."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 4.31:1; secondary text min 14.66:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 74,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 74,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-099",
+      "relation": "companion step 2 OTP verification modal in a 2FA flow"
+    },
+    {
+      "id": "vixen-ui-098",
+      "relation": "account security settings context that triggers 2FA setup"
+    }
+  ],
+  "lessons": [
+    "Always pair a 2FA QR code with a hyphenated manual secret key and dedicated Copy button for users enrolling on a single device.",
+    "Keep decorative scan lines or tint overlays off actual QR data modules so camera recognition never degrades.",
+    "Style read-only copyable secrets differently from focused text inputs so users do not try to edit them."
+  ],
+  "tags": [
+    "2fa",
+    "authentication",
+    "onboarding",
+    "modal",
+    "qr-code",
+    "security",
+    "light"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Does step 2 show a recovery-codes screen after OTP verification?"
+  ]
+}

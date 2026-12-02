@@ -1,0 +1,369 @@
+{
+  "id": "vixen-ui-061",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Lavender minimal balance & spending home: single-accent card stack",
+  "category": "mobile fintech / personal finance",
+  "source_files": [
+    "batch-05/img-15"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1131318368933328774/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Header displays user/brand name 'Vela' with circular 'V' monogram; no creator credit visible.",
+  "contains_third_party_content": "Whole Foods and Acme Inc merchant names (text only).",
+  "measured": {
+    "image_dimensions": "2000x3000",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FDFDFF",
+        "surface/tone (~52.9%, lum 0.981)"
+      ],
+      [
+        "#DDD6F3",
+        "surface/tone (~20%, lum 0.702)"
+      ],
+      [
+        "#B9A7E8",
+        "surface/tone (~11.8%, lum 0.438)"
+      ],
+      [
+        "#09090C",
+        "surface/tone (~4.2%, lum 0.003)"
+      ],
+      [
+        "#1D1533",
+        "surface/tone (~0.8%, lum 0.01)"
+      ],
+      [
+        "#6C3CE0",
+        "surface/tone (~0.6%, lum 0.118)"
+      ],
+      [
+        "#AA92E6",
+        "saturated accent (~1.6%, sat 0.37)"
+      ],
+      [
+        "#6C3CE0",
+        "saturated accent (~0.6%, sat 0.73)"
+      ],
+      [
+        "#917CC6",
+        "saturated accent (~0.2%, sat 0.38)"
+      ]
+    ],
+    "color_roles": "Crisp white cards on a whisper-lavender canvas, unified by one saturated electric-violet accent for the avatar, delta pill, sparkline, icons, 'See all' link, and active Home tab.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Hero balance '$24,806.20'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#0A0322",
+        "ratio": 19.96,
+        "ratio_low": 19.2,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Delta pill '+12.4%' (white on violet)",
+        "role": "primary",
+        "bg": "#6C3CE0",
+        "fg": "#FFFFFF",
+        "ratio": 6.24,
+        "ratio_low": 6.24,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Mini-stat value '$3,120'",
+        "role": "primary",
+        "bg": "#FEFEFF",
+        "fg": "#0A0222",
+        "ratio": 19.99,
+        "ratio_low": 19.33,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Mini-stat label 'Spent'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#757182",
+        "ratio": 4.73,
+        "ratio_low": 4.25,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Transaction title 'Whole Foods'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#080120",
+        "ratio": 20.19,
+        "ratio_low": 19.55,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction subtitle 'Groceries · Today'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#746F81",
+        "ratio": 4.82,
+        "ratio_low": 4.41,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Soft lavender-to-white radial presentation backdrop holding one centered black-bezeled iPhone. Top bar: circular violet 'V' monogram, 'Good morning' / 'Vela', circular white bell icon button with a violet unread dot. Below: full-width white bordered card showing 'Total balance', bold '$24,806.20', solid violet '+12.4%' pill, and a simple ascending zigzag violet sparkline on the right. Middle row: 3 equal white rounded cards—'$3,120 Spent', '$8,400 Saved', '$12.1k Invested'. Lower white card: 'Recent' heading + violet 'See all' link above 3 divider-separated rows with pale lavender rounded-square icon tiles—'Whole Foods' ('Groceries · Today', '-$86.40'), 'Salary' ('Acme Inc · Yesterday', '+$4,200'), 'Transfer to Mia' ('Personal · Mon', '-$250.00'). Bottom white tab bar with 4 icon-plus-label tabs: 'Home' (active violet outline + bold violet label), 'Stats', 'Add' (+), and 'Profile'.",
+    "hierarchy": "Total balance leads clearly, followed by the 3-column financial summary strip, the Recent transactions card, and the anchored bottom tab bar.",
+    "typography": "Clean geometric sans-serif with heavy tabular figures for currency totals and medium-grey secondary captions. Typeface unconfirmed.",
+    "iconography": "Consistent medium-stroke outline icons in violet inside soft lavender tiles (cart, bolt, paper plane) and neutral grey inactive nav icons.",
+    "materials": "Flat white cards with hairline light-grey borders on an ultra-pale lilac surface; no heavy drop shadows.",
+    "background": "Smooth soft lavender radial gradient presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Calm, approachable minimalist fintech relying on generous whitespace and a disciplined single-accent violet system.",
+    "implementation_notes": [
+      "Three-column summary row uses an equal-width 3-track CSS Grid with consistent card padding and border tokens.",
+      "Hairline borders replace drop shadows to keep card edges crisp on near-white backgrounds."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Distills a personal finance home screen down to four quiet, high-contrast modules—balance, 3-bucket summary, recent ledger, and labeled 4-tab bar—powered by one violet accent.",
+    "what_makes_it_work": [
+      "Single-accent violet discipline prevents visual noise and makes active/interactive elements ('+12.4%', 'See all', 'Home') immediately identifiable.",
+      "High-contrast near-black typography on pure white cards delivers effortless readability.",
+      "Labeled 4-tab bottom bar with a dedicated 'Add' tab keeps navigation self-explanatory."
+    ],
+    "gaps_to_make_it_work": [
+      "The 3-card strip mixes an un-timed flow metric ('Spent'—this week? this month?) alongside stock balances ('Saved', 'Invested'), and mixes full numbers ('$8,400') with abbreviated '$12.1k'.",
+      "The zigzag sparkline lacks timeframe, baseline, or interactive scrub cues, reading as decorative filler.",
+      "Decimal formatting is inconsistent across transactions ('+$4,200' drops '.00' while '-$86.40' and '-$250.00' include cents), and credits/debits share identical near-black text color.",
+      "Only one screen and static state are shown; no direct transfer/pay shortcut exists outside the generic 'Add' tab."
+    ]
+  },
+  "components": [
+    {
+      "name": "Greeting & notification header",
+      "role": "user identity and alert entry point",
+      "states_shown": [
+        "unread violet dot on bell"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Hero balance card with sparkline",
+      "role": "displays total balance, percentage growth, and directional trend",
+      "states_shown": [
+        "positive +12.4%"
+      ],
+      "connects_to": [
+        "3-column summary cards"
+      ]
+    },
+    {
+      "name": "3-column summary cards",
+      "role": "quick glance at Spent, Saved, and Invested buckets",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Stats tab"
+      ]
+    },
+    {
+      "name": "Recent activity card",
+      "role": "lists latest categorized transactions",
+      "states_shown": [
+        "3 rows with category icons"
+      ],
+      "connects_to": [
+        "See all link"
+      ]
+    },
+    {
+      "name": "4-tab labeled bottom bar",
+      "role": "top-level app navigation and transaction entry",
+      "states_shown": [
+        "Home active (violet + bold)",
+        "Stats/Add/Profile inactive"
+      ],
+      "connects_to": [
+        "Home",
+        "Stats",
+        "Add",
+        "Profile"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "electric violet primary accent",
+      "pale lavender icon tint",
+      "white bordered card surface",
+      "16-20px card corner radius",
+      "uniform 1.5-2px outline icons"
+    ],
+    "links": [
+      "Electric violet ties the avatar, delta badge, sparkline, transaction icons, 'See all', and active tab into one coherent visual thread."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Single CSS custom property for brand violet plus tinted surface opacity step",
+      "Standardized Intl.NumberFormat currency helper enforcing consistent decimal precision",
+      "Replace decorative SVG zigzag with real data-driven sparkline and timeframe label"
+    ],
+    "risks": [
+      "Mixing un-timed 'Spent' with cumulative 'Saved'/'Invested' confuses users about how totals reconcile",
+      "Credit/debit amounts in identical black rely solely on tiny '+'/'-' glyphs for differentiation"
+    ]
+  },
+  "pattern": {
+    "name": "Single-accent minimal finance overview",
+    "use_when": [
+      "An everyday personal finance or budgeting app prioritizes calm scannability and low cognitive load on launch"
+    ],
+    "avoid_when": [
+      "Users need immediate multi-card switching, P2P transfers, or trading controls from the home screen"
+    ],
+    "must_preserve": [
+      "Clear vertical hierarchy: balance -> summary strip -> recent ledger",
+      "High-contrast dark text on crisp white bordered cards",
+      "Labeled bottom navigation with clear active weight and color"
+    ],
+    "free_to_vary": [
+      "Single brand accent hue (violet, cobalt, emerald)",
+      "Whether sparkline sits beside or beneath the balance",
+      "Number of recent transactions visible before scrolling"
+    ],
+    "adaptation_examples": [
+      "Student budget tracker showing Balance, Monthly Budget Left, Savings Goal, and Debt Paid.",
+      "Solo freelancer finance home showing Net Cash, Taxes Reserved, and Invoices Due."
+    ],
+    "failure_modes": [
+      "Mixing flow metrics ('Spent') with stock metrics ('Saved') without timeframe labels",
+      "Inconsistent number abbreviation ('$8,400' next to '$12.1k')",
+      "Decorative sparklines with no period or scale"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Personal finance home overview (balance, 3-bucket summary, recent activity, bottom nav) is immediately clear."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Very clean, airy card composition with disciplined single-accent violet palette and crisp typography; sparkline feels somewhat simplistic."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Core personal-finance layout works, but 'Spent' lacks a timeframe and mixes flows with stocks ('Saved', 'Invested'), precision mixes '$8,400' with '$12.1k', '+$4,200' omits cents, and the sparkline has no period."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Labeled bottom nav and 'See all' link are clear, but only one static state is shown and there are no direct transfer/pay shortcuts on Home."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Tight visual consistency across card borders, radii, stroke weights, and single-accent color roles; minor number-formatting variance."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Polished, restrained lavender minimalist execution of a familiar personal-finance home pattern."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 6.24:1; secondary text min 4.25:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 5; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 71,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 71,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-060",
+      "relation": "light-mode pastel finance home comparison"
+    },
+    {
+      "id": "vixen-ui-064",
+      "relation": "minimal single-screen mobile wallet home"
+    },
+    {
+      "id": "vixen-ui-066",
+      "relation": "personal finance home with full multi-screen suite"
+    }
+  ],
+  "lessons": [
+    "Always label the timeframe on flow metrics ('Spent this month') when placing them next to stock balances ('Saved', 'Invested').",
+    "Use one consistent currency precision rule across summary cards and transaction rows.",
+    "Single-accent color restraint plus hairline white cards yields high contrast and fast visual hierarchy."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "minimal",
+    "lavender",
+    "light-mode",
+    "balance-card",
+    "personal-finance"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What time window do '+12.4%', the sparkline, and '$3,120 Spent' represent?"
+  ]
+}

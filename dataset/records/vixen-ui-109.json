@@ -1,0 +1,361 @@
+{
+  "id": "vixen-ui-109",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Retro-tech hardware bento: 3-row alternating wide/narrow product cards on pastel mesh",
+  "category": "bento grid / product showcase",
+  "source_files": [
+    "batch-05/img-66"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1096696946786362564/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Hardware badge 'TINGFX' visible on bottom-right accessory render",
+  "contains_third_party_content": "Grand Theft Auto VI logo/key art with Korean UI prompt on handheld screen, Rabbit R1-inspired orange AI device ('hello, friend'), Playdate-inspired yellow crank handheld, mechanical keyboard photo.",
+  "measured": {
+    "image_dimensions": "3240x4050",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FFFFFF",
+        "surface/tone (~35%, lum 0.998)"
+      ],
+      [
+        "#D5D8B9",
+        "surface/tone (~6.3%, lum 0.67)"
+      ],
+      [
+        "#86ABEA",
+        "surface/tone (~7.1%, lum 0.402)"
+      ],
+      [
+        "#030503",
+        "surface/tone (~2.8%, lum 0.001)"
+      ],
+      [
+        "#C6D7F4",
+        "surface/tone (~2.3%, lum 0.674)"
+      ],
+      [
+        "#E6E8D7",
+        "surface/tone (~2.2%, lum 0.798)"
+      ],
+      [
+        "#8CB0EB",
+        "saturated accent (~8.7%, sat 0.4)"
+      ],
+      [
+        "#FD7404",
+        "saturated accent (~0.5%, sat 0.98)"
+      ],
+      [
+        "#F8B105",
+        "saturated accent (~0.5%, sat 0.98)"
+      ],
+      [
+        "#560304",
+        "saturated accent (~0.3%, sat 0.97)"
+      ]
+    ],
+    "color_roles": "Pure white floating cards sit over a soft sage-green-to-periwinkle-blue atmospheric gradient canvas; bold black uppercase typography anchors every card while warm amber-gold is used exclusively for the underlined 'Know more' CTA links—creating a severe white-on-gold/gold-on-white contrast trap.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Headline 'TYPE SMARTER. PLAY LONGER.'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "ratio": 21,
+        "ratio_low": 21,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA link 'Know more' (gold on white)",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#EAB308",
+        "ratio": 1.92,
+        "ratio_low": 1.92,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA arrow icon",
+        "role": "icon",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "ratio": 21,
+        "ratio_low": 21,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Body copy 'Classic gaming vibes...'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#737373",
+        "ratio": 4.74,
+        "ratio_low": 4.74,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Headline 'SAY HELLO TO SMART LIVING.'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "ratio": 21,
+        "ratio_low": 21,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA link 'Know more' row 2",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#EAB308",
+        "ratio": 1.92,
+        "ratio_low": 1.92,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Three-row alternating asymmetric bento grid (2 cards per row: ~65/35 wide-left/narrow-right in Row 1, ~35/65 narrow-left/wide-right in Row 2, ~65/35 wide-left/narrow-right in Row 3) centered over a soft diagonal pastel mesh background. Every card is pure white with uniform rounded corners, tight gutters, and soft ambient shadows. Row 1: 'TYPE SMARTER. PLAY LONGER.' with angled green mechanical keyboard on right; 'POCKET-SIZE NOSTALGIA.' with yellow crank handheld cropped at bottom. Row 2: 'CONTROL EVERY MOVE.' with transparent handheld cropped at top; 'SAY HELLO TO SMART LIVING.' with vivid orange square AI handheld ('hello, friend') on right. Row 3: 'RETRO GAMES. MODERN FEEL.' with white handheld displaying GTA VI art on left; 'POWER YOUR PLAY.' with a tiny chrome/orange hardware accessory ('TINGFX') tucked into the bottom-right corner leaving large empty white space.",
+    "hierarchy": "Alternating wide cards act as row anchors, creating a clean Z-pattern eye path down the page; bold all-caps headlines dominate each tile ahead of short 2-line descriptions and the gold 'Know more ->' link.",
+    "typography": "Heavy condensed/geometric uppercase sans-serif for punchy 2-3 line headlines ('TYPE SMARTER. PLAY LONGER.'), small neutral-grey sans-serif for descriptions, and small underlined yellow-gold text for 'Know more'. Typeface unconfirmed.",
+    "iconography": "Thin black right-pointing arrow paired with every 'Know more' link.",
+    "materials": "Crisp matte white cards with subtle soft elevation shadows floating over a blurred pastel sage/cream/periwinkle mesh backdrop; glossy and matte hardware product photography/renders.",
+    "background": "Diagonal pastel mesh gradient shifting from muted sage-olive top-left through warm ivory to soft cornflower blue bottom-right."
+  },
+  "interpretation": {
+    "aesthetic": "Editorial industrial-design hardware showcase inspired by Teenage Engineering / Nothing / Apple product feature grids.",
+    "implementation_notes": [
+      "Three-row CSS Grid with alternating `grid-template-columns` or a 12-column grid using `col-span-8` / `col-span-4` swaps per row.",
+      "Products are cleanly masked PNGs anchored to card edges with `overflow: hidden`."
+    ],
+    "caveat": "Inference from static concept; several device renders contain mirrored/AI-garbled screen text indicating speculative mockup assets."
+  },
+  "concept_work": {
+    "essence": "An alternating 65/35 zig-zag bento rhythm over a calm pastel mesh gives six diverse hardware products crisp editorial pacing, undermined critically by illegible gold-on-white CTA text and uneven asset polish.",
+    "what_makes_it_work": [
+      "Alternating wide/narrow pairs across three rows (65/35 -> 35/65 -> 65/35) prevents visual monotony and balances optical weight left-to-right.",
+      "Punchy, uniform editorial formula (bold uppercase headline + 2-line benefit + inline link) creates rapid scannability.",
+      "Pure white cards over a gentle colored mesh let varied hardware colors (forest green, yellow, translucent grey, bright orange) coexist cleanly."
+    ],
+    "gaps_to_make_it_work": [
+      "Critical accessibility failure (CF1): primary CTA link 'Know more' is rendered in bright yellow-gold on pure white, measuring well below 3:1 contrast—even though the black arrow beside it is crisp.",
+      "Asset authenticity & coherence issues: the yellow handheld displays mirrored gibberish ('HT3 2ST.0'), the transparent console has reversed text ('nimba'), and 'RETRO GAMES. MODERN FEEL.' features unreleased modern AAA 'Grand Theft Auto VI' with Korean prompt text.",
+      "Row 3 right ('POWER YOUR PLAY.') has an awkward empty white void because its tiny accessory is pushed far into the bottom-right corner while 'Know more' drops to the bottom-left.",
+      "Minor kerning/clipping issue on the period after 'MODERN FEEL.'."
+    ]
+  },
+  "components": [
+    {
+      "name": "Wide horizontal product card (65%)",
+      "role": "primary hardware spotlight with side-by-side copy and cropped device",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Inline 'Know more' CTA"
+      ]
+    },
+    {
+      "name": "Narrow vertical product card (35%)",
+      "role": "supporting hardware spotlight with stacked copy and top/bottom cropped device",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Inline 'Know more' CTA"
+      ]
+    },
+    {
+      "name": "Inline 'Know more' CTA",
+      "role": "card-level navigation trigger (gold text + black arrow)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Wide horizontal product card (65%)",
+        "Narrow vertical product card (35%)"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pastel sage-to-periwinkle mesh backdrop",
+      "pure white elevated cards with uniform radius and gutter",
+      "heavy all-caps black headline style",
+      "gold underlined link + black right-arrow CTA pattern"
+    ],
+    "links": [
+      "Every card terminates in the exact same 'Know more ->' link component, tying six distinct gadgets into one catalog.",
+      "Wide/narrow row alternation creates a self-balancing visual zigzag without needing an overarching section header."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "12-column CSS Grid with `8/4`, `4/8`, `8/4` column spans per row and uniform `16px` gap",
+      "Darken link token from bright gold to deep amber/ochre (#8A5A00 or darker) or pure black with gold underline to fix WCAG contrast immediately",
+      "Swap AI/mirrored placeholder device renders for real high-res transparent product photos"
+    ],
+    "risks": [
+      "Gold-on-white CTA text fails accessibility audits outright",
+      "Third-party trademarked hardware silhouettes (Rabbit R1, Playdate) and GTA VI artwork cannot be used commercially without rights"
+    ]
+  },
+  "pattern": {
+    "name": "Alternating 65/35 zig-zag hardware bento",
+    "use_when": [
+      "Multi-product hardware or accessory catalogs presenting 4-6 distinct items with concise taglines and detail links"
+    ],
+    "avoid_when": [
+      "Side-by-side spec comparison where users need equal framing and prices"
+    ],
+    "must_preserve": [
+      "Alternating wide/narrow column ratio per row so vertical weight balances",
+      "Pure neutral card surfaces when hardware photography introduces multiple saturated hues",
+      "High-contrast accessible color for repeated inline card CTAs"
+    ],
+    "free_to_vary": [
+      "backdrop mesh colors",
+      "number of row pairs (2 to 4)",
+      "CTA wording ('Explore', 'Shop now', 'View specs')"
+    ],
+    "adaptation_examples": [
+      "Desk-setup e-commerce grid: mechanical keyboard, monitor light bar, wrist rest, USB-C hub alternating 65/35 with dark charcoal CTAs.",
+      "Smart-home hardware showcase: thermostat, camera, hub, sensor cards on neutral white over subtle frosted tint."
+    ],
+    "failure_modes": [
+      "Styling primary text links in yellow/gold on pure white backgrounds",
+      "Using undersized product cutouts that leave hollow voids inside 35% cards",
+      "Pairing contradictory visuals (modern AAA game art inside a 'Retro Games' card)"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly a 6-item hardware and gaming accessory showcase with clear per-card entry links."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp alternating 65/35 cadence, clean mesh backdrop, and sharp typography, held back by the hollow bottom-right card and mirrored/cropped renders."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Good product-card hierarchy and explicit links, weakened by mismatched 'Retro Games' GTA VI art, mirrored device text, and generic 'Know more' copy."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clear card-level 'Know more ->' affordances across all six items, but low-contrast gold link text harms legibility and no hover/price cues are shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Consistent card radii, gutters, typography, and CTA placement (only the bottom-right card breaks vertical rhythm by pushing its link to the bottom edge)."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Well-executed alternating editorial bento over pastel mesh, borrowing a familiar Apple/Nothing hardware layout."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 1.92:1; secondary text min 4.74:1; icon min 21:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 65,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": false,
+        "detail": [
+          "CTA link 'Know more' (gold on white): 1.92-1.92:1",
+          "CTA link 'Know more' row 2: 1.92-1.92:1"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 65,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-105",
+      "relation": "product-led hardware/gear bento using neutral cards to isolate colorful industrial renders"
+    },
+    {
+      "id": "vixen-ui-112",
+      "relation": "white-card feature grid with clean editorial text hierarchy"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "asymmetric bento panel layout with consistent corner radii"
+    }
+  ],
+  "lessons": [
+    "An alternating 65/35 -> 35/65 -> 65/35 two-card row rhythm is one of the cleanest, lowest-CSS-effort ways to achieve bento asymmetry.",
+    "Never use yellow or bright gold text for primary links on white cards—keep the text dark charcoal/black (>=4.5:1) and apply gold only to a thicker underline or icon accent.",
+    "Match product photography scale and content literally to each card's headline: mirrored screen text and a modern GTA VI screen inside 'Retro Games' break user trust."
+  ],
+  "tags": [
+    "bento",
+    "hardware",
+    "retro-tech",
+    "product-grid",
+    "zigzag-layout",
+    "contrast-failure",
+    "white-cards"
+  ],
+  "open_questions": [
+    "Creator confirmation and whether this is an editorial concept showcasing third-party indie hardware?"
+  ]
+}

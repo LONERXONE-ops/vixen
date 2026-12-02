@@ -1,0 +1,389 @@
+{
+  "id": "vixen-ui-052",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Acid-lime and obsidian digital banking bento dashboard with dark card carousel (lumin)",
+  "category": "dashboard / consumer banking saas",
+  "source_files": [
+    "batch-05/img-06"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/276197389645525639/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'lumin' on cards and footer copy 'lumin redefines banking with a modern brand identity.'; no designer handle visible.",
+  "contains_third_party_content": "Third-party brand marks (Tesla, X, Apple, KFC, McDonald's, App Store, Nike, PlayStation) and stock portrait avatars.",
+  "measured": {
+    "image_dimensions": "1200x1534",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FEFEFE",
+        "surface/tone (~70.4%, lum 0.991)"
+      ],
+      [
+        "#010201",
+        "surface/tone (~10.2%, lum 0)"
+      ],
+      [
+        "#1C1C1C",
+        "surface/tone (~8.8%, lum 0.011)"
+      ],
+      [
+        "#D7FD05",
+        "surface/tone (~2.8%, lum 0.85)"
+      ],
+      [
+        "#E9E9EB",
+        "surface/tone (~1.8%, lum 0.819)"
+      ],
+      [
+        "#373737",
+        "surface/tone (~0.2%, lum 0.038)"
+      ],
+      [
+        "#D7FD08",
+        "saturated accent (~2.9%, sat 0.97)"
+      ],
+      [
+        "#4A530E",
+        "saturated accent (~0.3%, sat 0.83)"
+      ],
+      [
+        "#D6F32D",
+        "saturated accent (~0.3%, sat 0.81)"
+      ],
+      [
+        "#93AE10",
+        "saturated accent (~0.3%, sat 0.91)"
+      ]
+    ],
+    "color_roles": "High-contrast obsidian black (#0E0E0F) card header and active controls, crisp white bento workspace, electric acid-lime (#C8FF00 approx) promo/highlight accent, and cool pale grey backdrop.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Footer tagline line 1 'lumin redefines banking'",
+        "role": "primary",
+        "bg": "#FCFCFC",
+        "fg": "#000000",
+        "ratio": 20.5,
+        "ratio_low": 20.02,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Footer tagline line 2 'with a modern brand identity.'",
+        "role": "secondary",
+        "bg": "#FCFCFC",
+        "fg": "#000000",
+        "ratio": 20.52,
+        "ratio_low": 19.72,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active nav pill 'Dashboard' on black",
+        "role": "primary",
+        "bg": "#141317",
+        "fg": "#FFFFFF",
+        "ratio": 18.49,
+        "ratio_low": 18.49,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card title 'Cashback and bonuses'",
+        "role": "primary",
+        "bg": "#FDFDFD",
+        "fg": "#020101",
+        "ratio": 20.6,
+        "ratio_low": 20.08,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Promo tile label 'PRO version' on neon lime",
+        "role": "primary",
+        "bg": "#D7FD05",
+        "fg": "#000000",
+        "ratio": 17.97,
+        "ratio_low": 17.97,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Map subtitle 'We found 32 ATM'",
+        "role": "secondary",
+        "bg": "#FDFDFD",
+        "fg": "#828282",
+        "ratio": 3.78,
+        "ratio_low": 2.57,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Marketing showcase displaying an online banking web dashboard rotated ~35 degrees counter-clockwise on a light grey canvas, anchored at bottom by four monochrome circular icon badges and the tagline 'lumin redefines banking with a modern brand identity.' Inside the angled frame: a pure-black top strip with subtle lime bottom edge-glow holds a '+' add-card tile and three dark 'lumin' payment cards (masked numbers, VALID THRU, CVV, settings icons). Below it, a white dashboard shell starts with horizontal navigation ('Dashboard' active in a black pill, Payments, Analytics, Cards, History, Services, Help) plus bell, settings, and user avatar. The bento body arranges: a cropped dark left panel (balance ending '.29', four quick-action circles, 'Spending in June' lime/hatched progress bar with '$150.00 less than last month'); 'Investments' (Tesla black row +4.21%, X neon-lime row -1.02%, Apple white row -0.56%); 'ATMs on the map' ('We found 32 ATM' over a minimal grey map with a lime pin); 'Cashback and bonuses' (merchant logos + '+3'); three neon-lime promo squares ('Referral program', 'PRO version', 'Cashback up to 20%'); a 'History' feed grouped by date ('Today, 20 March': Nike Store -$45.90, Apple Store -$112.00, PlayStation Network -$28...; 'Yesterday, 19 March': Robert Fox, Kathryn Murphy Replenishment); 'Your expenses this year' smooth spline chart (feb-dec, missing jan, active 'jul' black pill + '$1,946.00' grey and '$2,100.00' lime callout pills); and a cropped 'Replenishment' card tile.",
+    "hierarchy": "Black card-carousel header, vibrant acid-lime promo strip, and bold monochrome merchant/investment rows establish crisp visual rhythm even at an angle.",
+    "typography": "Clean geometric grotesk sans-serif with crisp numerical legibility; typeface unconfirmed. Minor copy slip: 'We found 32 ATM' (missing plural 's').",
+    "iconography": "Minimal circular outline icons, diagonal expand arrows (↗) on every bento card corner, and high-contrast monochrome brand marks.",
+    "materials": "Matte black card surfaces with subtle lime ambient underglow, crisp white flat bento tiles, neon-lime promo tiles, and diagonal hatch track on the spending bar.",
+    "background": "Cool light grey (#EEF0F3 approx) presentation canvas with pure-white bottom footer band."
+  },
+  "interpretation": {
+    "aesthetic": "Bold neo-banking brand identity combining brutalist black-and-white utility with electric acid-lime energy.",
+    "implementation_notes": [
+      "Top card carousel can be implemented as a horizontally scrollable flex track with radial lime gradient glow behind active cards.",
+      "Uniform card header pattern (title left + circular ↗ expand trigger right) allows modular widget reuse across desktop and tablet grids.",
+      "Annual expenses chart uses a cubic bezier SVG spline with active-month pill synchronization."
+    ],
+    "caveat": "Presented at a ~35-degree showcase tilt with cropped left/right/bottom edges; full balance summary, transfer flow, and responsive behavior cannot be verified."
+  },
+  "concept_work": {
+    "essence": "A tightly branded consumer banking dashboard uniting physical/virtual card management with an expandable modular bento grid.",
+    "what_makes_it_work": [
+      "Obsidian, white, and acid-lime palette delivers unmistakable brand recall without relying on complex gradients.",
+      "Consistent top-right '↗' circular expand affordance makes every bento tile behave as a preview portal to deeper views.",
+      "Annual expense spline clearly highlights the active month ('jul') with paired comparison callout pills."
+    ],
+    "gaps_to_make_it_work": [
+      "Fix semantic color clash in Investments: bright acid-lime highlights 'X (-1.02%)' (a negative loss) while positive 'Tesla (+4.21%)' sits in black.",
+      "Include January ('jan') on 'Your expenses this year' and fix pluralization in 'We found 32 ATM' -> '32 ATMs'.",
+      "Present an unrotated, uncropped screen alongside marketing shots so core balance and transaction amounts remain legible.",
+      "Ensure secondary grey labels on white ('Per month', 'Purchase', 'We found 32 ATM') stay above 4.5:1 contrast."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark card-carousel header",
+      "role": "Displays virtual/physical cards with masked PAN/CVV and '+' add-card slot",
+      "states_shown": [
+        "populated cards",
+        "add-card trigger"
+      ],
+      "connects_to": [
+        "Spending summary dark panel",
+        "Replenishment tile"
+      ]
+    },
+    {
+      "name": "Horizontal pill nav bar",
+      "role": "Primary banking section navigation",
+      "states_shown": [
+        "active black pill (Dashboard)",
+        "default"
+      ],
+      "connects_to": [
+        "Bento widget grid"
+      ]
+    },
+    {
+      "name": "Investments mini-watchlist",
+      "role": "Compact equity holdings with monthly percentage change",
+      "states_shown": [
+        "black row",
+        "lime highlighted row",
+        "white row"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "ATMs map & Cashback merchant tiles",
+      "role": "Geolocation ATM finder and partner cashback shortcuts",
+      "states_shown": [
+        "map pin highlighted",
+        "merchant badge overflow (+3)"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Acid-lime promo trio",
+      "role": "Referral, PRO tier, and 20% cashback upsell cards",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "History transaction feed",
+      "role": "Date-grouped purchases and peer replenishments",
+      "states_shown": [
+        "Today / Yesterday groups"
+      ],
+      "connects_to": [
+        "Annual expenses spline chart"
+      ]
+    },
+    {
+      "name": "Annual expenses spline chart",
+      "role": "Monthly spending trajectory with active-month dual callouts",
+      "states_shown": [
+        "jul active pill + dual value badges"
+      ],
+      "connects_to": [
+        "History transaction feed"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Obsidian black (#0E0E0F) primary surfaces and active pills",
+      "Electric acid-lime (#C8FF00 approx) brand highlight",
+      "Consistent ↗ circular card-expand buttons",
+      "Rounded 20-24px bento card corners"
+    ],
+    "links": [
+      "Every bento module shares the same rounded-card + top-right ↗ expand button pattern.",
+      "Acid-lime glow from the card header echoes across promo tiles, active map pin, spending bar, and chart callout pill."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Structure as a dark top carousel band above a responsive CSS Grid bento layout.",
+      "Reuse a single `<BentoCard title expandHref>` wrapper component for consistent padding and ↗ drill-downs.",
+      "Map semantic gain/loss indicators separately from the brand lime highlight in Investments."
+    ],
+    "risks": [
+      "Overusing electric lime for both marketing promos and negative stock returns confuses semantic feedback.",
+      "Tight 3-card promo strip competes with primary account metrics on smaller laptop viewports."
+    ]
+  },
+  "pattern": {
+    "name": "Card-carousel header over monochrome + acid-accent banking bento",
+    "use_when": [
+      "Digital-first consumer banks want card management front and center with scannable previews of spending, investments, cashback, and history."
+    ],
+    "avoid_when": [
+      "Commercial treasury or wealth-management tools requiring dense tables, strict red/green financial semantics, or multi-account reconciliation."
+    ],
+    "must_preserve": [
+      "Clear separation between the dark card strip and light analytical modules.",
+      "Consistent ↗ expand triggers on every summary tile.",
+      "High-contrast black text on acid-lime surfaces (never white on acid-lime)."
+    ],
+    "free_to_vary": [
+      "Brand accent hue",
+      "Promo tile count",
+      "Merchant/map modules"
+    ],
+    "adaptation_examples": [
+      "Crypto/debit card hub with top card carousel above portfolio, staking promos, and spend history.",
+      "Travel fintech app with multi-currency cards on top and airport lounge/FX map tiles below."
+    ],
+    "failure_modes": [
+      "Using brand highlight color on negative financial metrics (-1.02%).",
+      "Omitting axis intervals (missing January on a yearly chart).",
+      "Presenting only heavily tilted/cropped mockups that hide core amounts."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly communicates a modern consumer banking dashboard spanning cards, spending, investments, ATMs, cashback, and transaction history."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Cohesive obsidian/white/acid-lime brand system with disciplined bento rhythm, slightly held back by heavy showcase tilt cropping edges."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Core banking modules are well structured, but acid-lime highlights a negative stock return (-1.02%), 'We found 32 ATM' drops pluralization, and the yearly chart omits January."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Active tab, active chart month 'jul' callouts, and uniform ↗ expand triggers are clear, though cropped edges hide full balance and transfer controls."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Highly unified corner radii, icon weights, monochrome merchant marks, and black/white/lime hierarchy."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Distinctive acid-lime and obsidian neo-bank identity anchored by a glowing dark card-carousel strip."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 17.97:1; secondary text min 2.57:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 4; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 71,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 71,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-048",
+      "relation": "Bento fintech dashboard with cards, spending bar, and activity log"
+    },
+    {
+      "id": "vixen-ui-050",
+      "relation": "Obsidian and acid-lime color system"
+    }
+  ],
+  "lessons": [
+    "Always place pure black text—never white—on electric acid-lime backgrounds to preserve strong legibility.",
+    "Keep brand promo highlights strictly separate from financial gain/loss semantics so a -1.02% dip is never styled like a celebration.",
+    "Uniform ↗ drill-down buttons across every bento tile create effortless predictability."
+  ],
+  "tags": [
+    "dashboard",
+    "fintech",
+    "banking",
+    "bento",
+    "acid-lime",
+    "card-carousel",
+    "spline-chart",
+    "angled-showcase"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What controls sit in the cropped left balance panel and Replenishment section?"
+  ]
+}

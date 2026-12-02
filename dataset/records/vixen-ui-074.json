@@ -1,0 +1,351 @@
+{
+  "id": "vixen-ui-074",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Monochrome light mobile bottom bar with horizontally expanding dark active capsule across all four tab states",
+  "category": "navigation / tab bar",
+  "source_files": [
+    "batch-05/img-30"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/602849100152622805/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "960x1200",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#D1D4DB",
+        "surface/tone (~72.2%, lum 0.658)"
+      ],
+      [
+        "#FFFFFF",
+        "surface/tone (~22.8%, lum 0.998)"
+      ],
+      [
+        "#1C1E29",
+        "surface/tone (~3.7%, lum 0.013)"
+      ],
+      [
+        "#7E8188",
+        "surface/tone (~0.7%, lum 0.218)"
+      ],
+      [
+        "#040508",
+        "surface/tone (~0.1%, lum 0.002)"
+      ],
+      [
+        "#ADB0B5",
+        "surface/tone (~0.1%, lum 0.433)"
+      ]
+    ],
+    "color_roles": "Pure crisp white floating tab bar on soft cool-grey card frame; deep charcoal-navy (#1C1E26) filled capsule for the active tab; pure white inverted icon and text inside the active capsule; crisp near-black outline icons for the three inactive tabs; neutral medium grey for the iOS home indicator.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Home active capsule label (state 1)",
+        "role": "primary",
+        "bg": "#1C1E29",
+        "fg": "#FCFDFF",
+        "ratio": 16.31,
+        "ratio_low": 14.43,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Search active capsule label (state 2)",
+        "role": "primary",
+        "bg": "#1B1E29",
+        "fg": "#FBFDFF",
+        "ratio": 16.29,
+        "ratio_low": 14.84,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Notification active capsule label (state 3)",
+        "role": "primary",
+        "bg": "#1C1E29",
+        "fg": "#FBFEFF",
+        "ratio": 16.39,
+        "ratio_low": 15.15,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Profile active capsule label (state 4)",
+        "role": "primary",
+        "bg": "#1B1D28",
+        "fg": "#FCFEFF",
+        "ratio": 16.5,
+        "ratio_low": 15.66,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Search inactive icon (state 1)",
+        "role": "icon",
+        "bg": "#FEFEFE",
+        "fg": "#010105",
+        "ratio": 20.63,
+        "ratio_low": 19.98,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Notification inactive icon (state 1)",
+        "role": "icon",
+        "bg": "#FDFEFE",
+        "fg": "#000004",
+        "ratio": 20.72,
+        "ratio_low": 20.27,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Four stacked light-mode mobile bottom-bar frames on a cool light-grey backdrop, illustrating every active state of a 4-tab navigation bar in sequence: Home, Search, Notification, and Profile. Each frame nests a pure-white rounded bar inside a pale-grey bottom tray above a centered grey iOS home indicator. Unselected destinations render as icon-only black outlines; the selected destination expands horizontally into a wide dark charcoal-navy full-capsule pill housing an inverted white outline icon beside its white text label. Across the four states, the three inactive icons smoothly shift horizontally to accommodate the active capsule's width (noticeably wider for 'Notification' than 'Home').",
+    "hierarchy": "Single high-contrast dark active capsule completely dominates the clean white bar, making current location readable at a glance even in peripheral vision.",
+    "typography": "Clean geometric sans-serif, regular-medium white label revealed exclusively inside the active dark capsule. Typeface unconfirmed.",
+    "iconography": "Minimal uniform-stroke monochrome outline icons (pentagonal house, magnifying glass, bell, user silhouette) that invert cleanly from black to white inside the active capsule.",
+    "materials": "Flat crisp matte surfaces with clean tonal stepping (cool-grey canvas -> pale-grey tray -> pure-white floating bar -> deep-charcoal active capsule) and zero heavy drop shadows.",
+    "background": "Solid flat cool light grey (#D4D7DE-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Swiss-clean monochrome mobile minimalism emphasizing pure polarity contrast and spatial expansion over color accents.",
+    "implementation_notes": [
+      "Horizontal pill expansion can be animated smoothly with layout transitions (Framer Motion layoutId or CSS flex-grow + max-width/opacity reveal on the label).",
+      "Because 'Notification' (12 characters) expands much wider than 'Home' (4 characters), use shorter copy ('Alerts' or 'Inbox') or capped pill widths to minimize horizontal tap-target drift on the three inactive icons.",
+      "Ensure inactive icon buttons include descriptive aria-label attributes since visible text is hidden until selected."
+    ],
+    "caveat": "Inference from a static four-state presentation; transition easing, badge dot placement, and dark-mode parity are not shown."
+  },
+  "concept_work": {
+    "essence": "Maximize active-tab clarity in a monochrome mobile bar by expanding the selected slot into a high-contrast dark capsule that reveals its label while keeping unselected tabs quiet as icons.",
+    "what_makes_it_work": [
+      "Maximum polarity contrast (white on charcoal-navy active pill; black on white inactive icons) delivers effortless legibility without brand-color noise.",
+      "Complete four-state matrix demonstrates exact horizontal redistribution across short ('Home') and long ('Notification') labels.",
+      "Explicit iOS home-indicator tray framing cleanly separates the floating white bar from system gesture chrome."
+    ],
+    "gaps_to_make_it_work": [
+      "Active-only labels mean users cannot read what unselected tabs are until after tapping them—workable only because these four icons are universal, and fragile for domain-specific tabs.",
+      "Variable label width ('Home' vs 'Notification') shifts the horizontal x-position of adjacent inactive icons, mildly disrupting spatial muscle memory.",
+      "No unread notification dot/badge state is shown on the bell icon, and 'Notification' uses singular phrasing instead of standard 'Notifications' or 'Alerts'."
+    ]
+  },
+  "components": [
+    {
+      "name": "Floating white tab bar",
+      "role": "Four-slot rounded mobile navigation surface inside bottom safe-area tray",
+      "states_shown": [
+        "slot 1 active",
+        "slot 2 active",
+        "slot 3 active",
+        "slot 4 active"
+      ],
+      "connects_to": [
+        "Expanding dark active capsule",
+        "Inactive icon slots",
+        "iOS home indicator"
+      ]
+    },
+    {
+      "name": "Expanding dark active capsule",
+      "role": "Full-radius dark charcoal pill revealing the selected tab's white icon and label",
+      "states_shown": [
+        "Home",
+        "Search",
+        "Notification",
+        "Profile"
+      ],
+      "connects_to": [
+        "Floating white tab bar"
+      ]
+    },
+    {
+      "name": "Inactive icon slots",
+      "role": "Icon-only monochrome navigation triggers that redistribute horizontally",
+      "states_shown": [
+        "inactive (3 per state)"
+      ],
+      "connects_to": [
+        "Floating white tab bar"
+      ]
+    },
+    {
+      "name": "Safe-area bottom tray & home indicator",
+      "role": "System gesture bar framing below the floating pill",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Floating white tab bar"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "monochrome tonal ramp (cool grey -> pale tray -> pure white bar -> deep charcoal-navy active pill)",
+      "full-capsule active radius (999px) inside ~20px outer bar radius",
+      "uniform black/white currentColor outline icons",
+      "active-only label reveal typography"
+    ],
+    "links": [
+      "Polarity inversion (dark capsule on white) replaces hue saturation entirely, allowing the bar to sit cleanly over any brand photography or colorful app feed.",
+      "All four states share identical bar height, icon scale, and capsule vertical padding while flexing only horizontal slot spacing."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Flexbox tab list where the active button expands via smooth CSS grid-template-columns or Framer Motion layoutId pill transition",
+      "Shorten 'Notification' to 'Alerts' or 'Inbox' so active pill widths stay closer together and reduce neighbor target drift",
+      "Add unread badge dot token on the bell icon (positioned cleanly in both inactive black and active white states)"
+    ],
+    "risks": [
+      "Hiding labels on unselected tabs fails discoverability if extended beyond universal icons (Home, Search, Alerts, Profile)",
+      "Wide labels ('Notification') push neighboring icons sideways, shifting habitual thumb targets",
+      "Missing unread badge state on the Notification bell"
+    ]
+  },
+  "pattern": {
+    "name": "Horizontally expanding active-capsule bottom tab bar",
+    "use_when": [
+      "Minimalist mobile apps with 3-4 universally recognizable destinations (Home, Search, Alerts, Profile)",
+      "Editorial, photography, or monochrome apps seeking strong active emphasis without vertical notches"
+    ],
+    "avoid_when": [
+      "Apps with 5+ tabs or domain-specific icons that users cannot decode without persistent labels",
+      "Localized apps where long translated words cause extreme horizontal layout shift"
+    ],
+    "must_preserve": [
+      "High-contrast pill inversion for the active capsule",
+      "Short, concise labels (<= 8 characters) to keep tap targets predictable",
+      "Adequate minimum 44x44px hit areas on the inactive icon slots"
+    ],
+    "free_to_vary": [
+      "Active capsule color (charcoal, brand primary, soft tint)",
+      "Bar elevation (flat tonal tray vs floating shadow pill)",
+      "Icon style (outline vs filled-on-active)"
+    ],
+    "adaptation_examples": [
+      "Dark mode counterpart: near-black floating bar with a pure-white expanding capsule and dark inverted icon + label.",
+      "Accessible variant: keep subtle compact labels permanently under inactive icons so discoverability never depends on icon recognition alone."
+    ],
+    "failure_modes": [
+      "Unrecognizable domain icons with hidden inactive labels",
+      "Excessive horizontal target drift from long active labels",
+      "Missing notification badge treatment on the bell slot"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Focused four-tab consumer mobile navigation covering the four universal roots ('Home', 'Search', 'Notification', 'Profile') across a complete state showcase."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Razor-sharp monochrome restraint, clean tonal stepping, high-contrast capsule inversion, and crisp iOS home-indicator framing across all four states."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Complete four-state matrix cleanly demonstrates active capsule expansion at every slot with unmistakable current-location cue; minor tradeoffs are icon-only unselected tabs and slight horizontal target shift across label widths."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Active state is immediately unmistakable and contrast is excellent, but hiding labels on unselected tabs forces icon recognition, variable pill width shifts thumb targets, and unread badge states are absent."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform outline icon stroke weight, identical pill height/radii, and clean tray geometry across all four states; minor copy quirk in singular 'Notification'."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Refined monochrome execution of the established expanding active-capsule mobile tab bar pattern."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 14.43:1; secondary text min n/a:1; icon min 19.98:1; non-color state cue: true. Capped at 3: meaning depends on icon recognition or hover-only labels."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 73,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 73,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-069",
+      "relation": "sibling full-state light mobile tab bar that uses a vertical floating medallion notch and keeps all labels persistent"
+    },
+    {
+      "id": "vixen-ui-012",
+      "relation": "sibling icon-only floating mobile bar using a center '+' bump instead of a traveling active capsule"
+    }
+  ],
+  "lessons": [
+    "Active-only expanding pill labels look ultra-clean but only work for 3-4 universal icons—keep labels short ('Alerts' over 'Notification') to minimize horizontal thumb-target drift.",
+    "Pure monochrome polarity inversion (dark capsule on white bar) produces higher active-state clarity than subtle colored tints."
+  ],
+  "tags": [
+    "tab-bar",
+    "mobile",
+    "expanding-pill",
+    "monochrome",
+    "light-mode",
+    "state-matrix",
+    "active-only-labels"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How do unread notification dots render on the bell icon in both inactive and active capsule states?"
+  ]
+}

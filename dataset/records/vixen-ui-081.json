@@ -1,0 +1,382 @@
+{
+  "id": "vixen-ui-081",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Kane AI Tutor 3-screen mobile language app: progress dashboard, orb zero-state, and live tutor chat",
+  "category": "ai-interface / mobile chat",
+  "source_files": [
+    "batch-05/img-37"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/271060471319118606/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "App/screen title 'Kane AI Tutor' and user 'Kane Williamson'; no creator credit visible.",
+  "contains_third_party_content": "3D white robot illustration, French flag / Eiffel Tower lesson thumbnail, and user headshot portrait.",
+  "measured": {
+    "image_dimensions": "3200x2400",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F9F9FA",
+        "surface/tone (~48.5%, lum 0.945)"
+      ],
+      [
+        "#D4CFC5",
+        "surface/tone (~35.4%, lum 0.626)"
+      ],
+      [
+        "#D9E8F7",
+        "surface/tone (~8.3%, lum 0.79)"
+      ],
+      [
+        "#B8D5EC",
+        "surface/tone (~0.8%, lum 0.64)"
+      ],
+      [
+        "#010101",
+        "surface/tone (~0.5%, lum 0)"
+      ],
+      [
+        "#A888ED",
+        "surface/tone (~0.4%, lum 0.32)"
+      ],
+      [
+        "#9070F3",
+        "saturated accent (~1.2%, sat 0.54)"
+      ],
+      [
+        "#AC8CEC",
+        "saturated accent (~0.6%, sat 0.41)"
+      ],
+      [
+        "#71A7DD",
+        "saturated accent (~0.8%, sat 0.49)"
+      ]
+    ],
+    "color_roles": "Soft pastel ice-blue/lilac light-mode surfaces with translucent white cards, crisp charcoal-black headings, soft mid-grey secondary captions, vibrant lavender-violet primary accents (progress bar, active FAB, user chat bubbles, send button), plus semantic pastel green, amber, and sky-blue skill rings on the dashboard.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Screen title 'Smart Chart'",
+        "role": "primary",
+        "bg": "#DBE8F7",
+        "fg": "#000000",
+        "ratio": 16.91,
+        "ratio_low": 16.91,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Headline 'How Can i help you?'",
+        "role": "primary",
+        "bg": "#F4F3F4",
+        "fg": "#000000",
+        "ratio": 18.94,
+        "ratio_low": 18.94,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Greeting 'Hello, Kane'",
+        "role": "secondary",
+        "bg": "#F3F3F5",
+        "fg": "#80888B",
+        "ratio": 3.25,
+        "ratio_low": 3.25,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Card title 'Practice Speaking'",
+        "role": "primary",
+        "bg": "#FCFBF8",
+        "fg": "#000000",
+        "ratio": 20.25,
+        "ratio_low": 20.25,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "User chat bubble 'I go to the park...'",
+        "role": "primary",
+        "bg": "#A888ED",
+        "fg": "#FFFFFF",
+        "ratio": 2.84,
+        "ratio_low": 2.84,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Credit counter '300 Credit remaining'",
+        "role": "secondary",
+        "bg": "#FAF8F7",
+        "fg": "#000000",
+        "ratio": 19.83,
+        "ratio_low": 13.8,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Three iPhone mockups arranged side-by-side over a soft warm-grey/blue blurred backdrop, depicting a complete 3-screen mobile language-learning AI flow. Left phone (Home dashboard): user avatar + 'Good Morning / Kane Williamson' + notification bell with badge dot; 'Your Daily Goals' card ('15 / 20 min', '75%', purple progress bar, 'Small Progress every day leads to big results', 3D white robot mascot); 'Quick Practice' 2x2 grid (Speaking 70%, Listening 75%, Reading 65%, Writing 80% with pastel icons, durations, radial progress rings, and ↗ arrows); 'Continue Learning' card ('French For Beginners / Lesson 7 . At The Café', 80% bar, flag photo); and floating bottom bar with 4 icon-only tabs (filled purple Home active, Chat, Lessons, Profile) + purple sparkle AI FAB. Center phone ('Kane AI Tutor' zero-state): back '<', title, overflow '⋮', large frosted pastel blue-peach orb, 'Hello, Kane / How Can i help you?', 2 starter cards ('Practice Speaking', 'Learn Vocabulary'), and bottom composer card with top credit strip ('300 Credit remaining' + 'Upgrade' pill), 'Ask anything about your learning...' input, magic-wand/'+'/mic icons, and purple circular send button. Right phone ('Smart Chart' active chat): back '<', title 'Smart Chart', overflow '⋮', 3-turn conversational grammar dialogue (white AI bubbles with orb avatar and inline copy/thumbs-up/audio-waveform/regenerate buttons; purple right-aligned user bubbles with user avatar), and the identical bottom credit-metered composer.",
+    "hierarchy": "Clean 3-step progression: dashboard metrics and skill cards on screen 1, central pastel orb and quick intents on screen 2, and alternating white/purple dialogue turns on screen 3.",
+    "typography": "Friendly geometric sans-serif with clean weight contrast between bold titles/durations and light body copy; minor capitalization/spelling slips ('How Can i help you?', 'Smart Chart', 'Small Progress'). Typeface unconfirmed.",
+    "iconography": "Rounded thin-line icons in soft pastel circular badges, filled purple active home icon, and domain-specific inline chat actions (copy, thumbs-up, audio waveform playback, regenerate).",
+    "materials": "Soft translucent white glass cards over a delicate pastel blue-lavender gradient canvas with crisp pill buttons.",
+    "background": "Softly blurred studio neutral beige-to-slate gradient outside the phone frames."
+  },
+  "interpretation": {
+    "aesthetic": "Friendly, approachable pastel-tech consumer edtech UI.",
+    "implementation_notes": [
+      "Clean separation of zero-state (screen 2) and active thread (screen 3) sharing one reusable credit-metered composer component.",
+      "Inline audio-waveform icon under each AI reply implies text-to-speech pronunciation playback for language learners."
+    ],
+    "caveat": "Inference from static 3-screen showcase."
+  },
+  "concept_work": {
+    "essence": "A cohesive three-screen domain-specific AI language-learning flow that cleanly separates daily progress tracking, an orb zero-state, and an active conversational grammar coach with inline audio playback and credit metering.",
+    "what_makes_it_work": [
+      "Clean architectural separation between zero-state (screen 2) and active chat (screen 3)—unlike dark-orb concepts, the giant orb gracefully shrinks into a compact speaker avatar once dialogue starts.",
+      "Domain-authentic details strengthen utility: inline audio-waveform playback on every tutor reply, quick-practice skill rings, and a transparent '300 Credit remaining + Upgrade' strip integrated directly into the composer.",
+      "Shared bottom composer stays structurally identical across screens 2 and 3 with clear send, voice, attach, and prompt-helper icons."
+    ],
+    "gaps_to_make_it_work": [
+      "Core header typo on screen 3 reads 'Smart Chart' instead of 'Smart Chat'.",
+      "Language/copy errors undermine a language-tutor app: 'How Can i help you?' (lowercase 'i'), '300 Credit remaining' (unpluralized and unchanged after sending messages), 'French For Beginners' on home while the tutor coaches English past tense, and an illogical final AI reply ('Almost perfect! Since you're talking about the past, say: \"We played football and ate some snacks.\"' after the user already answered correctly).",
+      "Bottom navigation on screen 1 is icon-only (4 unlabeled icons + unlabeled sparkle FAB), capping accessibility at 3 per rubric v1.1.",
+      "White text inside the lavender-purple user chat bubbles measures 2.84:1 (borderline CF1 on #A888ED), and the mascot shifts awkwardly from a glossy 3D robot on screen 1 to an abstract pastel orb on screens 2-3."
+    ]
+  },
+  "components": [
+    {
+      "name": "Daily Goals & 2x2 Quick Practice dashboard",
+      "role": "learning progress overview and skill launchers",
+      "states_shown": [
+        "75% goal progress",
+        "4 skill ring percentages"
+      ],
+      "connects_to": [
+        "Floating bottom nav & AI FAB"
+      ]
+    },
+    {
+      "name": "Floating icon-only bottom nav & AI FAB",
+      "role": "app navigation and AI tutor entry",
+      "states_shown": [
+        "Home active"
+      ],
+      "connects_to": [
+        "AI Tutor zero-state"
+      ]
+    },
+    {
+      "name": "AI Tutor zero-state",
+      "role": "conversational entry with orb and 2 starter cards",
+      "states_shown": [
+        "zero-state"
+      ],
+      "connects_to": [
+        "Credit-metered composer",
+        "Active tutor chat"
+      ]
+    },
+    {
+      "name": "Active tutor chat feed",
+      "role": "multi-turn grammar coaching with inline audio/copy/retry actions",
+      "states_shown": [
+        "3-turn completed dialogue"
+      ],
+      "connects_to": [
+        "Credit-metered composer"
+      ]
+    },
+    {
+      "name": "Credit-metered composer",
+      "role": "usage balance, upgrade CTA, text/voice/magic input, and send button",
+      "states_shown": [
+        "300 Credit remaining",
+        "empty input"
+      ],
+      "connects_to": [
+        "Active tutor chat"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pastel ice-blue/lilac gradient canvas",
+      "translucent white cards",
+      "lavender-violet primary accent",
+      "rounded circular progress rings",
+      "consistent credit-metered bottom composer"
+    ],
+    "links": [
+      "The identical bottom composer anchors screens 2 and 3 into one seamless transition.",
+      "The full-size pastel orb on screen 2 scales down into the circular AI avatar on screen 3."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Three-route mobile app (Dashboard, Tutor Zero-State, Tutor Chat) sharing a single sticky composer component.",
+      "Add short text labels under bottom-nav icons, darken the purple bubble fill for >= 4.5:1 white text contrast, and unify mascot identity."
+    ],
+    "risks": [
+      "Icon-only bottom tabs hurt first-time discoverability and accessibility.",
+      "Light-purple bubble fills with white text frequently fail WCAG AA contrast."
+    ]
+  },
+  "pattern": {
+    "name": "Domain-embedded 3-screen AI tutor flow (Dashboard -> Orb Zero-State -> Active Chat)",
+    "use_when": [
+      "Vertical AI apps (edtech, health, coaching) where structured progress tracking pairs with a dedicated conversational coach"
+    ],
+    "avoid_when": [
+      "General-purpose desktop chat workspaces requiring sidebar thread switching"
+    ],
+    "must_preserve": [
+      "Retiring the large zero-state orb into a small avatar once the conversation begins",
+      "Identical composer anatomy across zero-state and active dialogue",
+      "Domain-relevant response actions (e.g., audio playback for language tutoring)"
+    ],
+    "free_to_vary": [
+      "Pastel vs dark theme",
+      "Credit-meter placement",
+      "Dashboard widget grid"
+    ],
+    "adaptation_examples": [
+      "Interview-prep mobile app: role-readiness rings -> AI Interviewer zero-state -> timed Q&A chat with audio playback.",
+      "Music-theory tutor: practice streak dashboard -> AI coach chat with playable chord-progression snippets."
+    ],
+    "failure_modes": [
+      "Icon-only bottom navigation bars without text labels",
+      "Typos and grammar slips inside an educational/language app ('Smart Chart', 'How Can i')",
+      "Mixing two unrelated AI personas (3D robot on dashboard vs abstract orb in chat)"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear, coherent 3-screen AI language-learning journey linking daily goal tracking, tutor zero-state, and live grammar dialogue."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Airy pastel light palette, clean elevation, readable progress rings, and strong visual flow across all three screens; minor deduction for mixing a 3D robot with an abstract orb."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Thoughtful domain AI tutor patterns (audio playback action, credit strip, zero-state to chat transition), weakened by 'Smart Chart' header typo, 'How Can i' capitalization, French-vs-English mismatch, and icon-only bottom nav."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Complete 3-screen flow with consistent composer, clear send/audio/copy/regenerate affordances, and transparent credit balance; minor deduction for icon-only bottom nav and missing loading/listening state."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Strong shared visual tokens and composer geometry across screens, offset by mismatched robot-vs-orb AI identity and inconsistent copy proofreading."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Integrates conversational AI smoothly into a domain-specific edtech dashboard with inline audio-playback affordances and metered composer rather than copying a generic chat clone."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.84:1; secondary text min 3.25:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 68,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": true,
+        "detail": [
+          "User chat bubble 'I go to the park...': 2.84-2.84:1"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 68,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-082",
+      "relation": "3-screen mobile AI mentor app in dark amber mode"
+    },
+    {
+      "id": "vixen-ui-080",
+      "relation": "contrast: keeps hero orb pinned above chat instead of retiring it"
+    },
+    {
+      "id": "vixen-ui-077",
+      "relation": "dual-screen mobile AI chat with inconsistent composer"
+    }
+  ],
+  "lessons": [
+    "Retiring the large zero-state AI orb into a compact speaker avatar during active chat gives both brand delight on entry and maximum reading space during dialogue.",
+    "Always label bottom-navigation tabs; icon-only mobile nav caps accessibility and forces guesswork.",
+    "Check domain copy twice in vertical AI apps—a typo like 'Smart Chart' or 'How Can i' immediately erodes trust in a language tutor.",
+    "Embedding credit balance and an Upgrade pill cleanly inside the composer header makes metered AI usage transparent without modal interruptions."
+  ],
+  "tags": [
+    "ai-interface",
+    "mobile",
+    "light-mode",
+    "edtech",
+    "language-tutor",
+    "chat-ui",
+    "3-screen-flow",
+    "credit-meter"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Why is the tutor named 'Kane AI Tutor' when the learner is also 'Kane Williamson'?",
+    "What does the active voice-recording / speaking-practice state look like?"
+  ]
+}

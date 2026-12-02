@@ -1,0 +1,394 @@
+{
+  "id": "vixen-ui-089",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Horizontal stacked renewable-energy pricing rows on deep forest canvas with lime Enterprise card",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-45"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/781937554123687196/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2880x3154",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FEFEFD",
+        "surface/tone (~45.1%, lum 0.99)"
+      ],
+      [
+        "#032D23",
+        "surface/tone (~35.3%, lum 0.02)"
+      ],
+      [
+        "#BEF264",
+        "surface/tone (~12.6%, lum 0.754)"
+      ],
+      [
+        "#ECFBD8",
+        "surface/tone (~1.1%, lum 0.917)"
+      ],
+      [
+        "#1C3933",
+        "surface/tone (~0.4%, lum 0.034)"
+      ],
+      [
+        "#030704",
+        "surface/tone (~0.4%, lum 0.002)"
+      ],
+      [
+        "#BEF264",
+        "saturated accent (~13.2%, sat 0.58)"
+      ],
+      [
+        "#2B5349",
+        "saturated accent (~0.4%, sat 0.49)"
+      ],
+      [
+        "#477368",
+        "saturated accent (~0.2%, sat 0.38)"
+      ]
+    ],
+    "color_roles": "Deep forest-green section container with crisp white horizontal cards (each accented by a thin electric-lime top border) and a full-bleed electric-lime Enterprise card with an inverted dark-forest CTA pill.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section heading 'Pricing' (white on deep forest green)",
+        "role": "primary",
+        "bg": "#032C23",
+        "fg": "#FFFFFF",
+        "ratio": 15.07,
+        "ratio_low": 15.07,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Price '$59' (Basic on white)",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#000100",
+        "ratio": 20.69,
+        "ratio_low": 20.11,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Enterprise heading 'Custom' (dark ink on electric lime)",
+        "role": "primary",
+        "bg": "#BEF265",
+        "fg": "#000000",
+        "ratio": 16.08,
+        "ratio_low": 16.08,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "CTA 'Contact us →' (Enterprise dark pill)",
+        "role": "primary",
+        "bg": "#032C23",
+        "fg": "#FFFFFF",
+        "ratio": 15.06,
+        "ratio_low": 15.06,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Badge 'SAVE 15% with annual billing'",
+        "role": "primary",
+        "bg": "#EBFACB",
+        "fg": "#031301",
+        "ratio": 17.39,
+        "ratio_low": 16.72,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Hero subtitle 'Our pricing plans are simple...'",
+        "role": "secondary",
+        "bg": "#032C23",
+        "fg": "#FFFFFF",
+        "ratio": 15.07,
+        "ratio_low": 15.07,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Price suffix 'per month' (Basic on white)",
+        "role": "secondary",
+        "bg": "#FDFEFE",
+        "fg": "#424645",
+        "ratio": 9.52,
+        "ratio_low": 8.39,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Circle checkmark icon (Basic first row)",
+        "role": "icon",
+        "bg": "#FDFEFE",
+        "fg": "#000602",
+        "ratio": 20.15,
+        "ratio_low": 19.63,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Rounded deep-forest-green vertical section sheet framed on white with subtle diagonal parallel green line-art accents in the outer corners and top-right of the dark sheet. Top-left header: crisp light-weight white 'Pricing', two-line muted subtitle 'Our pricing plans are simple and designed to cater to households and companies of various sizes. Choose a plan that suits your needs and budget.', and a compact toggle switch (thumb positioned left) labeled only on the right with 'Annually' and a pale lime-cream pill 'SAVE 15% with annual billing' (no 'Monthly' label on the left). Below stack three wide horizontal two-column rounded cards: Row 1 'Basic' (white card, thin bright-lime top accent strip; left column has 'Basic', '$59 per month', description, outlined pill button 'Get started →'; right column has 'What's included' + 3 items with solid dark-green circle checkmarks). Row 2 'Premium' (identical white structure, '$129 per month', outlined pill button 'Get started →', 3 feature rows). Row 3 'Enterprise' (full-bleed electric chartreuse-lime fill, 'Custom', tailored description, solid dark-forest pill button 'Contact us →', 3 right-column feature rows).",
+    "hierarchy": "Section heading, three wide horizontal cards with immediate focal pull toward the full-bleed lime Enterprise card at bottom, and clean left-to-right scanning within each row (price + CTA on left, deliverables on right).",
+    "typography": "Clean humanist/geometric sans-serif with refined regular-to-medium weight (not over-bolded), crisp large numerals ('$59', '$129', 'Custom'), and generous line height. Typeface unconfirmed.",
+    "iconography": "Filled dark-forest circle checkmarks with crisp white/lime inner ticks, inline thin right-arrows inside pill CTAs, and minimal diagonal vector line motifs.",
+    "materials": "Flat crisp matte cards on a deep forest backdrop with thin lime top-edge highlights on standard tiers and full color-block inversion on Enterprise.",
+    "background": "Deep forest green inner sheet framed on white with subtle lime diagonal line-art."
+  },
+  "interpretation": {
+    "aesthetic": "Modern climate-tech / clean-energy editorial pricing layout projecting clarity, sustainability, and commercial authority.",
+    "implementation_notes": [
+      "Horizontal two-column card rows give long domain feature sentences room to read on a single line without awkward narrow-column wrapping.",
+      "Switching from outlined pill buttons on white cards to a solid dark-forest pill button on the lime Enterprise card preserves crisp contrast across both polarities."
+    ],
+    "caveat": "Inference from static layout; annual toggle state, pricing math update, and mobile vertical collapse behavior are not shown."
+  },
+  "concept_work": {
+    "essence": "Horizontal stacked pricing rows pairing a restrained forest-and-white palette with a high-visibility full-lime Enterprise anchor.",
+    "what_makes_it_work": [
+      "Wide two-column horizontal rows eliminate narrow-column text wrapping and align prices, CTAs, and 'What's included' lists cleanly down shared vertical axes.",
+      "Cohesive climate-tech color system (deep forest, pure white, electric lime) feels authentic to renewable energy.",
+      "Button polarity flips cleanly from outlined pills (Basic/Premium) to a solid dark pill (Enterprise), reinforcing hierarchy with shape and fill.",
+      "Every line of copy is domain-grounded with zero typos or placeholder text."
+    ],
+    "gaps_to_make_it_work": [
+      "Billing toggle only labels the right side ('Annually'), omitting a left-side 'Monthly' label so the off-state is implicit rather than explicit.",
+      "Highlighting Enterprise instead of Premium steers visual focus away from the highest-margin self-serve tier if the business relies on self-serve signups.",
+      "Thin 2px lime top strip on Basic and Premium cards is subtle and slightly clips along the top rounded corners."
+    ]
+  },
+  "components": [
+    {
+      "name": "Single-label annual toggle",
+      "role": "billing cadence switch + savings badge",
+      "states_shown": [
+        "off/left (implicit Monthly)"
+      ],
+      "connects_to": [
+        "Horizontal pricing row cards"
+      ]
+    },
+    {
+      "name": "Standard horizontal pricing row",
+      "role": "self-serve tier offer (Basic, Premium)",
+      "states_shown": [
+        "white surface with lime top strip"
+      ],
+      "connects_to": [
+        "Outlined arrow pill CTA",
+        "Included feature column"
+      ]
+    },
+    {
+      "name": "Featured lime horizontal row",
+      "role": "Enterprise custom offer",
+      "states_shown": [
+        "full chartreuse-lime surface"
+      ],
+      "connects_to": [
+        "Solid dark-forest arrow pill CTA",
+        "Included feature column"
+      ]
+    },
+    {
+      "name": "Arrow pill CTAs",
+      "role": "tier conversion actions",
+      "states_shown": [
+        "outlined default",
+        "solid dark-forest inverted"
+      ],
+      "connects_to": [
+        "Standard horizontal pricing row",
+        "Featured lime horizontal row"
+      ]
+    },
+    {
+      "name": "Included feature column",
+      "role": "right-aligned deliverables list",
+      "states_shown": [
+        "3 circle-check items per tier"
+      ],
+      "connects_to": [
+        "Standard horizontal pricing row",
+        "Featured lime horizontal row"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "deep forest green (#02271D) + electric lime (#BDF555) + white triad",
+      "shared 2-column internal horizontal split across all three cards",
+      "pill CTAs with right-arrow glyph (outlined vs. solid)",
+      "filled dark-forest circle checkmark tokens"
+    ],
+    "links": [
+      "The thin lime top accent strip on Basic and Premium foreshadows the full-bleed lime surface of the Enterprise card.",
+      "All three cards share exact vertical column guides for title/price/CTA (left) and 'What's included' (right)."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Vertical flex stack of 2-column CSS Grid cards inside a dark rounded section wrapper with SVG diagonal line-art background.",
+      "Top accent hairline implemented via inset box-shadow or clipped top border inside overflow: hidden card radius.",
+      "Two button variants (outline dark on white; solid dark on lime) sharing identical pill sizing and arrow spacing."
+    ],
+    "risks": [
+      "Ambiguous single-sided switch ('Annually' without 'Monthly') can confuse users about which cadence is currently displayed.",
+      "Below ~720px viewport width, the 2-column horizontal cards must gracefully stack vertically without losing CTA visibility."
+    ]
+  },
+  "pattern": {
+    "name": "Horizontal stacked pricing rows with inverted accent tier",
+    "use_when": [
+      "Feature descriptions are full sentences that wrap awkwardly in narrow 3-column vertical grids",
+      "Presenting 2–4 distinct customer segments (residential, SMB, enterprise) with clean editorial pacing"
+    ],
+    "avoid_when": [
+      "Users need rapid top-of-fold side-by-side matrix comparison across 10+ boolean specs",
+      "Vertical page budget is tightly constrained"
+    ],
+    "must_preserve": [
+      "Consistent vertical column alignment across stacked rows so prices and 'What's included' lists line up cleanly",
+      "Accessible dark foreground ink on vibrant lime/yellow accent surfaces",
+      "Clear CTA polarity distinction between standard and featured rows"
+    ],
+    "free_to_vary": [
+      "Which tier receives the full-color highlight (mid-tier vs. Enterprise)",
+      "Dark vs. light outer section canvas",
+      "Decorative background line-art"
+    ],
+    "adaptation_examples": [
+      "Adding an explicit 'Monthly' label on the left of the switch so both billing states are unambiguous.",
+      "Moving the full-lime inversion to the middle 'Premium' row when optimizing for self-serve conversions."
+    ],
+    "failure_modes": [
+      "Single-sided toggle labels leaving the off-state ambiguous",
+      "Putting white text on bright lime surfaces instead of deep forest/black ink",
+      "Inconsistent left-column widths breaking vertical alignment between stacked cards"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear residential-to-commercial renewable-energy pricing structure with domain-authentic copy throughout; highlighting Enterprise over Premium fits sales-led B2B goals though slightly unconventional for self-serve."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong horizontal two-column rhythm, confident deep-forest and electric-lime palette, refined regular-weight typography, and subtle geometric line motifs; the thin top lime edge on white cards is slightly delicate."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Horizontal stacked rows give descriptive bullets room to breathe and outlined-vs-solid CTA polarity cleanly distinguishes tiers, but the toggle omits a left 'Monthly' label so the off-state is implicit."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Fast scannability, unmistakable CTA hierarchy, and crisp legibility across white and lime cards; toggle lacks explicit off-state label and active annual pricing state is not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Exemplary alignment and token discipline: identical vertical column axes, card radii, arrow-pill button geometry, circle-check iconography, and zero copy errors across the entire layout."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Horizontal stacked rows on a deep forest backdrop with an inverted electric-lime Enterprise anchor offer a fresh, domain-appropriate alternative to generic 3-column SaaS pricing."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 15.06:1; secondary text min 8.39:1; icon min 19.63:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 84,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 84,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-087",
+      "relation": "distinct visual treatment for high-value agency/enterprise tier"
+    },
+    {
+      "id": "vixen-ui-094",
+      "relation": "full surface polarity inversion to highlight one pricing tier"
+    },
+    {
+      "id": "vixen-ui-093",
+      "relation": "dark-canvas pricing with bright accent surfaces and dark ink"
+    }
+  ],
+  "lessons": [
+    "Horizontal stacked pricing rows solve narrow-column text wrapping when feature bullets are full explanatory sentences.",
+    "Always label both sides of a billing toggle ('Monthly' and 'Annually') so users never have to guess what the off position means.",
+    "High-luminance neon/lime highlight cards stay fully accessible when paired with deep dark ink and a solid dark CTA pill."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "horizontal-rows",
+    "clean-energy",
+    "dark-section",
+    "lime-accent",
+    "polarity-inversion"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was highlighting Enterprise over Premium intentional for a B2B commercial energy sales funnel?"
+  ]
+}

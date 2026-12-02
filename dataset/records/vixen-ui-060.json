@@ -1,0 +1,367 @@
+{
+  "id": "vixen-ui-060",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Pastel bento finance concept: activity tiles, transactions, and mixed BTC sales cards",
+  "category": "mobile fintech / personal finance",
+  "source_files": [
+    "batch-05/img-14"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/891009107543732390/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": "Nike and Pepsi brand logos; illustrated user avatar.",
+  "measured": {
+    "image_dimensions": "1200x1200",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FDFDFC",
+        "surface/tone (~40.4%, lum 0.979)"
+      ],
+      [
+        "#C7C9D5",
+        "surface/tone (~43.1%, lum 0.589)"
+      ],
+      [
+        "#E4E4E9",
+        "surface/tone (~6.7%, lum 0.781)"
+      ],
+      [
+        "#010102",
+        "surface/tone (~2.5%, lum 0)"
+      ],
+      [
+        "#94C2C0",
+        "surface/tone (~1.2%, lum 0.489)"
+      ],
+      [
+        "#8972AC",
+        "surface/tone (~1.1%, lum 0.202)"
+      ],
+      [
+        "#8970B0",
+        "saturated accent (~0.2%, sat 0.36)"
+      ],
+      [
+        "#BD9174",
+        "saturated accent (~0.4%, sat 0.38)"
+      ]
+    ],
+    "color_roles": "Pure white screen canvas with very soft pastel tinted cards (ice-mint, warm peach, pale lavender) on Home, and mid-tone muted teal, dusty purple, and warm ochre cards on the Sales Revenue carousel.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Greeting 'Hello John Smith'",
+        "role": "primary",
+        "bg": "#FDFEFE",
+        "fg": "#191A1B",
+        "ratio": 17.27,
+        "ratio_low": 16.14,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction title 'Nike Store'",
+        "role": "primary",
+        "bg": "#F9F6F6",
+        "fg": "#1B1A1A",
+        "ratio": 16.23,
+        "ratio_low": 15.17,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction subtitle 'Cloths & Footware'",
+        "role": "secondary",
+        "bg": "#FAF6F5",
+        "fg": "#7F7B7A",
+        "ratio": 3.89,
+        "ratio_low": 3.38,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Total income '$6,289.00 USD'",
+        "role": "primary",
+        "bg": "#FDFDFE",
+        "fg": "#1A1A1C",
+        "ratio": 17.09,
+        "ratio_low": 16.24,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card title 'Buy' on muted teal card",
+        "role": "primary",
+        "bg": "#94C3C1",
+        "fg": "#F1FFFF",
+        "ratio": 1.89,
+        "ratio_low": 1.88,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Chart tooltip '$78' on white pill",
+        "role": "secondary",
+        "bg": "#FBFCFB",
+        "fg": "#C1D4D2",
+        "ratio": 1.5,
+        "ratio_low": 1.44,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Mottled light-grey presentation backdrop holding two mobile screens: left inside a glossy black iPhone bezel, right as a frameless floating white screen. Left screen (Home): top row with rounded-square illustrated avatar and 4-dot menu button; 'Hello John Smith' / 'Welcome Back !'; asymmetric 2-column bento grid—tall mint card on left with 5 teal bars ('20 40 80 40 20') and 'Activity of Current Week', stacked peach ('Sales Last Week $280.99') and lavender ('Revenue Last Week $280.99') cards on right; 'Transactions' + 'See All' with two pale cards ('Nike Store', 'Cloths & Footware', '- 27.67', '2:23 PM'; 'Pepsi', 'Restaurants & Cafe', '- 34.92', '10:00 AM'); bottom bar with 4 outline icons (Home active in pale teal, Wallet, Chart, Settings; no labels). Right screen: same header; 'Total Income $6,289.00 USD'; off-white 'Savings $2738.00' card with 'Chart | Table' toggle ('Chart' in soft grey pill) and wavy teal spline chart (Jan-May, y-axis 0-100) with pale '$78' white tooltip pill; 'Sales Revenue' horizontal carousel with muted teal ('Buy', '23 May, 21', '+0.82 BTC'), purple ('Sell', '23 May, 21', '+0.98 BTC'), and cropped ochre cards; bottom 4-icon bar with Chart icon subtly tinted teal.",
+    "hierarchy": "Greeting and pastel bento stats lead Home; Total Income figure, Savings spline chart, and colored Sales Revenue cards lead the second screen.",
+    "typography": "Clean rounded geometric sans-serif with bold headings and light-grey metadata. Typeface unconfirmed.",
+    "iconography": "Thin-stroke outline icons in bottom nav and stat cards; solid Nike and Pepsi brand icons.",
+    "materials": "Flat soft-pastel surfaces with generous corner radii and subtle surface tinting instead of drop shadows.",
+    "background": "Subtly textured light cool-grey presentation background."
+  },
+  "interpretation": {
+    "aesthetic": "Soft pastel Dribbble-style personal finance concept prioritizing gentle color harmony over dense data utility.",
+    "implementation_notes": [
+      "Bento stats block uses a 2-column CSS Grid where the left card spans two rows.",
+      "Bottom nav relies solely on stroke color change on thin outline SVG icons."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Organizes mobile finance metrics into soft pastel bento cards paired with a chart/table analytics screen, but undermines usability with contradictory placeholder content and weak contrast.",
+    "what_makes_it_work": [
+      "Generous whitespace and 2-row asymmetric bento grouping make the Home screen calm and visually uncluttered.",
+      "Including a 'Chart | Table' toggle on the Savings card is a useful progressive-disclosure pattern."
+    ],
+    "gaps_to_make_it_work": [
+      "Severe domain contradiction: mixes personal retail spending (Nike, Pepsi), merchant metrics ('Sales Last Week', 'Revenue Last Week' with identical '$280.99'), 'Savings', and crypto 'Buy'/'Sell' BTC cards under 'Sales Revenue'—with 'Sell' showing '+0.98 BTC'.",
+      "Missing currency symbols on transactions ('- 27.67', '- 34.92'), spelling errors ('Cloths & Footware'), and inconsistent currency formatting ('$6,289.00 USD' vs '$2738.00').",
+      "Pale mint text inside the '$78' chart tooltip and white text on muted pastel teal ('Buy') suffer from poor legibility.",
+      "Icon-only bottom navigation relies on a barely perceptible stroke tint to signal the active screen, and there are no primary task actions (Send, Transfer, Add)."
+    ]
+  },
+  "components": [
+    {
+      "name": "Asymmetric pastel bento grid",
+      "role": "summarizes weekly activity, sales, and revenue",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Transactions list"
+      ]
+    },
+    {
+      "name": "Transaction rows",
+      "role": "lists recent merchant charges",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "See All link"
+      ]
+    },
+    {
+      "name": "Savings spline card with Chart/Table toggle",
+      "role": "switches between visual trend and tabular view",
+      "states_shown": [
+        "Chart active",
+        "Apr '$78' tooltip"
+      ],
+      "connects_to": [
+        "Total Income header"
+      ]
+    },
+    {
+      "name": "Sales Revenue horizontal card carousel",
+      "role": "displays recent asset buy/sell cards",
+      "states_shown": [
+        "scrollable (3rd card cropped)"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Icon-only bottom bar",
+      "role": "4-section navigation",
+      "states_shown": [
+        "Home subtle teal tint",
+        "Chart subtle teal tint"
+      ],
+      "connects_to": [
+        "Home",
+        "Analytics"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pure white canvas",
+      "pastel card tints (mint, peach, lavender)",
+      "large card radius (~20px)",
+      "thin-stroke outline icons"
+    ],
+    "links": [
+      "Top bar (avatar + 4-dot menu) and 4-icon bottom bar anchor both screens.",
+      "Muted teal connects the Activity bars, Savings spline, active nav icon, and first carousel card."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "2-column CSS Grid with row-span-2 hero card for bento overview",
+      "Segmented Chart/Table toggle controlling conditional data view",
+      "Darker accessible foreground tokens and explicit nav labels before shipping"
+    ],
+    "risks": [
+      "White text on pastel teal fails WCAG AA contrast",
+      "Unlabeled icon-only nav with faint color tint fails basic wayfinding",
+      "Mixed personal/merchant/crypto data model needs complete IA redesign"
+    ]
+  },
+  "pattern": {
+    "name": "Pastel asymmetric bento finance overview",
+    "use_when": [
+      "A lightweight personal finance app needs an approachable, low-anxiety summary of 3 key metrics above recent transactions"
+    ],
+    "avoid_when": [
+      "Users need rapid transactional actions (transfer, pay) or high-contrast dense data reading"
+    ],
+    "must_preserve": [
+      "Clear 1-tall + 2-stacked visual hierarchy in the summary block",
+      "Chart/Table toggle for users who prefer exact figures over curves"
+    ],
+    "free_to_vary": [
+      "Pastel tint hues (ensuring high-contrast dark text rather than white-on-pastel)",
+      "Chart type inside the tall left bento card"
+    ],
+    "adaptation_examples": [
+      "Freelancer income tracker with Weekly Hours (tall left), Invoiced, and Paid (stacked right) using dark ink on soft tints.",
+      "Personal savings app pairing weekly streak bars with Saved and Goal Progress tiles."
+    ],
+    "failure_modes": [
+      "Putting white text or pale-mint tooltips on pastel backgrounds",
+      "Dropping currency symbols and mixing contradictory product domains",
+      "Using icon-only thin-stroke navigation with near-invisible active tint"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Product purpose is muddled by conflicting domains: personal retail spending (Nike, Pepsi), merchant Sales/Revenue (identical '$280.99'), Savings, and BTC Buy/Sell cards."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean pastel surfaces, generous spacing, and tidy asymmetric bento grouping, weakened by the washed-out '$78' tooltip and mismatched framed/frameless presentation."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Missing currency symbols ('- 27.67'), typos ('Cloths & Footware'), identical placeholder metrics, 'Sell +0.98 BTC' under 'Sales Revenue', and unlabeled icon-only nav violate fintech conventions."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Active tab state relies solely on a faint teal stroke tint on unlabeled outline icons, no primary financial actions are surfaced, and Savings '$2738.00' disagrees with the 0-100 y-axis."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Pastel card tokens and corner radii are consistent, but currency formatting varies four ways and only one screen is framed in a device bezel."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Familiar pastel Dribbble-style card template with generic placeholder content."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 1.88:1; secondary text min 1.44:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 44,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": false,
+        "detail": [
+          "Card title 'Buy' on muted teal card: 1.88-1.89:1"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 44,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-061",
+      "relation": "minimal light-mode personal finance home"
+    },
+    {
+      "id": "vixen-ui-059",
+      "relation": "coherent light-mode banking flow contrast"
+    }
+  ],
+  "lessons": [
+    "Never place white text on mid-pastel fills or pale-colored text inside white tooltips—test contrast immediately.",
+    "Keep personal spending, merchant revenue, and crypto trading in coherent, domain-accurate IA rather than mixing placeholder modules.",
+    "Icon-only bottom tabs with thin strokes need labels and a non-color active indicator (fill, pill, or indicator bar)."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "pastel",
+    "bento",
+    "light-mode",
+    "icon-only-nav",
+    "placeholder-copy"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Is this intended as a personal wallet, merchant sales tracker, or crypto portfolio?"
+  ]
+}

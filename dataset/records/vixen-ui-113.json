@@ -1,0 +1,354 @@
+{
+  "id": "vixen-ui-113",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "E-commerce lavender 3D bento: 6-cell 3x3 asymmetric grid on violet dotted backdrop",
+  "category": "bento grid / e-commerce feature section",
+  "source_files": [
+    "batch-05/img-70"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1040472320207527345/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "5700x7140",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FAFBFF",
+        "surface/tone (~43.8%, lum 0.965)"
+      ],
+      [
+        "#020108",
+        "surface/tone (~9.2%, lum 0)"
+      ],
+      [
+        "#140737",
+        "surface/tone (~3.9%, lum 0.006)"
+      ],
+      [
+        "#8548BA",
+        "surface/tone (~1.9%, lum 0.132)"
+      ],
+      [
+        "#250C57",
+        "surface/tone (~1.8%, lum 0.013)"
+      ],
+      [
+        "#C9B6FC",
+        "surface/tone (~1.6%, lum 0.53)"
+      ],
+      [
+        "#7032AC",
+        "saturated accent (~3.8%, sat 0.71)"
+      ],
+      [
+        "#34106D",
+        "saturated accent (~6.2%, sat 0.85)"
+      ],
+      [
+        "#AB73D7",
+        "saturated accent (~3.3%, sat 0.46)"
+      ],
+      [
+        "#9354C6",
+        "saturated accent (~2.2%, sat 0.58)"
+      ]
+    ],
+    "color_roles": "Deep cosmic purple-to-near-black dotted backdrop creates dramatic framing around pure white bento cards; deep royal navy anchors headings, muted slate-blue sets body copy, and soft claymorphic lavender-and-blush 3D icons supply cohesive brand warmth.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Display header 'Bento Grid Layout'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#140637",
+        "ratio": 18.89,
+        "ratio_low": 18.37,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card title 'Smart Picks'",
+        "role": "primary",
+        "bg": "#F9FBFF",
+        "fg": "#0B2A79",
+        "ratio": 12.5,
+        "ratio_low": 12.5,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card body 'Find The Right Products...'",
+        "role": "secondary",
+        "bg": "#F9FBFF",
+        "fg": "#6578AB",
+        "ratio": 4.2,
+        "ratio_low": 4.2,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Card title 'Fast Checkout'",
+        "role": "primary",
+        "bg": "#F9FBFF",
+        "fg": "#0B2A79",
+        "ratio": 12.5,
+        "ratio_low": 12.5,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card body 'Smooth Payment Experiences...'",
+        "role": "secondary",
+        "bg": "#F9FBFF",
+        "fg": "#6578AB",
+        "ratio": 4.2,
+        "ratio_low": 4.2,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Card title 'Secure Pay'",
+        "role": "primary",
+        "bg": "#F9FBFF",
+        "fg": "#0B2A79",
+        "ratio": 12.5,
+        "ratio_low": 12.5,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Presentation poster layout featuring a giant centered white two-line display title ('Bento Grid Layout') over a deep violet-to-black radial gradient with a subtle dot matrix, followed by the canonical 6-card 3x3 asymmetric bento grid in pure white with uniform gutters and ~20px radii: Col 1 rows 1-2 (1x2 tall 'Smart Picks') places heading top, 3D lavender bag + blush gift box center, and body text bottom; Col 2-3 row 1 (2x1 wide 'Fast Checkout') places a faded shield artifact top-left, copy mid-left, and 3D phone/card/shield right; Col 2 row 2 (1x1 'Best Deals') stacks copy top-left with a 3D '%' price tag bleeding bottom-right; Col 3 row 2 (1x1 'Wishlist') places a small cropped blue corner artifact top-left, 3D cart + star balloon top-right, and copy bottom-left; Col 1-2 row 3 (2x1 wide 'Secure Pay') has a stray cropped blue V-shape top-left, copy bottom-left, and 3D padlock/coins right; Col 3 row 3 (1x1 'Rewards') places a 3D gift-filled cart top-right and copy bottom-left.",
+    "hierarchy": "Oversized white 'Bento Grid Layout' header dominates the top third; inside the grid, the tall left 'Smart Picks' tile and two wide horizontal tiles ('Fast Checkout', 'Secure Pay') anchor visual weight while crisp navy card titles separate cleanly from slate descriptions.",
+    "typography": "Bold geometric sans-serif for display and card titles, regular sans-serif for descriptions. Every single body sentence uses Title Case ('Smooth Payment Experiences With Fewer Steps And Quick Completion.'), significantly slowing prose reading. Typeface unconfirmed.",
+    "iconography": "Cohesive claymorphic matte 3D lavender/pink e-commerce icons (shopping bag, gift box, phone checkout, percent tag, shopping cart, padlock + coins).",
+    "materials": "Pure flat white cards over a radial violet-glow dotted dark backdrop; soft matte clay 3D shading on pastel lavender/pink sculptures.",
+    "background": "Deep near-black to luminous purple radial mesh overlaid with a subtle uniform dot-matrix pattern."
+  },
+  "interpretation": {
+    "aesthetic": "Dribbble/Pinterest UI template showcase pairing high-contrast white cards with soft claymorphic lavender 3D illustrations.",
+    "implementation_notes": [
+      "Identical 3x3 CSS Grid span blueprint as vixen-ui-105 and vixen-ui-106 (`1x2`, `2x1`, `1x1`, `1x1`, `2x1`, `1x1`).",
+      "High-contrast pure white cards on a dark dotted purple canvas require zero card borders because luminance separation defines every edge."
+    ],
+    "caveat": "Inference from static UI showcase poster; generic title 'Bento Grid Layout' indicates a Dribbble/Behance presentation shot rather than a live storefront."
+  },
+  "concept_work": {
+    "essence": "Crisp white cards with cohesive lavender claymorphic 3D icons over a dramatic violet dot-matrix ground deliver strong legibility and clean 3x3 grid geometry, diluted by template-grade copy, Title-Case sentences, and stray cropped corner artifacts.",
+    "what_makes_it_work": [
+      "Strong luminance separation (pure white cards on dark violet-black canvas, deep navy headings on white) guarantees effortless readability across all six tiles.",
+      "Claymorphic lavender-and-pink 3D illustrations share consistent softness, lighting, and star motifs across all six cards.",
+      "Tight, uniform gutters and corner radii keep the 6-card 3x3 interlock crisp and balanced."
+    ],
+    "gaps_to_make_it_work": [
+      "Body copy anti-pattern: setting full sentences in Title Case ('Find The Right Products Faster With Personalized Picks.') creates choppy word shapes and violates standard UI writing conventions.",
+      "Stray decorative artifacts: cropped lavender/blue corner shapes at the top-left of 'Wishlist' and 'Secure Pay', plus a washed-out duplicate shield at the top-left of 'Fast Checkout', look like accidental unclipped layer remnants.",
+      "Generic showcase wrapper: the giant 'Bento Grid Layout' header names the layout pattern instead of a product offer, and no card includes a link, CTA, or interactive state.",
+      "Inconsistent internal text anchoring: 'Smart Picks' splits title (top) and body (bottom), 'Best Deals' sits top-left, while 'Wishlist', 'Secure Pay', and 'Rewards' anchor bottom-left."
+    ]
+  },
+  "components": [
+    {
+      "name": "Showcase display header",
+      "role": "oversized centered title ('Bento Grid Layout')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "3x3 E-commerce bento grid"
+      ]
+    },
+    {
+      "name": "Tall 1x2 feature tile",
+      "role": "'Smart Picks' vertical card with centered 3D bag/gift",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Wide 2x1 feature tiles",
+      "role": "'Fast Checkout' and 'Secure Pay' horizontal cards",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Compact 1x1 feature tiles",
+      "role": "'Best Deals', 'Wishlist', and 'Rewards' square cards",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "dark purple dotted-matrix backdrop",
+      "pure white borderless bento cards (~20px radius)",
+      "deep royal navy heading ink + slate-blue body ink",
+      "soft lavender/blush claymorphic 3D icon set"
+    ],
+    "links": [
+      "The white cards' lavender 3D illustrations pull their hue directly from the glowing purple radial backdrop behind the grid.",
+      "Star emblems repeat across five of the six 3D assets, tying the set together."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Standard 3x3 CSS Grid (`1x2`, `2x1`, `1x1`, `1x1`, `2x1`, `1x1`) over a CSS radial-gradient + radial-dot background pattern",
+      "Convert all body descriptions to sentence case and remove stray top-left decorative artifacts",
+      "Replace 'Bento Grid Layout' with a real value-proposition headline and add subtle card links or a closing CTA"
+    ],
+    "risks": [
+      "Title-case body copy degrades reading speed and looks auto-generated in production",
+      "Cropped edge illustrations on 'Best Deals', 'Wishlist', and 'Rewards' need responsive bounds so they never collide with text on tablet widths"
+    ]
+  },
+  "pattern": {
+    "name": "High-contrast white-on-dark-mesh 3x3 e-commerce bento",
+    "use_when": [
+      "Marketing feature overviews that want dramatic dark-mode framing while retaining crisp light-mode card readability"
+    ],
+    "avoid_when": [
+      "Pages already heavy with product photography or transactional UI where a glowing cosmic backdrop distracts from shopping"
+    ],
+    "must_preserve": [
+      "High luminance separation between dark canvas, white cards, and deep-navy typography",
+      "Consistent 3D illustration finish and palette across every tile",
+      "Sentence-case body copy and clean uncluttered card corners"
+    ],
+    "free_to_vary": [
+      "backdrop accent hue and dot-grid subtlety",
+      "3D icon subject domain",
+      "presence of card-level CTAs"
+    ],
+    "adaptation_examples": [
+      "Fintech perks grid: white cards on deep emerald dotted canvas with mint clay 3D icons for Cashback, Instant Transfer, Vaults, and Security.",
+      "SaaS benefits section: replace generic title with offer headline and add 'Learn more' links per card."
+    ],
+    "failure_modes": [
+      "Capitalizing every word in body descriptions (Title Case prose)",
+      "Leaving stray clipped decorative fragments in card corners",
+      "Shipping generic template headings ('Bento Grid Layout') without product context or CTAs"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Communicates generic e-commerce shopping benefits cleanly, but the literal 'Bento Grid Layout' header and absent CTA betray a template showcase rather than a real offer."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "High-contrast white cards on a striking violet dot-matrix canvas with cohesive claymorphic 3D icons; stray cropped corner artifacts slightly mar polish."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean 3x3 bento grid structure, weakened by Title-Case body copy anti-pattern, literal layout-name headline, and zero conversion CTA."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "High text legibility and clear hierarchy per card, but no interactive affordances, links, or states are shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform gutters, radii, navy/slate type scale, and claymorphic icon style; minor inconsistencies in stray corner blobs and split title/body anchoring on 'Smart Picks'."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Reuses the ubiquitous 6-cell 3x3 bento template with generic e-commerce copy and standard lavender clay 3D icons."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 12.5:1; secondary text min 4.2:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 66,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 66,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-105",
+      "relation": "identical 6-cell 3x3 asymmetric bento topology with 3D objects"
+    },
+    {
+      "id": "vixen-ui-106",
+      "relation": "identical 6-cell 3x3 asymmetric bento topology"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "dark-framed bento unifying panels around one accent hue"
+    }
+  ],
+  "lessons": [
+    "White cards on a deep dotted dark canvas deliver effortless contrast and crisp edges without needing card borders or drop shadows.",
+    "Never format multi-word body descriptions in Title Case—sentence case reads faster and looks far more credible.",
+    "Audit every card corner for stray clipped shapes ('Wishlist', 'Secure Pay', faded 'Fast Checkout' shield) that add noise without meaning."
+  ],
+  "tags": [
+    "bento",
+    "3x3-grid",
+    "ecommerce",
+    "claymorphism",
+    "lavender",
+    "dark-backdrop",
+    "template-showcase"
+  ],
+  "open_questions": [
+    "Creator confirmation and whether this was created as a generic Figma bento template preview?"
+  ]
+}

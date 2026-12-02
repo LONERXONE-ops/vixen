@@ -1,0 +1,369 @@
+{
+  "id": "vixen-ui-093",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Four-tier dark-mode pricing grid with neon gradient borders and bleeding price tabs",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-49"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1009721178978028631/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1440x1038",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#141414",
+        "surface/tone (~89.5%, lum 0.007)"
+      ],
+      [
+        "#FBFBFA",
+        "surface/tone (~0.7%, lum 0.962)"
+      ],
+      [
+        "#262626",
+        "surface/tone (~0.4%, lum 0.019)"
+      ],
+      [
+        "#D76D65",
+        "surface/tone (~0.3%, lum 0.264)"
+      ],
+      [
+        "#3DEAAD",
+        "surface/tone (~0.3%, lum 0.626)"
+      ],
+      [
+        "#E7E7E7",
+        "surface/tone (~0.2%, lum 0.798)"
+      ],
+      [
+        "#4EEECD",
+        "saturated accent (~0.5%, sat 0.67)"
+      ],
+      [
+        "#F9904D",
+        "saturated accent (~0.9%, sat 0.69)"
+      ],
+      [
+        "#D53365",
+        "saturated accent (~0.4%, sat 0.76)"
+      ],
+      [
+        "#D76D65",
+        "saturated accent (~0.3%, sat 0.53)"
+      ]
+    ],
+    "color_roles": "Matte near-black canvas and dark cards differentiated by four distinct neon-gradient border-and-tab identities: amber-coral (Hobby), lavender-violet (Growth), emerald-cyan (Business), and magenta-rose (Enterprise), all paired with dark ink on bright price tabs and CTAs.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section heading 'PRICING'",
+        "role": "primary",
+        "bg": "#151515",
+        "fg": "#FFFFFF",
+        "ratio": 18.33,
+        "ratio_low": 18.33,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Price '0 / mo' (Hobby dark ink on amber-coral tab)",
+        "role": "primary",
+        "bg": "#FA9849",
+        "fg": "#000000",
+        "ratio": 9.68,
+        "ratio_low": 9.68,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Price '59 / mo' (Business dark ink on emerald-cyan tab)",
+        "role": "primary",
+        "bg": "#49EDC7",
+        "fg": "#000000",
+        "ratio": 14.26,
+        "ratio_low": 14.26,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "CTA 'Contact sales' (Enterprise dark ink on rose pill)",
+        "role": "primary",
+        "bg": "#D93767",
+        "fg": "#000000",
+        "ratio": 4.71,
+        "ratio_low": 4.71,
+        "fg_assumed": "black",
+        "near_threshold": true
+      },
+      {
+        "element": "Savings badge 'Save 20%' (dark ink on pale yellow)",
+        "role": "primary",
+        "bg": "#F9F597",
+        "fg": "#181200",
+        "ratio": 16.4,
+        "ratio_low": 14.92,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Feature item 'Unlimited workspaces' (light grey on dark)",
+        "role": "secondary",
+        "bg": "#151515",
+        "fg": "#FAFAFA",
+        "ratio": 17.53,
+        "ratio_low": 15.14,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Four-column dark-mode SaaS pricing section on a matte near-black background. Centered header: uppercase 'PRICING', subtitle 'Pick the plan that fits your pace', two-line explanatory copy 'Flexible plans for every stage — from side hustle to full scale. Upgrade or downgrade anytime, no questions asked.', and a billing toggle ('Monthly' | outlined pill switch with white thumb left | 'Yearly' + pale yellow pill 'Save 20%'). Below sit four equal-height vertical dark cards, each outlined by a crisp ~2px neon-gradient perimeter stroke that merges seamlessly into a left-anchored half-pill price tab (with concave bottom-left fillet) and repeats on the bottom pill CTA: (1) 'Hobby' (amber-coral): '0 / mo', 5 items ('1 workspace' to '1,000 API calls/mo'), 'Get Started'; (2) 'Growth' (lavender-violet): '24 / mo', 6 items ('Up to 8 workspaces' to 'Custom subdomain'), 'Start free trial'; (3) 'Business' (emerald-cyan): '59 / mo', 7 items ('Unlimited workspaces' to 'Automations & integrations'), 'Start free trial'; (4) 'Enterprise' (magenta-rose): '149 / mo', 7 items ('Everything in Business' to 'Custom onboarding & SLA'), 'Contact sales'. Notably, all four prices omit currency symbols ('0 / mo', '24 / mo', '59 / mo', '149 / mo') and no single tier is flagged as recommended.",
+    "hierarchy": "Centered header and toggle, then four equal-weight neon-framed cards whose luminous bleeding price tabs and matching bottom CTAs create a strong horizontal band across the dark canvas.",
+    "typography": "Clean modern grotesque sans-serif with large bold dark-ink numerals inside bright price tabs and legible off-white feature bullets. Zero typos; realistic escalating technical metrics. Typeface unconfirmed.",
+    "iconography": "Delicate warm-tinted checkmarks aligned cleanly down each feature list; minimal toggle switch.",
+    "materials": "Matte charcoal card interiors framed by luminous 2-stop neon linear gradients that wrap seamlessly from the border into the solid price tab and bottom CTA button.",
+    "background": "Matte near-black (#101010 range)."
+  },
+  "interpretation": {
+    "aesthetic": "Developer-centric dark-mode neon-cyber minimalism balancing playful color-coded tier identity with crisp B2B SaaS structure.",
+    "implementation_notes": [
+      "Seamless perimeter-border-to-price-tab silhouette can be built with a gradient wrapper container + inner dark mask using CSS clip-path or SVG border overlay for the concave bottom-left fillet.",
+      "Using pure dark ink on every bright neon tab and CTA pill prevents the washed-out white-on-pastel contrast failures common in neon dark UIs."
+    ],
+    "caveat": "Inference from static desktop layout; yearly discounted values, hover states, and narrow-screen wrapping are not shown."
+  },
+  "concept_work": {
+    "essence": "Color-coded dark-mode four-tier SaaS ladder distinguished by seamless border-to-price-tab geometry and disciplined dark-on-neon legibility.",
+    "what_makes_it_work": [
+      "Perimeter gradient seamlessly flowing into the left-bleeding price tab creates an unmistakable structural signature.",
+      "Dark ink on every bright price tab, 'Save 20%' badge, and bottom CTA guarantees crisp contrast across all four neon palettes.",
+      "Feature ladders scale coherently and realistically (workspaces, storage, analytics, support/SLA, API calls, SSO/SAML) with zero typos.",
+      "Every card locks cleanly onto identical horizontal baselines for divider lines, feature starts, and bottom CTAs."
+    ],
+    "gaps_to_make_it_work": [
+      "All four prices omit a currency symbol ('0 / mo', '24 / mo', '59 / mo', '149 / mo'), creating international ambiguity (USD vs. EUR vs. GBP).",
+      "No recommended/popular tier anchor: all four cards carry equal height, equal neon border brightness, and equally loud solid CTAs, creating a four-way visual tie."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark-mode billing toggle",
+      "role": "Monthly/Yearly switch + Save 20% pill",
+      "states_shown": [
+        "Monthly active"
+      ],
+      "connects_to": [
+        "Neon-bordered pricing cards"
+      ]
+    },
+    {
+      "name": "Neon-bordered pricing card",
+      "role": "color-coded tier shell (Hobby, Growth, Business, Enterprise)",
+      "states_shown": [
+        "4 distinct gradient themes"
+      ],
+      "connects_to": [
+        "Bleeding price tab",
+        "Feature checklist",
+        "Matching gradient CTA"
+      ]
+    },
+    {
+      "name": "Bleeding price tab",
+      "role": "left-anchored half-pill price readout merging with card border",
+      "states_shown": [
+        "0/mo",
+        "24/mo",
+        "59/mo",
+        "149/mo"
+      ],
+      "connects_to": [
+        "Neon-bordered pricing card"
+      ]
+    },
+    {
+      "name": "Matching gradient CTA",
+      "role": "tier conversion pill",
+      "states_shown": [
+        "Get Started",
+        "Start free trial",
+        "Contact sales"
+      ],
+      "connects_to": [
+        "Neon-bordered pricing card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "per-tier 2-stop neon gradient token (border + price tab + CTA)",
+      "dark ink on bright neon surfaces",
+      "aligned horizontal divider and bottom CTA baseline across all 4 columns",
+      "1:1 quota progression order (workspaces -> storage -> analytics -> support/seats -> API)"
+    ],
+    "links": [
+      "Each tier's gradient token simultaneously styles its outer frame, bleeding price tab, and bottom CTA, locking vertical identity.",
+      "Shared horizontal grid lines allow direct row-by-row quota comparison across all four columns."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "4-column CSS Grid with per-card CSS custom properties (`--accent-from`, `--accent-to`).",
+      "Concave fillet on the bleeding price tab via radial-gradient mask or SVG corner pseudo-element.",
+      "Flex-column card interior with `margin-top: auto` on the CTA pill so all four buttons stay aligned regardless of bullet count."
+    ],
+    "risks": [
+      "Four equally saturated neon borders compete for eye attention unless one target plan is elevated and non-target borders are toned down.",
+      "Omitting currency prefixes fails localization and pricing clarity."
+    ]
+  },
+  "pattern": {
+    "name": "Color-coded dark-mode pricing cards with bleeding price tabs",
+    "use_when": [
+      "Developer tools, API platforms, or creator SaaS apps with dark-mode brand aesthetics and 3–4 clearly stratified quota tiers",
+      "Giving each tier a memorable visual identity that carries into in-app plan badges"
+    ],
+    "avoid_when": [
+      "Brand guidelines require restrained enterprise neutrality or a single strong conversion anchor without rainbow competition",
+      "Prices include long localized strings or multi-currency decimals that overflow the compact half-pill tab"
+    ],
+    "must_preserve": [
+      "Dark foreground ink on luminous neon/pastel price tabs and CTAs",
+      "Aligned divider lines and bottom CTAs across all columns",
+      "Explicit currency symbol before every price figure"
+    ],
+    "free_to_vary": [
+      "Gradient palette stops per tier",
+      "Muting non-featured card borders to grey while keeping full neon exclusively on the recommended tier",
+      "Toggle style"
+    ],
+    "adaptation_examples": [
+      "Adding '$' prefixes ('$0', '$24', '$59', '$149') and adding a 'Most Popular' badge + subtle glow exclusively on Business while toning Hobby/Growth/Enterprise borders to muted slate.",
+      "Reusing each tier's gradient pill as the workspace plan badge in the app header."
+    ],
+    "failure_modes": [
+      "Dropping currency symbols from numeric prices",
+      "Four-way rainbow competition where no single tier anchors the buyer's eye",
+      "Putting white text on bright cyan/yellow/lavender neon fills"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear four-stage SaaS pricing ladder ('Hobby' through 'Enterprise') with realistic escalating quotas and clear toggle incentives."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Memorable dark-mode border-to-price-tab geometry and disciplined dark-on-neon legibility; equal visual loudness across all four neon cards prevents a single dominant focal anchor."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Authentic developer/SaaS quota scaling (workspaces, storage, API calls, SLA, SSO/SAML) and clean CTA verbs, held back from a 5 by omitting currency symbols ('24 / mo' instead of '$24/mo') and lacking a recommended tier anchor."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Rapid side-by-side quota scanning, explicit toggle with 'Save 20%' badge, and high-contrast price/CTA pills; equal button weight across all four cards offers no choice anchor and yearly values are not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Exemplary structural and copy consistency: aligned dividers, aligned bottom CTAs, identical border-to-tab construction, zero typos, and strict 1:1 feature ordering across all four tiers."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Seamless perimeter-border-to-bleeding-price-tab silhouette creates a distinctive structural device that organizes price readouts clearly."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 4.71:1; secondary text min 15.14:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 84,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 84,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-089",
+      "relation": "dark-canvas pricing using dark ink on luminous accent fills"
+    },
+    {
+      "id": "vixen-ui-086",
+      "relation": "single-tier recommended anchoring contrast"
+    },
+    {
+      "id": "vixen-ui-094",
+      "relation": "SaaS pricing section with explicit billing toggle"
+    }
+  ],
+  "lessons": [
+    "Always pair dark ink (not white) with high-luminance neon/pastel fills in dark mode to preserve effortless legibility.",
+    "Always include explicit currency symbols beside prices—bare numerals like '24 / mo' create unnecessary ambiguity.",
+    "When color-coding every tier with neon borders, tone down secondary borders or elevate one target plan so all four cards do not fight equally for attention."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "saas",
+    "four-tier",
+    "dark-mode",
+    "neon-gradient",
+    "developer-tools"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Which currency is assumed, and which tier is meant to be the primary conversion target?"
+  ]
+}

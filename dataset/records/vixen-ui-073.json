@@ -1,0 +1,423 @@
+{
+  "id": "vixen-ui-073",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Modular SaaS sidebar UI kit showcasing 12 light and dark configurations (Gridlines UI)",
+  "category": "navigation / sidebar",
+  "source_files": [
+    "batch-05/img-29"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1130825787724336867/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Visible UI kit / sample workspace text: 'Gridlines UI', 'Timeweb Company', 'Kate Russell / Project Manager'. Creator unconfirmed.",
+  "contains_third_party_content": "Third-party application icons/names shown in 'Favorite Apps' (bottom row panels 1-2): Figma, Miro, Adobe (misspelled 'Adove'), and Canva.",
+  "measured": {
+    "image_dimensions": "1600x3754",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#181818",
+        "surface/tone (~77.4%, lum 0.009)"
+      ],
+      [
+        "#FCFDFD",
+        "surface/tone (~11.2%, lum 0.979)"
+      ],
+      [
+        "#282C36",
+        "surface/tone (~6.5%, lum 0.025)"
+      ],
+      [
+        "#E8E8E9",
+        "surface/tone (~1.8%, lum 0.807)"
+      ],
+      [
+        "#C6C7C9",
+        "surface/tone (~0.2%, lum 0.573)"
+      ],
+      [
+        "#3C4451",
+        "surface/tone (~0.1%, lum 0.056)"
+      ],
+      [
+        "#25324A",
+        "saturated accent (~0.3%, sat 0.49)"
+      ],
+      [
+        "#327BF9",
+        "saturated accent (~0.2%, sat 0.8)"
+      ]
+    ],
+    "color_roles": "Deep charcoal-slate dark surfaces (#1C1F26-range) and crisp white light-mode counterparts; cobalt blue (#2D6BFF-range) for active fills, outline rings, tree-active dots, primary demo CTA, and toggle switches; bright white primary labels on dark; muted slate grey for section headers, search placeholders, and subtle helper text; semantic red for destructive 'Delete account' and alternate notification badges; green arc for 40% profile completion ring.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Gridlines UI header (row 2 col 1)",
+        "role": "primary",
+        "bg": "#21262C",
+        "fg": "#FDFFFF",
+        "ratio": 15.14,
+        "ratio_low": 15.05,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Overview active blue-fill label (row 2 col 1)",
+        "role": "primary",
+        "bg": "#25324A",
+        "fg": "#6092CC",
+        "ratio": 3.97,
+        "ratio_low": 3.36,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Shop inactive nav label (row 2 col 1)",
+        "role": "primary",
+        "bg": "#21262C",
+        "fg": "#F9FCFF",
+        "ratio": 14.83,
+        "ratio_low": 12.42,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Customers section header (row 2 col 1)",
+        "role": "secondary",
+        "bg": "#21262C",
+        "fg": "#838791",
+        "ratio": 4.25,
+        "ratio_low": 3.6,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Edit Profile active outlined label (row 2 col 2)",
+        "role": "primary",
+        "bg": "#21262D",
+        "fg": "#FCFFFF",
+        "ratio": 15.17,
+        "ratio_low": 13.79,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Delete account destructive label (row 2 col 2)",
+        "role": "primary",
+        "bg": "#22262C",
+        "fg": "#A64C67",
+        "ratio": 2.81,
+        "ratio_low": 2.47,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Watch 1 min demo blue CTA (row 3 col 4)",
+        "role": "primary",
+        "bg": "#337BFC",
+        "fg": "#FFFFFF",
+        "ratio": 3.91,
+        "ratio_low": 3.91,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Overview icon (row 3 col 1)",
+        "role": "icon",
+        "bg": "#292D37",
+        "fg": "#FCFFFF",
+        "ratio": 13.62,
+        "ratio_low": 13.61,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Three-band component-kit poster presenting 12 distinct SaaS sidebar configurations on a dark charcoal canvas. Band 1 (top, 4 tilted panels) pairs light and dark versions featuring a 'Timeweb Company' workspace switcher, 'Search ⌘F', primary links (Overview, Shop, Scheduled [2], Released, Settings, Comments), 'Preferences' + 'Dark Mode' toggle on the left two, and a '40% Complete your profile' circular progress card + 'Help Center' card on the right two. Band 2 (middle, 4 upright dark panels) demonstrates (1) grouped Home/Customers/Teams nav with soft blue active fill, 'Collapse menu', and segmented Light/Dark footer; (2) account settings sub-nav (Profile/Bank/Secure) with blue-outlined active 'Edit Profile' and red destructive 'Delete account'; (3) grouped nav with blue-outlined 'Overview' and Preferences/Dark Mode switch; (4) user-header nav ('Kate Russell') with an expanded 'Settings' vertical tree accordion marking 'Payments' with a blue dot. Band 3 (bottom, 4 upright dark panels) mixes user/workspace switchers, search bars, 'Favorite Apps +' (Figma, Miro, 'Adove', Canva), 'Teams', and an 'Introducing Company AI' dismissible promo card with a blue 'Watch 1 min demo' button.",
+    "hierarchy": "Clear multi-zone architecture across every variant: identity/switcher + search at top, grouped primary links in the middle, and progressive widgets (onboarding progress, Help Center, AI promo, collapse/theme toggles) anchored to the bottom.",
+    "typography": "Clean modern UI sans-serif (Inter-like); semibold brand/workspace headers, crisp regular/medium nav items, tiny muted grey group headings and subtext. Note visible typo 'Adove' (for Adobe) in two bottom-row panels. Typeface unconfirmed.",
+    "iconography": "Consistent compact 16px-scale monochrome outline icons across all 12 sidebars, colored category dots for Teams, circular blue/red numeric badges, and full-color third-party app icons in Favorite Apps.",
+    "materials": "Flat modern SaaS matte cards with crisp 1px subtle border hairlines, recessed dark input wells, and subtle tinted/outlined active pills.",
+    "background": "Deep matte dark-grey presentation sheet divided into three horizontal bands."
+  },
+  "interpretation": {
+    "aesthetic": "Production-ready modern SaaS design-system showcase (Linear/Shadcn/Untitled-UI lineage) prioritizing modular slot composition over decorative flourishes.",
+    "implementation_notes": [
+      "All 12 sidebars can be composed from a single headless Sidebar layout exposing header, search, nav-groups, promo-slot, and footer slots.",
+      "Standardize on one active-row treatment across the system (e.g., elevated dark surface or blue-tinted fill) rather than mixing blue-fill, blue-outline, grey-pill, and tree-dot styles across sibling templates.",
+      "Brighten muted slate section headers ('Home', 'Customers', 'Teams') and search placeholders on dark charcoal so secondary metadata clears WCAG contrast comfortably."
+    ],
+    "caveat": "Inference from a static UI kit showcase; collapsed rail layouts and interactive focus/hover transitions are not illustrated."
+  },
+  "concept_work": {
+    "essence": "Provide a composable SaaS sidebar toolkit showing how the same core token grammar recombines workspace switchers, search, nested trees, settings, onboarding progress, promo cards, and theme switchers.",
+    "what_makes_it_work": [
+      "Exceptional real-world SaaS coverage: workspace vs user switchers, keyboard-hinted search ('⌘F'), nested settings tree, destructive 'Delete account', onboarding progress ring, dismissible AI promo, and both switch/segmented theme controls.",
+      "Demonstrates clean light-and-dark theme parity in the top hero band.",
+      "Clear visual zoning separates navigation routes from secondary bottom widgets (Help Center, AI demo, theme switch)."
+    ],
+    "gaps_to_make_it_work": [
+      "Several sidebars include a 'Collapse menu' button at the bottom, yet the actual collapsed icon-rail state is never shown across all 12 panels.",
+      "Measured dark-mode contrast regressions: red destructive 'Delete account' measures only 2.47-2.81:1 (#A64C67 on #22262C, borderline CF1), blue-on-blue active 'Overview' measures 3.36-3.97:1, and white-on-blue 'Watch 1 min demo' measures 3.91:1.",
+      "Active-state styling shifts inconsistently across variants (blue tint fill, 1px blue border ring, neutral elevated grey pill, and vertical tree blue dot), 'Scheduled' badge switches between blue and red, and Adobe is misspelled 'Adove' in two panels."
+    ]
+  },
+  "components": [
+    {
+      "name": "Modular sidebar shell (12 variants)",
+      "role": "Composable light/dark SaaS navigation container",
+      "states_shown": [
+        "light mode",
+        "dark mode",
+        "grouped",
+        "settings sub-nav",
+        "nested tree",
+        "promo/onboarding footer"
+      ],
+      "connects_to": [
+        "Workspace/user switcher",
+        "Command search input",
+        "Navigation groups & tree",
+        "Bottom widgets & theme toggle"
+      ]
+    },
+    {
+      "name": "Workspace / User switcher",
+      "role": "Top or bottom tenant/profile selector dropdown",
+      "states_shown": [
+        "workspace (Timeweb Company)",
+        "user profile (Kate Russell)"
+      ],
+      "connects_to": [
+        "Modular sidebar shell"
+      ]
+    },
+    {
+      "name": "Command search input (⌘F)",
+      "role": "Quick-filter sidebar/global search trigger with shortcut hint",
+      "states_shown": [
+        "default placeholder"
+      ],
+      "connects_to": [
+        "Modular sidebar shell"
+      ]
+    },
+    {
+      "name": "Navigation groups, tree accordion & destructive row",
+      "role": "Primary route lists, nested Settings tree, Teams/Favorite Apps, and red 'Delete account'",
+      "states_shown": [
+        "active blue fill",
+        "active blue outline",
+        "active grey pill",
+        "active tree dot (Payments)",
+        "destructive red (Delete account)"
+      ],
+      "connects_to": [
+        "Modular sidebar shell"
+      ]
+    },
+    {
+      "name": "Contextual bottom widgets",
+      "role": "Onboarding progress card (40%), Help Center card, and dismissible AI promo card",
+      "states_shown": [
+        "progress ring",
+        "help link",
+        "promo with dismiss × and blue CTA"
+      ],
+      "connects_to": [
+        "Modular sidebar shell"
+      ]
+    },
+    {
+      "name": "Theme switcher & Collapse control",
+      "role": "Light/Dark toggle switch or segmented control paired with 'Collapse menu' row",
+      "states_shown": [
+        "toggle on/off",
+        "segmented Dark active",
+        "Collapse menu button"
+      ],
+      "connects_to": [
+        "Modular sidebar shell"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "dark slate (#1C1F26-range) and white (#FFFFFF) mirrored surface palettes",
+      "1px subtle border hairlines separating header, groups, and footers",
+      "cobalt blue primary accent (#2D6BFF-range) for active states, toggles, and primary CTA",
+      "semantic red for destructive action ('Delete account') and urgent badge",
+      "compact 16px outline iconography and keyboard-shortcut pill ('⌘F')"
+    ],
+    "links": [
+      "Every variant assembles from interchangeable slots (Header + Search + Nav + Utility Widget + Footer) while preserving consistent 16px horizontal padding and hairline dividers.",
+      "Light and dark hero pairs maintain identical layout geometry and widget proportions across polarity inversion."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Slot-based React/Vue Sidebar primitive with composable Header, Search, Group, TreeItem, WidgetCard, and ThemeFooter subcomponents",
+      "Pick one canonical active-row token across the entire app instead of mixing outline/fill/grey variants",
+      "Design and implement the missing collapsed icon-rail state wired to the 'Collapse menu' trigger"
+    ],
+    "risks": [
+      "Muted grey section labels and search placeholder text on dark slate may drop below 3:1-4.5:1 contrast",
+      "Missing collapsed rail state despite visible 'Collapse menu' buttons leaves implementation underspecified",
+      "Inconsistent active-state styles and red-vs-blue badge colors across variants can fragment product UX if copied verbatim"
+    ]
+  },
+  "pattern": {
+    "name": "Slot-based modular SaaS sidebar system",
+    "use_when": [
+      "Design systems or B2B SaaS products needing flexible sidebar configurations across main app, account settings, and onboarding views",
+      "Products supporting both light and dark themes with embedded search and contextual cards"
+    ],
+    "avoid_when": [
+      "Simple single-product apps that do not need 4+ sidebar layout variations",
+      "Mobile-first products where persistent sidebars yield to bottom tabs"
+    ],
+    "must_preserve": [
+      "Clear visual zoning between identity/search, primary routes, and dismissible bottom widgets",
+      "Semantic distinction for destructive actions ('Delete account')",
+      "Consistent active-route token across all sidebar views"
+    ],
+    "free_to_vary": [
+      "Header slot (brand vs workspace switcher vs user switcher)",
+      "Theme control style (toggle switch vs segmented pill)",
+      "Optional bottom widget (progress ring vs Help Center vs feature announcement)"
+    ],
+    "adaptation_examples": [
+      "Enterprise CRM: standardize on the blue-tinted active pill, add a true collapsed icon rail, and keep the onboarding card dismissible once profile reaches 100%.",
+      "Developer console: swap 'Favorite Apps' for 'Pinned Projects' and wire '⌘K'/'⌘F' to a command palette modal."
+    ],
+    "failure_modes": [
+      "Showing a 'Collapse menu' button without designing the collapsed state",
+      "Mixing four different active-item treatments in the same product",
+      "Shipping low-contrast dark-grey section headers and typos ('Adove')"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Comprehensive 12-variant SaaS sidebar kit covering workspace switching, search, nested settings, onboarding progress, AI promos, and theme parity—clearly built for B2B product teams."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp dark and light neutral surfaces, disciplined hairline dividers, clean widget typography, and well-proportioned modular rhythm; angled hero tilt slightly reduces legibility on Band 1."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Covers nearly every SaaS navigation convention including nested tree accordions, keyboard shortcut hints ('⌘F'), and destructive action styling; drops a point for labeling 'Collapse menu' without ever showing the collapsed state."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Demonstrates light/dark, active, nested-tree active, onboarding, dismissible promo, and destructive states across 12 templates; omits the collapsed rail state, hover/focus states, and has dim secondary labels on dark slate."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Strong modular slot system and uniform icon weight across 12 panels, but active treatments vary (blue fill, blue outline, grey pill, tree dot), badge hue flips between blue and red for 'Scheduled', and 'Adove' is misspelled twice."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Thorough, practical modern SaaS sidebar library in the contemporary dark-slate/cobalt-blue vernacular rather than a novel structural invention."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.47:1; secondary text min 3.6:1; icon min 13.61:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 72,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": true,
+        "detail": [
+          "Delete account destructive label (row 2 col 2): 2.47-2.81:1"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": true,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-070",
+      "relation": "sibling light-mode SaaS sidebar sharing the nested tree-accordion and commerce route pattern"
+    },
+    {
+      "id": "vixen-ui-067",
+      "relation": "sibling minimalist commerce sidebar lacking the modular switcher, search, and widget slots shown here"
+    },
+    {
+      "id": "vixen-ui-068",
+      "relation": "sibling dark collapsible sidebar that actually defines the collapsed icon-rail state missing here"
+    }
+  ],
+  "lessons": [
+    "Never place a 'Collapse menu' control in a UI kit without also specifying the collapsed rail—especially when sidebars contain search bars, trees, and promo cards.",
+    "Audit component kits for cross-variant token drift: lock down one canonical active-row treatment and proofread third-party app labels ('Adove')."
+  ],
+  "tags": [
+    "sidebar",
+    "ui-kit",
+    "modular",
+    "dark-mode",
+    "light-mode",
+    "saas",
+    "tree-nav",
+    "theme-switcher"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source ('Gridlines UI')?",
+    "What does the collapsed rail state look like when 'Collapse menu' is triggered?"
+  ]
+}

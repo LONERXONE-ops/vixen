@@ -1,0 +1,358 @@
+{
+  "id": "vixen-ui-087",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Two-tier AI automation agency pricing sheet with iridescent consultation banner",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-43"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1097963584193800352/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2850x4096",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FCFCFC",
+        "surface/tone (~48.5%, lum 0.976)"
+      ],
+      [
+        "#181818",
+        "surface/tone (~33.6%, lum 0.009)"
+      ],
+      [
+        "#777777",
+        "surface/tone (~4.3%, lum 0.186)"
+      ],
+      [
+        "#383738",
+        "surface/tone (~1.9%, lum 0.039)"
+      ],
+      [
+        "#FAD5F9",
+        "surface/tone (~0.9%, lum 0.747)"
+      ],
+      [
+        "#575757",
+        "surface/tone (~0.9%, lum 0.096)"
+      ]
+    ],
+    "color_roles": "Dark grainy presentation backdrop framing a clean white sheet; neutral light-grey tray nests an elevated white Growth card; dark glossy charcoal pills anchor all three CTAs while pastel iridescent yellow-pink-cyan accents link the Growth icon to the consultation banner.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section headline 'Built for Growth at Every Stage'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#171717",
+        "ratio": 17.93,
+        "ratio_low": 17.71,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active toggle label 'MONTHLY'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#373739",
+        "ratio": 11.73,
+        "ratio_low": 9.16,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Price integer '$499' (Starter Automation)",
+        "role": "primary",
+        "bg": "#F2F2F2",
+        "fg": "#161616",
+        "ratio": 16.16,
+        "ratio_low": 15.94,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA 'Get Growth Package' (glossy dark pill)",
+        "role": "primary",
+        "bg": "#050505",
+        "fg": "#FEFEFB",
+        "ratio": 20.17,
+        "ratio_low": 19.08,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Banner heading 'Not sure which plan is right for you?'",
+        "role": "primary",
+        "bg": "#F7EBEA",
+        "fg": "#2A2325",
+        "ratio": 13.18,
+        "ratio_low": 11.86,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Inactive toggle label 'ANNUALLY (SAVE 10%)'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#B8B8B8",
+        "ratio": 1.97,
+        "ratio_low": 1.84,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Rounded white vertical presentation sheet centered over a dark grainy charcoal background with a soft diagonal spotlight top-right. Header stack inside the sheet: small grey pill '008 • PRICING', bold headline 'Built for Growth at Every Stage', muted subtitle 'Whether you're starting small or scaling fast, we have an automation plan that fits.', and a compact billing toggle 'MONTHLY' [switch left] 'ANNUALLY (SAVE 10%)'. Below sits a rounded light-grey outer tray containing two side-by-side tiers: left 'Starter Automation' sits directly on the grey tray (dark rounded-square icon, '$499.00 /Month' with muted light-grey '.00', horizontal hairline, 'What's included:' + 3 checkmarked items, dark glossy pill CTA 'Get Starter Package'); right 'Growth Automation' sits inside an elevated white card within the tray (pastel iridescent rounded-square icon, top-right outlined badge '★ Most Popular', '$1199.00 /Month', 'Included everything in Starter, plus:' [minor grammar slip] + 4 checkmarked items, identical dark glossy pill CTA 'Get Growth Package'). Below the tray spans a full-width rounded banner with a pastel yellow-pink-lavender-blue mesh gradient, showing a circular portrait overlapping a white circular phone-icon badge, 'Not sure which plan is right for you?', 'Book a free 30-minute AI strategy session.', and dark pill CTA 'Book a Free Consultation →'.",
+    "hierarchy": "Headline, two-card nested pricing tray (with white elevated Growth card), and the luminous pastel consultation banner underneath.",
+    "typography": "Tight-tracked grotesque display headline and clean neo-grotesque body; bold dark integer prices paired with faded grey '.00' decimals and '/Month' suffixes. Minor grammar slip 'Included everything in Starter, plus:'. Typeface unconfirmed.",
+    "iconography": "Minimal geometric square tier badges (matte dark vs. iridescent glow), tiny star glyph in 'Most Popular', fine checkmarks, circular phone badge, and right-arrow circle inside consultation CTA.",
+    "materials": "Nested matte grey tray housing a crisp white card; glossy dark-bezel pill buttons with subtle inner sheen; luminous pastel iridescent mesh gradient on the consultation banner.",
+    "background": "White inner page sheet over dark textured spotlight canvas."
+  },
+  "interpretation": {
+    "aesthetic": "Editorial B2B AI-agency landing section balancing clean technical minimalism with soft pastel iridescence and human consultation trust cues.",
+    "implementation_notes": [
+      "Nesting the featured tier as a white card inside a grey outer tray eliminates the need for heavy drop shadows while cleanly distinguishing Starter vs. Growth.",
+      "Pairing a human avatar with a phone icon badge inside the consultation banner lowers high-ticket ($499–$1,199/mo) commitment anxiety."
+    ],
+    "caveat": "Inference from static concept shot; annual billing numbers, consultation modal, and responsive mobile stacking are not shown."
+  },
+  "concept_work": {
+    "essence": "Two-tier high-ticket service pricing using nested tray elevation for the featured package and a full-width human consultation fallback.",
+    "what_makes_it_work": [
+      "Nested white-inside-grey tray elevates 'Growth Automation' subtly and architecturally.",
+      "Iridescent gradient token connects the Growth tier icon directly to the bottom consultation banner.",
+      "Dedicated consultation CTA ('Book a free 30-minute AI strategy session') fits B2B agency buying behavior where $1,199/mo rarely converts cold.",
+      "Feature inheritance ('everything in Starter, plus:') keeps bullet lists short and cumulative."
+    ],
+    "gaps_to_make_it_work": [
+      "Both tier CTAs use identical heavy black glossy pill styling, giving Growth no button-polarity advantage over Starter.",
+      "Muted '.00' decimals and inactive 'ANNUALLY (SAVE 10%)' label appear very low-contrast on the white sheet.",
+      "Minor grammar error: 'Included everything in Starter, plus:' should read 'Includes everything in Starter, plus:'."
+    ]
+  },
+  "components": [
+    {
+      "name": "Indexed section badge",
+      "role": "page outline marker ('008 • PRICING')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Section header"
+      ]
+    },
+    {
+      "name": "Billing switch",
+      "role": "toggle monthly vs. annual 10% discount",
+      "states_shown": [
+        "MONTHLY active"
+      ],
+      "connects_to": [
+        "Nested pricing tray"
+      ]
+    },
+    {
+      "name": "Nested pricing tray",
+      "role": "two-tier container contrasting base vs. featured sheet",
+      "states_shown": [
+        "Starter flush on tray",
+        "Growth elevated white card"
+      ],
+      "connects_to": [
+        "Tier CTA pills"
+      ]
+    },
+    {
+      "name": "Tier CTA pills",
+      "role": "package selection action",
+      "states_shown": [
+        "glossy dark default (identical on both tiers)"
+      ],
+      "connects_to": [
+        "Nested pricing tray"
+      ]
+    },
+    {
+      "name": "Consultation fallback banner",
+      "role": "high-ticket sales escape hatch",
+      "states_shown": [
+        "default with avatar + phone badge + CTA"
+      ],
+      "connects_to": [
+        "Nested pricing tray"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "iridescent pastel gradient accent (Growth icon + consultation banner)",
+      "glossy dark charcoal pill CTA with soft border glow",
+      "24px–28px rounded container radii",
+      "de-emphasized fractional cents ('.00')"
+    ],
+    "links": [
+      "White card inset inside grey tray establishes visual hierarchy without heavy shadows.",
+      "Iridescent accent bridges the Growth tier badge and the consultation card as the section's sole chromatic motif."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Outer grey rounded container with 2-column grid where only the second column applies a white card background and subtle shadow.",
+      "CSS radial-gradient mesh background for the consultation banner and Growth icon tile.",
+      "Glossy pill CTA via dark linear gradient + subtle inset top highlight border."
+    ],
+    "risks": [
+      "Light grey '.00' decimals and inactive toggle text can drop below WCAG 4.5:1/3:1 contrast.",
+      "Dark text over multi-hue pastel gradients requires checking contrast at every responsive wrap line."
+    ]
+  },
+  "pattern": {
+    "name": "Nested-tray agency pricing + consultation fallback banner",
+    "use_when": [
+      "Selling 2–3 high-ACV productized services or agency retainers where undecided leads need a discovery call",
+      "Differentiating a recommended tier softly via surface elevation inside a shared container"
+    ],
+    "avoid_when": [
+      "Low-cost self-serve consumer apps where a human consultation call is unscalable",
+      "Four or more tiers must fit horizontally inside the tray"
+    ],
+    "must_preserve": [
+      "Clear surface contrast between the base tray and the inset featured card",
+      "Explicit cumulative feature inheritance ('Includes everything in Starter, plus:')",
+      "Low-friction consultation banner directly underneath the pricing tiers"
+    ],
+    "free_to_vary": [
+      "Gradient palette of the consultation banner",
+      "Secondary vs. primary CTA fill treatment",
+      "Numbered editorial eyebrow ('008 • PRICING')"
+    ],
+    "adaptation_examples": [
+      "Differentiating the Starter CTA as an outlined or light-grey pill so the glossy dark pill belongs exclusively to Growth and Consultation.",
+      "Adapting the consultation banner into an Enterprise custom-quote strip for SaaS teams."
+    ],
+    "failure_modes": [
+      "Identical heavy black buttons on every tier flattening CTA priority",
+      "Ultra-faint inactive toggle labels hiding the annual discount offer",
+      "Faded '.00' cents adding visual clutter without aiding comprehension"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 5,
+        "weight": 15,
+        "points": 15,
+        "evidence": [
+          "Purpose and audience (high-ticket AI automation agency retainers) are immediately obvious, and every component—two progressive packages plus a free 30-minute strategy call banner—directly serves B2B conversion."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Polished nested white-in-grey tray architecture, crisp display typography, and cohesive pastel iridescence tying the Growth icon to the consultation banner; dimmed '.00' decimals and identical black CTAs slightly reduce hierarchy precision."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong B2B pricing conventions (cumulative feature inheritance, annual discount toggle, human consultation fallback), held back from a 5 by identical CTA polarity on both tiers, minor 'Included' grammar slip, and very faint inactive toggle text."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear left-to-right package comparison, descriptive CTA labels, and an obvious consultation path for uncertain buyers; annual pricing view and hover/focus states are not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Consistent radii, spacing rhythm, glossy pill CTA geometry, and checkmark list alignment across the entire white sheet."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Using a grey outer tray to frame one flush tier and one elevated white tier, then echoing the iridescent icon token in the consultation banner, creates a distinctive editorial system that serves clarity."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 9.16:1; secondary text min 1.84:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 81,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 81,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-085",
+      "relation": "soft pastel mesh-gradient accent in pricing cards"
+    },
+    {
+      "id": "vixen-ui-086",
+      "relation": "framed container highlighting the recommended tier"
+    },
+    {
+      "id": "vixen-ui-089",
+      "relation": "contrasting surface treatment for enterprise/consultation tier"
+    }
+  ],
+  "lessons": [
+    "High-ticket ($500–$1,200/mo) service pricing converts better when paired directly with a human-anchored consultation banner underneath.",
+    "Even when a featured card is visually elevated inside a grey tray, soften the non-featured CTA polarity so the primary conversion button still wins."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "agency",
+    "two-tier",
+    "nested-tray",
+    "consultation-banner",
+    "iridescent",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Does toggling to ANNUALLY update the monthly equivalent or show the annual lump sum?"
+  ]
+}

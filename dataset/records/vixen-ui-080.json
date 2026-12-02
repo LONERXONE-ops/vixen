@@ -1,0 +1,374 @@
+{
+  "id": "vixen-ui-080",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Aether dark holographic mobile AI companion: structured study-plan chat with thinking state",
+  "category": "ai-interface / mobile chat",
+  "source_files": [
+    "batch-05/img-36"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/996280748848371633/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Product wordmark 'AETHER / YOUR AI COMPANION'; user persona 'Areeba'. No designer credit visible.",
+  "contains_third_party_content": "AI-generated holographic plasma orb and alien crystal landscape background; silhouette portrait avatar.",
+  "measured": {
+    "image_dimensions": "851x1702",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#060918",
+        "surface/tone (~62.7%, lum 0.003)"
+      ],
+      [
+        "#141637",
+        "surface/tone (~13.9%, lum 0.01)"
+      ],
+      [
+        "#191956",
+        "surface/tone (~4.7%, lum 0.016)"
+      ],
+      [
+        "#282777",
+        "surface/tone (~1.6%, lum 0.032)"
+      ],
+      [
+        "#FAFAFC",
+        "surface/tone (~0.3%, lum 0.955)"
+      ],
+      [
+        "#363858",
+        "surface/tone (~0.2%, lum 0.043)"
+      ],
+      [
+        "#16174A",
+        "saturated accent (~11.4%, sat 0.7)"
+      ],
+      [
+        "#2D2A6F",
+        "saturated accent (~5%, sat 0.62)"
+      ],
+      [
+        "#3131AC",
+        "saturated accent (~1%, sat 0.72)"
+      ],
+      [
+        "#4E4BAF",
+        "saturated accent (~0.3%, sat 0.57)"
+      ]
+    ],
+    "color_roles": "Deep obsidian-cosmic backdrop with glowing purple crystal scenery, dark translucent glass panels edged with neon cyan and violet rim glows, crisp white primary copy, soft violet-grey secondary captions, saturated indigo-purple day badges, and a glowing blue-violet gradient primary send button.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Nav label 'Home' (active)",
+        "role": "primary",
+        "bg": "#151647",
+        "fg": "#FFFFFF",
+        "ratio": 16.94,
+        "ratio_low": 16.94,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Quick-card title 'Summarize'",
+        "role": "primary",
+        "bg": "#070A19",
+        "fg": "#FFFFFF",
+        "ratio": 19.71,
+        "ratio_low": 19.71,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Quick-card subtext 'Articles, PDFs'",
+        "role": "secondary",
+        "bg": "#070919",
+        "fg": "#FFFFFF",
+        "ratio": 19.77,
+        "ratio_low": 19.77,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "AI chat text 'Of course! Here's a 5-day Flutter'",
+        "role": "primary",
+        "bg": "#0D1428",
+        "fg": "#FFFFFF",
+        "ratio": 18.32,
+        "ratio_low": 18.32,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Schedule badge 'Day 1'",
+        "role": "primary",
+        "bg": "#3C298A",
+        "fg": "#FFFFFF",
+        "ratio": 11.23,
+        "ratio_low": 11.23,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Composer placeholder 'Message Aether...'",
+        "role": "secondary",
+        "bg": "#090D1C",
+        "fg": "#969EC5",
+        "ratio": 7.37,
+        "ratio_low": 6.31,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Tall mobile portrait dark-mode interface with a persistent left vertical navigation rail (~12.5% width) and a main vertical feed (~87.5% width). Top header ('AETHER / YOUR AI COMPANION', search, bell, circular avatar) is slightly clipped at the top edge. Left translucent capsule rail shows hamburger icon, active glowing-purple 'Home' pill, 'Chat', 'Explore', 'Library', 'Create', and bottom gear settings icon. Main area stacks: a large glowing purple-cyan plasma orb on a pedestal amid dark alien crystals with floating greeting 'Hello, Areeba / How can I help you today?'; three equal horizontal quick-action cards ('Get Ideas', 'Summarize', 'Create Images' with icons, chevrons, and 2-line descriptions); and a translucent dark chat panel containing a user bubble ('Can you give me a 5 day study plan for Flutter development?', 10:24 AM ✓✓), an AI response card with orb avatar, structured 5-row study plan table ('Day 1'..'Day 5' purple pills + icons + Flutter topics), closing prompt, timestamp, and action toolbar (copy, thumbs up, thumbs down, menu), a user follow-up ('That's perfect! Can you also suggest some project ideas?'), and an async loading indicator ('• • • Thinking...'). Bottom fixed composer pairs a glowing '+' button, 'Message Aether...' pill with mic icon and glowing blue-purple send arrow (→), and four mode chips below ('Web Search', 'Analyze', 'Generate Image', 'Write').",
+    "hierarchy": "The giant plasma orb captures immediate attention at the top, followed by the structured 5-day Flutter table inside the chat card and the bright glowing bottom send arrow.",
+    "typography": "Clean modern sans-serif for all UI chrome, chat text, and chips, paired with a display serif for 'Areeba' and ultra-tracked geometric capitals for 'AETHER'. Typeface unconfirmed.",
+    "iconography": "Crisp white/cyan outline icons throughout the nav rail, action cards, study-plan rows, message actions, and mode chips, plus filled active Home icon and colored flame emoji/icon on Day 4.",
+    "materials": "Translucent dark glassmorphism with luminous cyan-to-violet gradient border strokes and heavy outer bloom over a detailed sci-fi crystal landscape.",
+    "background": "Dark cosmic rocky crystal diorama with glowing purple shards and floating plasma bubbles."
+  },
+  "interpretation": {
+    "aesthetic": "Cyber-mystical / holographic sci-fi mobile AI companion.",
+    "implementation_notes": [
+      "Structured AI output card uses a custom rich-message renderer (day badge + icon + label rows) inside a standard chat bubble container.",
+      "Translucent glass panels over detailed background art rely on dark alpha overlays (~75-85% opacity) + backdrop-filter blur to keep text legible."
+    ],
+    "caveat": "Inference from static portrait mockup."
+  },
+  "concept_work": {
+    "essence": "A richly featured dark-glow mobile AI chat that pairs theatrical holographic sci-fi styling with surprisingly complete conversational mechanics (structured output tables, response actions, thinking state, and mode chips).",
+    "what_makes_it_work": [
+      "Shows genuine AI chat craft rarely seen in glossy concepts: a structured 5-day Flutter study-plan card, response feedback/copy actions, an explicit 'Thinking...' async indicator, clear send arrow, voice mic, attach '+', and 4 explicit mode chips.",
+      "Dark translucent chat surfaces maintain strong contrast on white body copy despite the busy crystal backdrop.",
+      "Left nav rail clearly marks the active state via filled icon + glowing pill container (not color alone)."
+    ],
+    "gaps_to_make_it_work": [
+      "A persistent desktop-style vertical left nav rail on a narrow mobile viewport consumes ~12.5% horizontal width, cramping the 3 action cards and chat bubbles.",
+      "Navigation state contradicts screen content: 'Home' is highlighted active even though a multi-turn active conversation is taking place (instead of 'Chat').",
+      "Keeping the giant plasma-orb diorama, greeting, and 3 starter cards visible above an active chat wastes the upper ~39% of the screen and adds heavy visual glare.",
+      "Top header ('AETHER' and search/bell/avatar icons) is clipped at the top edge, and all three conversation turns share the identical '10:24 AM' timestamp."
+    ]
+  },
+  "components": [
+    {
+      "name": "Left vertical nav rail",
+      "role": "primary app navigation",
+      "states_shown": [
+        "Home active"
+      ],
+      "connects_to": [
+        "Main companion feed"
+      ]
+    },
+    {
+      "name": "Holographic orb hero & greeting",
+      "role": "companion identity and welcome",
+      "states_shown": [
+        "idle/ambient"
+      ],
+      "connects_to": [
+        "Quick-action cards"
+      ]
+    },
+    {
+      "name": "Quick-action cards",
+      "role": "prompt intent launchers (Get Ideas, Summarize, Create Images)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Active chat thread"
+      ]
+    },
+    {
+      "name": "Structured AI chat thread",
+      "role": "multi-turn dialogue with rich table output, message actions, and Thinking state",
+      "states_shown": [
+        "completed structured reply",
+        "async Thinking..."
+      ],
+      "connects_to": [
+        "Bottom composer bar"
+      ]
+    },
+    {
+      "name": "Bottom composer & mode chips",
+      "role": "prompt input, attach, voice, send, and tool modes",
+      "states_shown": [
+        "empty placeholder",
+        "4 mode chips"
+      ],
+      "connects_to": [
+        "Structured AI chat thread"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "dark translucent glass fill",
+      "neon cyan-violet rim border",
+      "indigo pill badges",
+      "glowing blue-violet primary action",
+      "crisp white outline icons"
+    ],
+    "links": [
+      "The plasma orb miniature doubles as the AI speaker avatar inside the chat thread, tying the hero identity to conversational turns.",
+      "Uniform cyan/purple glow borders unify the nav rail, starter cards, chat bubbles, thinking pill, and bottom composer."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Replace the persistent mobile left rail with a standard bottom tab bar or slide-out drawer to reclaim horizontal width.",
+      "Collapse the orb hero and starter cards automatically once a conversation starts, keeping the structured markdown/component renderer, 'Thinking...' state, and composer mode chips."
+    ],
+    "risks": [
+      "Persistent left rail + 3-column starter cards will break text wrapping on narrower 360-390px phones.",
+      "Heavy animated backdrop and multi-layer neon glows degrade scroll performance and cause reading fatigue in long chats."
+    ]
+  },
+  "pattern": {
+    "name": "Structured-output dark mobile AI chat with mode dock",
+    "use_when": [
+      "Consumer mobile AI assistants that render structured plans/checklists and offer one-tap tool modes (Web Search, Analyze, Generate Image, Write)"
+    ],
+    "avoid_when": [
+      "Long-form reading or low-stimulation productivity tools where neon glow and alien backdrops distract users"
+    ],
+    "must_preserve": [
+      "Rich structured-card rendering inside AI turns (day badges, icons, scannable rows)",
+      "Explicit async 'Thinking...' state and per-message copy/feedback controls",
+      "Complete composer anatomy (+ attach, text input, mic, clear send button, mode chips)"
+    ],
+    "free_to_vary": [
+      "Holographic sci-fi skin vs clean matte dark mode",
+      "Navigation container (prefer bottom tabs or drawer over mobile side rail)"
+    ],
+    "adaptation_examples": [
+      "Fitness/study coach mobile app keeping the structured Day 1-5 plan card and 'Thinking...' state on a clean matte dark surface.",
+      "Travel planner AI rendering structured multi-day itineraries with Web Search and Map mode chips."
+    ],
+    "failure_modes": [
+      "Keeping a persistent vertical sidebar on a mobile portrait viewport",
+      "Leaving the giant zero-state orb diorama pinned above an active conversation",
+      "Highlighting 'Home' in navigation while an active chat thread is open"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Unmistakable mobile AI companion demonstrating starter intents, structured study-plan generation, async thinking state, and tool modes."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "High-craft neon glass rendering and crisp structured-table typography, but visually heavy with alien crystal scenery, cropped top header, and glare-prone rim glows."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Strong AI chat mechanics (structured output, feedback row, 'Thinking...' state, complete composer + mode chips), offset by a desktop-style left nav rail on mobile, 'Home' active during a live chat, and zero-state hero remaining pinned above the thread."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Unusually complete affordances and async states (active nav cue, structured output, copy/feedback, thinking pill, send/mic/attach, mode toggles); minor deduction for cramped horizontal width and clipped top bar."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Cohesive dark glass, violet-cyan border glow, consistent pill badges, and crisp outline iconography across every module."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Dramatic holographic crystal-orb visual skin, capped at 3 per rubric v1.1 because the large cosmic diorama is decorative spectacle that crowds active chat."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 11.23:1; secondary text min 6.31:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 72,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 72,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-075",
+      "relation": "holographic dark-glow sci-fi AI assistant"
+    },
+    {
+      "id": "vixen-ui-084",
+      "relation": "cosmic plasma-orb mobile chat keeping hero visible during active dialogue"
+    },
+    {
+      "id": "vixen-ui-081",
+      "relation": "mobile AI chat cleanly separating zero-state orb from active thread screen"
+    }
+  ],
+  "lessons": [
+    "Structured rich output cards, per-message copy/feedback actions, and an explicit 'Thinking...' indicator dramatically elevate AI chat usability.",
+    "Collapse the zero-state orb and starter cards as soon as a user sends their first message so the active dialogue owns the viewport.",
+    "Avoid desktop-style persistent left navigation rails on portrait mobile screens—they crush horizontal reading width."
+  ],
+  "tags": [
+    "ai-interface",
+    "dark-mode",
+    "mobile",
+    "chat-ui",
+    "structured-output",
+    "thinking-state",
+    "holographic",
+    "glassmorphism"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was the top header cropped during export from a taller artboard?",
+    "Does the hero orb collapse when scrolling the active conversation?"
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "id": "vixen-ui-097",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Community SaaS onboarding checklist: multi-phase accordions with endowed progress",
+  "category": "web onboarding",
+  "source_files": [
+    "batch-05/img-54"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/892627588624936901/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Tribe Platform (brand name visible in onboarding task copy)",
+  "contains_third_party_content": "Portrait user avatar in sidebar, fire emoji, chat widget icon.",
+  "measured": {
+    "image_dimensions": "1024x768",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#ECF0F3",
+        "surface/tone (~73.6%, lum 0.866)"
+      ],
+      [
+        "#BCC5D0",
+        "surface/tone (~24.1%, lum 0.552)"
+      ],
+      [
+        "#5046E6",
+        "surface/tone (~0.7%, lum 0.118)"
+      ],
+      [
+        "#A5A5AB",
+        "surface/tone (~0.2%, lum 0.379)"
+      ],
+      [
+        "#D6D6DA",
+        "surface/tone (~0.1%, lum 0.675)"
+      ],
+      [
+        "#324CE3",
+        "surface/tone (~0.1%, lum 0.114)"
+      ],
+      [
+        "#5046E6",
+        "saturated accent (~0.9%, sat 0.7)"
+      ]
+    ],
+    "color_roles": "Light cool-grey workspace canvas with pure white accordion cards and left icon rail; saturated indigo-violet drives every task action button and the active sidebar highlight, while emerald green signals completion and progress.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Page title 'Congrats on the new community'",
+        "role": "primary",
+        "bg": "#ECF0F3",
+        "fg": "#0D0F15",
+        "ratio": 16.78,
+        "ratio_low": 15.84,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active task title 'Get to know Tribe Platform'",
+        "role": "primary",
+        "bg": "#FEFEFF",
+        "fg": "#353438",
+        "ratio": 12.23,
+        "ratio_low": 9.87,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Task subtitle 'See what you'll be able to do...'",
+        "role": "secondary",
+        "bg": "#FEFEFF",
+        "fg": "#919098",
+        "ratio": 3.15,
+        "ratio_low": 2.75,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Completed task title 'Create your community'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#B1B1B3",
+        "ratio": 2.12,
+        "ratio_low": 2.01,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary CTA button 'Play Video'",
+        "role": "primary",
+        "bg": "#5046E6",
+        "fg": "#FFFFFF",
+        "ratio": 6.26,
+        "ratio_low": 6.26,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Left rail home icon",
+        "role": "icon",
+        "bg": "#FEFFFF",
+        "fg": "#565E70",
+        "ratio": 6.5,
+        "ratio_low": 5.79,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full desktop SaaS frame on a muted blue-grey presentation backdrop. Narrow white left icon-only rail holds a black circular 'C' workspace mark, seven grey navigation icons (home, users, feed, brush, analytics, apps, settings), an active pale-violet-tinted checklist icon near the middle-lower section, and a circular photo avatar at bottom. Centered inside the light-grey main canvas: heading 'Congrats on the new community 🔥', subtitle 'Complete these simple steps to get your community up and running.', and three stacked white rounded accordion cards. Card 1 ('Getting started', '4 steps left', upward chevron) is expanded with a thin ~20%-filled green progress bar along its header seam and five task rows: (1) completed muted row 'Create your community' / 'The best way to get started is to quit talking and begin doing' with a solid green circular checkmark badge; (2) 'Get to know Tribe Platform' / 'See what you'll be able to do with Tribe' + violet 'Play Video' button; (3) 'Upload your logo' / 'Select an image and and upload your logo' + violet 'Upload logo' button; (4) 'Create a space' / 'Create multiple spaces for your usecase' + violet 'Create a space' button; (5) 'Invite your teammates' / 'Invite other admins and moderators' + violet 'Invite' button. Below sit two collapsed accordion headers: 'Join the movement' ('4 steps left') and 'Prepare for the launch' ('6 steps left'). A floating royal-blue circular chat-support launcher sits in the bottom-right corner.",
+    "hierarchy": "Celebratory page title leads into the expanded 'Getting started' card; inside it, four identical bright violet rectangular buttons compete equally for attention down the right edge.",
+    "typography": "Clean sans-serif (Inter-like) with semibold titles, medium task headings, and smaller muted grey descriptions. Exact typeface unconfirmed.",
+    "iconography": "Monochrome grey icons in the left rail and inside light-grey rounded-square task thumbnails; green checkmark badge for completion; simple chevrons on accordion headers.",
+    "materials": "Flat white cards with hairline borders/soft shadow separation on a cool light-grey page canvas; solid flat violet buttons.",
+    "background": "Cool light-grey app canvas framed on a slate-grey presentation surround."
+  },
+  "interpretation": {
+    "aesthetic": "Approachable modern B2B SaaS activation hub using endowed progress (pre-checked step 1) and phased accordions to make 14 remaining setup tasks feel manageable.",
+    "implementation_notes": [
+      "Accordion sections should persist open/closed and completion states per workspace in the backend.",
+      "Highlight only the single next recommended task with a filled primary button and downgrade remaining unstarted rows to secondary/outlined buttons.",
+      "Add tooltips or expandable labels to the icon-only left navigation rail."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Break a 15-step SaaS setup into three collapsible phases with a pre-completed first step so new workspace admins see immediate momentum.",
+    "what_makes_it_work": [
+      "Endowed-progress first step ('Create your community' already checked off with a green bar) lowers activation friction.",
+      "Three phased accordions ('Getting started', 'Join the movement', 'Prepare for the launch') hide 10 later tasks so the initial screen stays calm.",
+      "Each row pairs an explicit action verb button ('Play Video', 'Upload logo', 'Create a space', 'Invite') with a concise benefit subtitle.",
+      "Persistent left rail checklist icon gives users a clear home to return to onboarding anytime."
+    ],
+    "gaps_to_make_it_work": [
+      "Four equally bright solid-violet buttons stacked vertically break single-primary-action hierarchy; nothing visually identifies the recommended next step.",
+      "Copy contains a visible typo ('Select an image and and upload your logo') and awkward compound ('usecase').",
+      "The completed row text ('Create your community') measures 2.01-2.12:1 and task subtitles measure 2.75-3.15:1.",
+      "Left navigation rail is icon-only with no visible text labels, and there is no explicit 'Dismiss checklist' or 'Skip setup' control."
+    ]
+  },
+  "components": [
+    {
+      "name": "Icon-only workspace sidebar",
+      "role": "global app navigation with active tinted checklist item and bottom user avatar",
+      "states_shown": [
+        "active (checklist)",
+        "inactive"
+      ],
+      "connects_to": [
+        "Phased onboarding accordions"
+      ]
+    },
+    {
+      "name": "Onboarding page header",
+      "role": "welcomes new workspace creator and frames the setup goal",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Phased onboarding accordions"
+      ]
+    },
+    {
+      "name": "Phased onboarding accordions",
+      "role": "groups 15 setup tasks into 3 expandable cards with remaining-step counts and top progress bar",
+      "states_shown": [
+        "expanded (Getting started)",
+        "collapsed (2 phases)"
+      ],
+      "connects_to": [
+        "Checklist task rows"
+      ]
+    },
+    {
+      "name": "Checklist task rows",
+      "role": "pairs icon thumbnail, task title/subtitle, and either completion checkmark or action button",
+      "states_shown": [
+        "completed",
+        "incomplete / actionable"
+      ],
+      "connects_to": [
+        "Phased onboarding accordions"
+      ]
+    },
+    {
+      "name": "Floating support chat launcher",
+      "role": "persistent bottom-right help widget",
+      "states_shown": [
+        "collapsed button"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "white cards on cool light-grey canvas",
+      "indigo-violet action fill and pale-violet active rail tint",
+      "emerald green for completed checkmark and progress bar",
+      "rounded-square 36px-40px light-grey task icon containers"
+    ],
+    "links": [
+      "Highlighted checklist icon in the left rail anchors the full-page onboarding view inside the main product shell.",
+      "Green completion checkmark directly echoes the green progress bar along the card's top border."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Accordion container driven by workspace onboarding state (phase -> steps[])",
+      "Compute remaining step counts and progress-bar percentage dynamically from completed flags",
+      "Style next incomplete step as primary CTA and subsequent steps as secondary outlined buttons",
+      "Add accessible tooltips or collapsible labels to the icon-only sidebar"
+    ],
+    "risks": [
+      "Four competing primary buttons cause choice paralysis instead of guiding sequential completion",
+      "Completed row text contrast falls well below 3:1",
+      "Icon-only sidebar harms discoverability for first-time admins"
+    ]
+  },
+  "pattern": {
+    "name": "Phased accordion onboarding checklist with endowed progress",
+    "use_when": [
+      "Multi-step B2B or community workspace setup with 8-15 activation tasks",
+      "Self-serve onboarding where tasks can be completed across multiple sessions"
+    ],
+    "avoid_when": [
+      "Linear 2-3 step mandatory signup wizards (use a split-screen stepper as in vixen-ui-102)"
+    ],
+    "must_preserve": [
+      "Pre-completed first step + visible progress bar + remaining-step counts",
+      "Collapsed later phases to prevent overwhelm",
+      "Single primary visual emphasis on the next recommended step"
+    ],
+    "free_to_vary": [
+      "brand accent color",
+      "embedded vs floating checklist container",
+      "video vs interactive modal task launchers"
+    ],
+    "adaptation_examples": [
+      "Compact persistent widget: shrink the active phase into a floating corner popover as in vixen-ui-103.",
+      "Developer tool: replace community steps with API key, SDK install, and first webhook test."
+    ],
+    "failure_modes": [
+      "Giving every incomplete row an identical solid primary CTA",
+      "Leaving proofread typos ('and and') in onboarding copy",
+      "No dismiss/archive option once an admin finishes core setup"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Workspace activation goal, 3 setup phases, and individual next actions are clear immediately."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Calm canvas, neat card elevation, and balanced row rhythm, though four identical bright violet buttons compete visually."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Endowed progress and phased accordions are strong onboarding conventions, but four equally weighted solid CTAs break primary hierarchy, left nav is icon-only, and copy has an 'and and' typo."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Progress bar, step counts, and task verbs make the main path clear, but there is no dismiss/skip option, no focus/hover states, and icon-only nav relies on symbol recall."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform card radii, icon badges, spacing, chevrons, and violet/green semantic tokens across all rows."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Conventional SaaS onboarding checklist executed cleanly with multi-phase accordions."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 6.26:1; secondary text min 2.01:1; icon min 5.79:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 69,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-103",
+      "relation": "compact floating corner variant of an onboarding checklist with collapsed launcher"
+    },
+    {
+      "id": "vixen-ui-044",
+      "relation": "mobile onboarding pattern contrast (single-screen soft-ask vs desktop task hub)"
+    }
+  ],
+  "lessons": [
+    "In an onboarding checklist, reserve the solid primary CTA for the single next recommended step and make later rows secondary so users know where to click first.",
+    "Accordion phases with 'N steps left' counters let complex workspaces onboard 15+ tasks without showing a daunting wall of checkboxes.",
+    "Avoid icon-only primary navigation on a first-run onboarding screen where users have not yet learned the product's symbols."
+  ],
+  "tags": [
+    "onboarding",
+    "checklist",
+    "saas",
+    "accordion",
+    "progress",
+    "activation",
+    "light"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Does the checklist sidebar icon disappear once all three phases are completed?"
+  ]
+}

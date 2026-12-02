@@ -1,0 +1,378 @@
+{
+  "id": "vixen-ui-063",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Islamic finance & investment pair: forest-green wallet header and long-term earn deals",
+  "category": "mobile fintech / islamic finance & investing",
+  "source_files": [
+    "batch-05/img-17"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/291397038412776720/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "'WebstarInfotech® www.webstarinfotech.com' agency logo watermark at top-left.",
+  "contains_third_party_content": "Stock photograph of a hand holding a smartphone inside the Earn promo banner (which itself shows an unrelated Dribbble UI mockup reading 'Hello David' and 'Dribbble Premium'). Portrait photo avatar top-right.",
+  "measured": {
+    "image_dimensions": "3240x4050",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FFFFFF",
+        "surface/tone (~35.6%, lum 0.998)"
+      ],
+      [
+        "#83D4BD",
+        "surface/tone (~23.2%, lum 0.558)"
+      ],
+      [
+        "#A7E2D0",
+        "surface/tone (~12.9%, lum 0.669)"
+      ],
+      [
+        "#044939",
+        "surface/tone (~9.2%, lum 0.051)"
+      ],
+      [
+        "#0D6347",
+        "surface/tone (~2.3%, lum 0.095)"
+      ],
+      [
+        "#E6F6EE",
+        "surface/tone (~1.6%, lum 0.889)"
+      ],
+      [
+        "#7DCFB7",
+        "saturated accent (~17.2%, sat 0.4)"
+      ],
+      [
+        "#074D3A",
+        "saturated accent (~12.1%, sat 0.91)"
+      ],
+      [
+        "#A7F753",
+        "saturated accent (~0.4%, sat 0.67)"
+      ],
+      [
+        "#256D4F",
+        "saturated accent (~0.3%, sat 0.66)"
+      ]
+    ],
+    "color_roles": "Deep forest-green upper header and floating pill navigation bars paired with a high-energy lime-green CTA ('Transfer') and segmented deal progress fills on crisp white cards.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Total balance '$32,680.20' on forest green",
+        "role": "primary",
+        "bg": "#07523E",
+        "fg": "#FFFFFF",
+        "ratio": 9.2,
+        "ratio_low": 9.2,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Primary CTA 'Transfer' (dark on lime)",
+        "role": "primary",
+        "bg": "#98EB4A",
+        "fg": "#034739",
+        "ratio": 7.27,
+        "ratio_low": 7.16,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Caption 'Total Balance' on forest green",
+        "role": "secondary",
+        "bg": "#085640",
+        "fg": "#FFFFFF",
+        "ratio": 8.68,
+        "ratio_low": 8.68,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Category label 'Wallet'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#111827",
+        "ratio": 17.73,
+        "ratio_low": 17.73,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Deal card title 'Long-term earning'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "ratio": 21,
+        "ratio_low": 21,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Deal card subtitle '10 months • Investment'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#64748B",
+        "ratio": 4.76,
+        "ratio_low": 4.76,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Mint-green presentation canvas with 'WebstarInfotech®' watermark top-left and two frameless white-edged screens (faint dotted outline artifacts visible around both screen perimeters). Left screen (Home): deep forest-green upper block with hexagon emblem, 'Good morning! Parth', moon and bell icon buttons, 'Total Balance $32,680.20' + 'USD v' selector, translucent 'Request' pill, bright lime 'Transfer' pill, and vertical-dots button. Overlapping elevated white 'Categories' card with 4x2 grid of mint-tinted circular icons ('Wallet', 'Payments', 'Journey', 'Rosca', 'Sanad', 'Fatwa', 'Donation', 'Savings'). Below card: oversized centered bold 'Long-Term Investment', two lines 'Investment Amount / Monthly Return Duration', 3-dot pager, and a dark forest-green floating pill bar with 5 unlabeled icons (Home highlighted in circle, Heart, Search, Wallet, Profile). Right screen (Earn): white canvas with hamburger menu, 'Earn', bag icon, and user photo; dark-green promo banner 'Latest Way To Earn Money / NEW ARRIVAL' with a photo of a hand holding an unrelated phone UI; 'Great Deals' heading above two white deal cards both titled 'Long-term earning' ('10 months • Investment', heart & arrow buttons, 3 columns: Card 1 'Amount $5,000', 'Monthly payment $5,00', 'Duration 10 Month', 'Fees $25'; Card 2 'Amount $10,000', 'Monthly payment $10,00', 'Duration 20 Month', 'Fees $50'; each has a 3-segment green-and-grey bar and 'Last 4w' / 'Since Mar 25'); dark forest-green floating pill bar with 4 unlabeled icons (Search active in black circle, Heart, Chat, Profile).",
+    "hierarchy": "On Home: balance and lime Transfer button dominate top half, followed by the 8-icon Categories grid and oversized Long-Term Investment carousel teaser. On Earn: dark promo banner leads, followed by the two Great Deals cards.",
+    "typography": "Bold geometric sans-serif headings paired with medium-grey metadata; 'Long-Term Investment' headline is disproportionately large relative to surrounding UI type. Typeface unconfirmed.",
+    "iconography": "Consistent thin-stroke outline icons across categories, action buttons, and bottom pills.",
+    "materials": "Deep matte forest-green blocks, soft elevated white cards with subtle borders/shadows, and glossy lime-green accents.",
+    "background": "Flat mint-green presentation canvas."
+  },
+  "interpretation": {
+    "aesthetic": "Modern green neo-bank styling adapted to an Islamic/community finance product (featuring Rosca, Sanad, Fatwa, and Donation).",
+    "implementation_notes": [
+      "Home header uses an overlapping card margin (-mt) bridging the forest-green hero and white body.",
+      "Deal cards use a 3-column stat grid above a 3-segment progress indicator."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Combines a dark-green consumer wallet header with community/Islamic finance categories and structured long-term investment deal cards, but breaks down on navigation consistency and numeric accuracy.",
+    "what_makes_it_work": [
+      "Forest-green hero with a bright lime Transfer CTA establishes strong high-contrast focal clarity.",
+      "Category grid clearly surfaces specialized domain modules (Rosca, Sanad, Fatwa, Donation) without clutter."
+    ],
+    "gaps_to_make_it_work": [
+      "Navigation breaks across screens: Home has a 5-icon dark pill bar (Home, Heart, Search, Wallet, Profile) while Earn switches to a 4-icon bar (Search, Heart, Chat, Profile), removing Home and Wallet.",
+      "Numeric and copy contradictions on Earn cards: Card 2 subtitle reads '10 months • Investment' while Duration right below says '20 Month'; Monthly payment shows '$5,00' and '$10,00' with stray commas instead of valid amounts.",
+      "The 'Latest Way To Earn Money' promo banner embeds a stock photo of an unrelated Dribbble mockup ('Hello David', 'Dribbble Premium -$60.00').",
+      "Home's oversized 'Long-Term Investment' block lacks an action button, the 3-segment green bar on deal cards has no label/unit, and faint dotted export borders remain around both screen edges."
+    ]
+  },
+  "components": [
+    {
+      "name": "Forest-green balance & action hero",
+      "role": "displays multi-currency balance and Request/Transfer triggers",
+      "states_shown": [
+        "USD selected",
+        "lime primary Transfer"
+      ],
+      "connects_to": [
+        "Categories grid"
+      ]
+    },
+    {
+      "name": "8-tile Categories card",
+      "role": "routes to wallet, payments, Islamic finance, and savings tools",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Earn screen"
+      ]
+    },
+    {
+      "name": "Long-Term Investment teaser carousel",
+      "role": "promotes investment products on Home",
+      "states_shown": [
+        "slide 1 of 3 active"
+      ],
+      "connects_to": [
+        "Earn screen"
+      ]
+    },
+    {
+      "name": "Investment deal card",
+      "role": "summarizes principal, monthly payment, duration, fees, and progress",
+      "states_shown": [
+        "2 deal variants ($5,000 and $10,000)"
+      ],
+      "connects_to": [
+        "Favorite heart",
+        "Detail arrow"
+      ]
+    },
+    {
+      "name": "Floating icon-only pill nav",
+      "role": "bottom app navigation (inconsistent 5 vs 4 icons)",
+      "states_shown": [
+        "Home active (left)",
+        "Search active (right)"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "deep forest green",
+      "lime-green accent",
+      "mint-tinted circular icon badges",
+      "floating dark pill bottom nav",
+      "rounded white cards"
+    ],
+    "links": [
+      "Forest green and lime tie Home's hero/Transfer CTA to Earn's promo banner, progress segments, and pill nav.",
+      "Header and bottom-nav components fail to stay structurally linked between the two screens."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Standardize one persistent labeled bottom tab bar across Home and Earn",
+      "Bind deal card subtitle and Duration column to the same duration property with validated currency formatting",
+      "Replace embedded third-party mockup photo in promo banner with an authentic in-brand visual"
+    ],
+    "risks": [
+      "Inconsistent icon-only bottom navs strand users on Earn with no Home tab",
+      "Ambiguous monthly payment figures ('$5,00', '$10,00') and conflicting durations destroy investor trust",
+      "Unlabeled 3-segment progress bars leave users guessing whether they show elapsed months or funding capacity"
+    ]
+  },
+  "pattern": {
+    "name": "Overlapping category card below dark-green wallet hero",
+    "use_when": [
+      "A fintech super-app combines core wallet transfers with 6-8 specialized financial services (e.g., Sharia finance, ROSCA savings, donations)"
+    ],
+    "avoid_when": [
+      "Navigation structure changes between top-level tabs or deal cards lack clear return/progress labels"
+    ],
+    "must_preserve": [
+      "High-contrast balance + single primary lime CTA above the overlapping service grid",
+      "Structured 3-column deal metadata (Amount, Monthly Return, Duration) plus explicit fee badge"
+    ],
+    "free_to_vary": [
+      "Domain categories inside the 4x2 grid",
+      "Promo banner graphic on the Earn tab",
+      "Pill vs full-bleed bottom navigation"
+    ],
+    "adaptation_examples": [
+      "Credit union super-app with dark-navy hero and 8 member-service tiles (Loans, Auto, Grants, Savings).",
+      "Community ROSCA / group-savings app showing active pools with clear funded-share labels."
+    ],
+    "failure_modes": [
+      "Changing bottom-nav tab counts and icons across sibling screens",
+      "Contradictory deal durations ('10 months' vs '20 Month') and malformed currency ('$5,00')",
+      "Pasting unrelated third-party mockups into promotional banners"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Wallet plus specialized Islamic/community finance categories and investment deals are recognizable, though Home's oversized teaser block lacks a clear action."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Rich forest-green and lime header palette works well, but dotted export borders, oversized Home heading, and an unrelated Dribbble phone photo in the banner reduce polish."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Major fintech correctness defects: Card 2 says '10 months' above '20 Month', payments read '$5,00'/'$10,00', bottom nav drops Home/Wallet when moving to Earn, and segmented progress bars have no unit."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Icon-only bottom nav changes from 5 icons to 4 different icons across sibling screens, breaking wayfinding; Home investment teaser has no CTA."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Header chrome, bottom-nav icon count, and screen framing all shift abruptly between the two screens."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Interesting domain focus pairing Islamic finance features (Rosca, Sanad, Fatwa) with green neo-bank styling, though execution is uneven."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 7.16:1; secondary text min 4.76:1; icon min n/a:1; non-color state cue: true. Capped at 3: meaning depends on icon recognition or hover-only labels."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 51,
+    "critical_failures": [
+      {
+        "code": "CF3",
+        "description": "Investment deal card displays directly contradictory duration terms and malformed payout numbers",
+        "borderline": true,
+        "detail": [
+          "Second 'Long-term earning' card subtitle reads '10 months • Investment' while Duration right below reads '20 Month'",
+          "Monthly payments are formatted as '$5,00' and '$10,00'"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 51,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-059",
+      "relation": "forest-green banking palette executed with tighter consistency"
+    },
+    {
+      "id": "vixen-ui-066",
+      "relation": "green multi-screen finance suite"
+    }
+  ],
+  "lessons": [
+    "Keep bottom navigation tabs identical in count, order, and labels across all top-level screens.",
+    "Bind card subtitles and metadata columns to the same data fields so duration and payout figures cannot contradict each other.",
+    "Never embed another unrelated app's Dribbble mockup inside a promotional banner."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "islamic-finance",
+    "investing",
+    "forest-green",
+    "lime-accent",
+    "icon-only-nav"
+  ],
+  "open_questions": [
+    "Confirm whether 'WebstarInfotech' is the creator/agency.",
+    "What does the 3-segment green progress bar on Great Deals cards represent?"
+  ]
+}

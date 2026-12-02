@@ -1,0 +1,352 @@
+{
+  "id": "vixen-ui-100",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Split-screen onboarding intake step: persistent contact sidebar with selectable service card grid",
+  "category": "web onboarding",
+  "source_files": [
+    "batch-05/img-57"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/449163762858764502/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Untitled UI (brand lockup and sales/support emails visible in sidebar)",
+  "contains_third_party_content": "Iridescent silk presentation backdrop; X, LinkedIn, GitHub, and YouTube icons.",
+  "measured": {
+    "image_dimensions": "3840x2880",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FEFEFE",
+        "surface/tone (~87.6%, lum 0.991)"
+      ],
+      [
+        "#E9E9E9",
+        "surface/tone (~0.7%, lum 0.817)"
+      ],
+      [
+        "#171718",
+        "surface/tone (~0.4%, lum 0.009)"
+      ],
+      [
+        "#D3D3D3",
+        "surface/tone (~0.6%, lum 0.649)"
+      ],
+      [
+        "#686868",
+        "surface/tone (~0.1%, lum 0.138)"
+      ],
+      [
+        "#898989",
+        "surface/tone (~0.1%, lum 0.249)"
+      ],
+      [
+        "#CF926F",
+        "saturated accent (~0.6%, sat 0.46)"
+      ],
+      [
+        "#EDB18D",
+        "saturated accent (~0.4%, sat 0.41)"
+      ],
+      [
+        "#B0AF68",
+        "saturated accent (~0.2%, sat 0.41)"
+      ],
+      [
+        "#6D8BB4",
+        "saturated accent (~0.2%, sat 0.4)"
+      ]
+    ],
+    "color_roles": "High-key monochrome white and ultra-pale grey split canvas; near-black ink anchors selected card borders, indicators, and the primary Continue pill, with emerald green used solely on the 'Online' live-chat status pill.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Main question 'What do you need help with?'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#0B0B0C",
+        "ratio": 19.56,
+        "ratio_low": 19.07,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Subtitle 'We're a full service agency...'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#818181",
+        "ratio": 3.86,
+        "ratio_low": 3.64,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Selected card title 'Website design'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#0A0A0B",
+        "ratio": 19.55,
+        "ratio_low": 18.99,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card description 'I need a website design.'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#828282",
+        "ratio": 3.82,
+        "ratio_low": 3.6,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Secondary button 'Go back'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#313131",
+        "ratio": 12.87,
+        "ratio_low": 11.99,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button 'Continue'",
+        "role": "primary",
+        "bg": "#161618",
+        "fg": "#FFFFFF",
+        "ratio": 18.05,
+        "ratio_low": 18.05,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Desktop split-screen onboarding/contact step inside a white rounded browser card over an iridescent rainbow backdrop. Left narrow sidebar (~27% width, pale grey) opens with the 'Untitled UI' logo lockup, followed by four dotted-divider contact blocks: 'Chat to sales' ('sales@untitledui.com' + copy icon), 'Email support' ('support@untitledui.com' + copy icon), 'Chat support' ('Start live chat' + green-dot 'Online' pill), and 'Call us' (hours + two copyable Australian phone numbers), ending with five grey social icons pinned at bottom-left. Right main panel (pure white rounded container) centers an iridescent ring icon, heading 'What do you need help with?', subtitle 'We're a full service agency with experts ready to help.', a 2-column x 3-row grid of selectable service cards, and a footer row with an outlined '<- Go back' pill on the left and a solid near-black 'Continue' pill on the right. Two cards ('Website design' and 'Website development') are simultaneously selected with dark borders and filled black circular radio-style indicators; four cards ('UX Research', 'Content creation', 'SEO Optimization', 'Something else') are unselected with light grey borders and faint empty circles. Each card includes a small rounded-square icon tile at top-left.",
+    "hierarchy": "Bold centered question and the two dark-outlined selected cards anchor the right panel, resolving to the solid black 'Continue' pill at bottom-right; the pale left contact column stays visually recessive.",
+    "typography": "Crisp geometric/neo-grotesque sans-serif (Inter-like) with clean weight contrast between semibold titles, medium card labels, and lighter grey helper lines. Exact typeface unconfirmed.",
+    "iconography": "Fine-stroke monochrome line icons inside square rounded card badges, tiny copy-to-clipboard icons beside emails and phone numbers, left arrow in 'Go back', and monochrome social marks.",
+    "materials": "Flat ultra-clean paper-white surfaces with hairline cool-grey borders and crisp 1.5px dark selection borders; no heavy drop shadows.",
+    "background": "Iridescent pastel rainbow presentation frame surrounding a white/off-white split layout."
+  },
+  "interpretation": {
+    "aesthetic": "Refined monochrome agency/SaaS design-system aesthetic (Untitled UI style) trading flashy color for razor-sharp spacing and border contrast.",
+    "implementation_notes": [
+      "Replace circular radio indicators with rounded-square checkboxes whenever multi-selection is permitted so visual semantics match input behavior.",
+      "Add a lightweight step indicator ('Step 2 of 4') above the heading so 'Go back' and 'Continue' sit within a clear journey map.",
+      "Wire clipboard icons beside emails and phone numbers to copy-with-tooltip confirmation."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Pair a low-friction multi-card service selector with a persistent, copy-ready human-support sidebar so high-value prospects can either self-qualify or reach sales immediately.",
+    "what_makes_it_work": [
+      "Sharp dark-outline selected cards immediately distinguish chosen options from unselected cards without needing loud color fills.",
+      "Persistent left contact column provides copyable emails/numbers and a live 'Online' chat cue for prospects who prefer talking to a human.",
+      "Clear '<- Go back' (outlined) vs 'Continue' (solid black) footer hierarchy.",
+      "Includes a 'Something else' catch-all card so users with non-standard requests are never blocked."
+    ],
+    "gaps_to_make_it_work": [
+      "Form semantics mismatch: two cards are selected simultaneously using circular radio-button indicators instead of square checkboxes.",
+      "No step progress indicator ('Step 2 of N') is shown even though 'Go back' and 'Continue' confirm this is a multi-step wizard.",
+      "Unselected card descriptions and empty selection circles are low-contrast grey.",
+      "No 'Skip' path or keyboard focus ring is shown, and the 4-block contact sidebar adds mild peripheral density."
+    ]
+  },
+  "components": [
+    {
+      "name": "Persistent contact sidebar",
+      "role": "displays brand mark, sales/support emails with copy icons, live chat status pill, phone hours, and social links",
+      "states_shown": [
+        "default",
+        "live chat online badge"
+      ],
+      "connects_to": [
+        "Service selection step panel"
+      ]
+    },
+    {
+      "name": "Service selection step panel",
+      "role": "presents step question and 2x3 selectable card grid with icons and one-line descriptions",
+      "states_shown": [
+        "selected (2 cards)",
+        "unselected (4 cards)"
+      ],
+      "connects_to": [
+        "Wizard footer controls"
+      ]
+    },
+    {
+      "name": "Wizard footer controls",
+      "role": "pairs outlined '<- Go back' pill with solid near-black 'Continue' primary CTA",
+      "states_shown": [
+        "default (enabled)"
+      ],
+      "connects_to": [
+        "Service selection step panel"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "monochrome near-black primary ink and selection borders on pure white",
+      "pale neutral sidebar surface with dotted horizontal dividers",
+      "consistent 10px-12px card radii and full-pill navigation buttons",
+      "emerald status dot + pill reserved strictly for live-chat availability"
+    ],
+    "links": [
+      "Monochrome border weight (1.5px black vs 1px pale grey) carries active state cleanly across cards and footer buttons.",
+      "Contrast directly with vixen-ui-102: both use split-screen onboarding, but vixen-ui-102 uses single-select radio cards with a '1 of 3' progress indicator."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Responsive two-column split layout collapsing contact sidebar into a footer drawer on mobile",
+      "Accessible checkbox group styled as a 2-column card grid (with square checkmarks instead of radio dots)",
+      "Clipboard utility hook for email/phone copy triggers"
+    ],
+    "risks": [
+      "Circular radio dots on a multi-select grid mislead users into assuming only one card can be picked",
+      "Absence of a step counter increases drop-off anxiety in multi-step forms",
+      "Faint grey subtitles on unselected cards risk readability issues on bright screens"
+    ]
+  },
+  "pattern": {
+    "name": "Split-screen onboarding step with persistent human-support rail",
+    "use_when": [
+      "B2B agency intake, enterprise onboarding, or consultative sign-up where immediate sales/support access boosts conversion"
+    ],
+    "avoid_when": [
+      "Consumer self-serve onboarding where a multi-channel contact rail is irrelevant noise (use brand value/social proof as in vixen-ui-102)"
+    ],
+    "must_preserve": [
+      "Checkbox shapes for multi-select cards and radio shapes strictly for single-select cards",
+      "Clear Back vs Continue button hierarchy",
+      "Visible step progress counter in any multi-step flow"
+    ],
+    "free_to_vary": [
+      "2-column grid vs stacked card list",
+      "monochrome vs brand-accent selection border",
+      "sidebar contact channels"
+    ],
+    "adaptation_examples": [
+      "Single-select plan matcher: keep circular radio indicators and enforce 1 active card.",
+      "Mobile intake: move 'Need help? Chat live' into a compact header link so the card grid owns the viewport."
+    ],
+    "failure_modes": [
+      "Using radio-button visuals for multi-select inputs",
+      "Omitting step count on multi-step wizards",
+      "Overloading the support sidebar until it competes with the active question"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Agency intake goal, service options, and alternative human contact channels are immediately clear."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp monochrome typography, disciplined grid alignment, and strong figure-ground hierarchy on selected cards."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Card structure and Back/Continue hierarchy are clean, but using circular radio dots for simultaneous multi-selection violates core form conventions and no step counter is shown."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Selected vs unselected states, Back/Continue paths, and copyable contact details are clear; lacks step progress and focus states."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform radii, fine-stroke icons, monochrome tokens, and clean spacing across both panels."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Polished split-screen intake layout with a practical copy-ready support rail."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 11.99:1; secondary text min 3.6:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 74,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 74,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-102",
+      "relation": "split-screen onboarding comparison with proper single-select radio semantics and 1-of-3 progress"
+    },
+    {
+      "id": "vixen-ui-095",
+      "relation": "Untitled UI monochrome/clean modal polish comparison"
+    }
+  ],
+  "lessons": [
+    "Never use circular radio indicators on multi-select option cards; use square checkboxes so users immediately know multiple choices are allowed.",
+    "Whenever an onboarding screen has 'Go back' and 'Continue', display a step indicator (e.g., 'Step 2 of 4') so users can gauge remaining effort.",
+    "Inline copy-to-clipboard icons next to support emails and phone numbers add high practical utility with minimal visual weight."
+  ],
+  "tags": [
+    "onboarding",
+    "split-screen",
+    "intake",
+    "cards",
+    "multi-select",
+    "monochrome",
+    "light"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How many total steps exist in this intake flow?"
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "vixen-ui-082",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Obsidian-and-amber AI mentor app: chat list, eclipse orb zero-state, and mentor profile",
+  "category": "ai-interface / mobile mentor app",
+  "source_files": [
+    "batch-05/img-38"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/979181144000394884/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Personas 'Barry', 'Ricky Transitioner', 'Deepak Soulwise'; no brand or creator credit visible.",
+  "contains_third_party_content": "AI-generated character/mentor avatar portraits.",
+  "measured": {
+    "image_dimensions": "4096x3072",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#050301",
+        "surface/tone (~18.2%, lum 0.001)"
+      ],
+      [
+        "#1F170C",
+        "surface/tone (~30.8%, lum 0.009)"
+      ],
+      [
+        "#E87927",
+        "surface/tone (~4.3%, lum 0.311)"
+      ],
+      [
+        "#382417",
+        "surface/tone (~7.2%, lum 0.022)"
+      ],
+      [
+        "#884B1E",
+        "surface/tone (~3.2%, lum 0.103)"
+      ],
+      [
+        "#57341A",
+        "surface/tone (~3%, lum 0.046)"
+      ],
+      [
+        "#4E2F18",
+        "saturated accent (~12.1%, sat 0.69)"
+      ],
+      [
+        "#D16E25",
+        "saturated accent (~13.1%, sat 0.82)"
+      ],
+      [
+        "#8F4E1E",
+        "saturated accent (~12.5%, sat 0.79)"
+      ],
+      [
+        "#F36F02",
+        "saturated accent (~0.3%, sat 0.99)"
+      ]
+    ],
+    "color_roles": "Pure black OLED screen base with warm burnt-amber top ambient wash, deep espresso-charcoal rounded cards with subtle warm-brown strokes, bright glowing solar-amber for the eclipse orb, main greeting, and primary pill CTAs ('Get Plus', 'Start Chat', send/add buttons), crisp white titles, and warm grey secondary text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Screen title 'Chat List'",
+        "role": "primary",
+        "bg": "#4B3422",
+        "fg": "#FFFFFF",
+        "ratio": 11.59,
+        "ratio_low": 11.59,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Headline 'How can i assist you today?'",
+        "role": "primary",
+        "bg": "#040201",
+        "fg": "#E68036",
+        "ratio": 7.4,
+        "ratio_low": 7.19,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA button 'Get Plus'",
+        "role": "primary",
+        "bg": "#EC7C27",
+        "fg": "#FFFFFF",
+        "ratio": 2.81,
+        "ratio_low": 2.81,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "CTA button 'Start Chat'",
+        "role": "primary",
+        "bg": "#EB7B26",
+        "fg": "#FFFFFF",
+        "ratio": 2.83,
+        "ratio_low": 2.83,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Mentor bio 'Whether you're just starting...'",
+        "role": "secondary",
+        "bg": "#1F170C",
+        "fg": "#8E867C",
+        "ratio": 4.96,
+        "ratio_low": 4.34,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Chat preview 'Need Some Info about.....'",
+        "role": "secondary",
+        "bg": "#1F170C",
+        "fg": "#FFFFFF",
+        "ratio": 17.78,
+        "ratio_low": 17.78,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Three dark-mode iPhone mockups arranged side-by-side over a dramatic diagonal burnt-orange and charcoal gradient backdrop. Left phone ('Chat List'): circular back button, 'Chat List' title, notification bell; vertical list of 8 dark rounded conversation rows with circular avatars, names ('Deepak Soulwise', 'John Smith Bruno' repeated 3 times, 'Annie Retouche', 'Victoria Pupmaster', 'Wendy lanames', 'Mrs. Harmony'), timestamps, and repeated snippet 'Need Some Info about.....' on 7 of 8 rows; floating orange '+' FAB at bottom-right overlapping the last row's timestamp. Center phone (AI zero-state): back button, orange 'Get Plus' pill with crown icon, outlined '👋 Hello Barry' chip, glowing solar-eclipse orange ring orb on pure black, orange headline 'How can i assist you today?', two horizontally cropped chip rows ('Resume writing', 'Career change', 'Photo editing', 'Dog Training', duplicated 'Photo edi...'), and bottom rounded composer with amber hairline border, magnifying glass + 'Type here you want to know.....', '+' and mic circular icons on left, and orange circular send button on right. Right phone (Mentor Profile): back button, 'Get Plus' pill, portrait of 'Ricky Transitioner' ('Creative Writing'), outlined 'Share Mentor' button, 'About' card with 2 paragraphs on creative writing/storytelling, 'Start Conversation' section showing two duplicated cards ('Career Change! / Find the path. Let AI guide your career.'), and a sticky full-width orange 'Start Chat' pill button overlapping the second card.",
+    "hierarchy": "The glowing solar-eclipse ring and warm amber CTAs ('Get Plus', 'Start Chat', '+', send button) anchor visual hierarchy strongly across all three dark screens.",
+    "typography": "Clean modern sans-serif with bold white titles and soft warm-grey body/snippets; grammar and capitalization errors ('How can i', 'Type here you want to know.....'). Typeface unconfirmed.",
+    "iconography": "Thin white outline icons inside circular dark chips and solid white icons on orange action buttons (crown, send plane, plus, diagonal arrow).",
+    "materials": "Pure black OLED surfaces, warm espresso-brown translucent cards with hairline borders, and saturated orange pill buttons.",
+    "background": "Diagonal warm burnt-orange and obsidian studio gradient."
+  },
+  "interpretation": {
+    "aesthetic": "Warm obsidian-and-amber luxury dark mode—a distinctive alternative to standard cyan/purple AI tropes.",
+    "implementation_notes": [
+      "Solar-eclipse orb uses a black circular center masked over a blurred radial-gradient orange glow ring.",
+      "Three-screen architecture covers Thread List -> Zero-State -> Persona Detail, but omits the actual Active Chat screen."
+    ],
+    "caveat": "Inference from static 3-screen presentation."
+  },
+  "concept_work": {
+    "essence": "A visually cohesive obsidian-and-amber dark-mode AI mentor concept whose distinctive color direction is undermined by copy-paste content contradictions and low-contrast white-on-orange buttons.",
+    "what_makes_it_work": [
+      "Warm solar-eclipse amber palette breaks away convincingly from the ubiquitous purple/cyan AI cliché while keeping dark-surface card hierarchy tidy.",
+      "Consistent visual language across all three screens (pill radii, warm card strokes, top ambient glow, circular back/bell controls).",
+      "Center composer cleanly pairs '+', voice mic, and a clear send button inside a subtle glowing container."
+    ],
+    "gaps_to_make_it_work": [
+      "Critical content contradiction (CF3): Screen 3 profiles 'Ricky Transitioner' as a 'Creative Writing' mentor with a storytelling bio, yet the 'Start Conversation' starters directly below are duplicated 'Career Change! Find the path. Let AI guide your career.' cards.",
+      "White labels on saturated bright orange CTAs measure below 3:1 ('Get Plus' 2.81:1, 'Start Chat' 2.83:1—borderline CF1; near-black ink on amber would exceed 7:1).",
+      "Heavy copy-paste laziness degrades trust across every screen: 'John Smith Bruno' appears 3 times and 'Need Some Info about.....' 7 times in Chat List; 'Photo editing' repeats on the same chip row; composer misuses a search magnifying glass with broken grammar ('Type here you want to know.....').",
+      "Floating orange '+' button on Screen 1 directly overlaps the bottom row's timestamp, and no actual active conversation screen is shown."
+    ]
+  },
+  "components": [
+    {
+      "name": "Chat List feed & floating FAB",
+      "role": "thread history and new-chat launcher",
+      "states_shown": [
+        "populated list",
+        "FAB overlapping last row"
+      ],
+      "connects_to": [
+        "Eclipse zero-state"
+      ]
+    },
+    {
+      "name": "Eclipse orb zero-state & chip carousel",
+      "role": "ambient AI welcome and topic starters",
+      "states_shown": [
+        "idle",
+        "horizontally clipped chips"
+      ],
+      "connects_to": [
+        "Amber-rimmed prompt composer"
+      ]
+    },
+    {
+      "name": "Amber-rimmed prompt composer",
+      "role": "text/voice prompt entry and submit",
+      "states_shown": [
+        "empty placeholder"
+      ],
+      "connects_to": [
+        "Eclipse orb zero-state"
+      ]
+    },
+    {
+      "name": "Mentor profile & Start Conversation",
+      "role": "AI persona bio, share action, starter prompts, and primary Start Chat CTA",
+      "states_shown": [
+        "populated profile"
+      ],
+      "connects_to": [
+        "Chat List feed & floating FAB"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "OLED black canvas",
+      "espresso-charcoal dark cards",
+      "warm solar-amber accent",
+      "full-pill orange CTAs",
+      "circular outline icon buttons"
+    ],
+    "links": [
+      "Warm amber unifies the eclipse orb, main greeting, 'Get Plus', 'Start Chat', and send/add buttons as the primary interactive layer.",
+      "Missing active-chat screen breaks the end-to-end narrative between 'Chat List' and 'Start Chat'."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Three mobile views with shared dark-amber theme tokens; switch orange CTA foreground text from white to near-black (#111111) to guarantee > 7:1 contrast.",
+      "Add bottom list padding equal to FAB height + safe area so the '+' button never overlaps timestamps, and build the missing active conversation screen."
+    ],
+    "risks": [
+      "White text on mid-bright orange fails WCAG AA/large-text contrast and triggers CF1.",
+      "Unedited copy-paste placeholder data makes mentor personas feel fake."
+    ]
+  },
+  "pattern": {
+    "name": "Persona-driven AI mentor directory & chat shell",
+    "use_when": [
+      "Consumer AI apps organized around specialized mentor/coach personas with distinct bios and conversation starters"
+    ],
+    "avoid_when": [
+      "Single-assistant productivity tools where browsing persona bios adds friction"
+    ],
+    "must_preserve": [
+      "High-contrast foreground text on warm amber buttons (use black text on orange, not white)",
+      "Domain-aligned conversation starters matching each mentor's specialty",
+      "Bottom clearance padding so FABs never collide with list metadata"
+    ],
+    "free_to_vary": [
+      "Accent hue (amber, emerald, violet)",
+      "Orb motif on zero-state",
+      "Chip carousel vs vertical starter cards"
+    ],
+    "adaptation_examples": [
+      "Career & writing coaching marketplace where each specialist profile shows tailored prompt starters and black-on-amber CTAs.",
+      "Dark-mode podcast/creator AI companion hub pairing thread history with guest persona cards."
+    ],
+    "failure_modes": [
+      "White text on bright orange buttons dropping below 3:1 contrast",
+      "Copy-pasted mismatched starter prompts ('Career Change' inside a 'Creative Writing' mentor)",
+      "FAB colliding with list row timestamps"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Three-screen AI mentor directory and chat-entry concept is clear, though omitting an actual chat screen and contradicting mentor copy weaken focus."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Distinctive obsidian-and-amber dark theme, dramatic eclipse orb, and crisp card geometry; minor deductions for FAB overlapping last-row timestamp and clipped chips."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Direct content contradiction ('Creative Writing' mentor lists duplicated 'Career Change!' starters), lazy Chat List repetition ('John Smith Bruno' 3x, 'Need Some Info about.....' 7x), search icon misused in composer, and broken grammar."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Primary CTAs ('Start Chat', '+', send button) are prominent, but active chat and loading states are absent, FAB obscures row metadata, and back button on root Chat List lacks context."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Visual tokens, radii, and dark-amber palette are very consistent, but copy and content discipline break down across all three screens."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Warm solar-eclipse amber color direction is a welcome departure from purple/cyan AI norms, applied to a conventional 3-screen mentor structure."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.81:1; secondary text min 4.34:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 56,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": true,
+        "detail": [
+          "CTA button 'Get Plus': 2.81-2.81:1",
+          "CTA button 'Start Chat': 2.83-2.83:1"
+        ]
+      },
+      {
+        "code": "CF3",
+        "description": "Core content is contradicted or misleading",
+        "borderline": false,
+        "detail": [
+          "Mentor profile for 'Ricky Transitioner' is titled 'Creative Writing' with a writing-focused About bio, yet the 'Start Conversation' cards directly below are duplicated 'Career Change! Find the path. Let AI guide your career.' prompts."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 56,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-081",
+      "relation": "3-screen mobile AI app in light pastel mode showing active dialogue"
+    },
+    {
+      "id": "vixen-ui-077",
+      "relation": "dark OLED mobile AI app with ambient top gradient"
+    },
+    {
+      "id": "vixen-ui-084",
+      "relation": "dark-mode mobile orb AI assistant"
+    }
+  ],
+  "lessons": [
+    "Use dark ink (#111) rather than white on warm orange/amber buttons—white on bright orange routinely falls below 3:1 contrast.",
+    "Never leave duplicated placeholder rows ('John Smith Bruno' x3) or mismatched persona starters ('Career Change' on a 'Creative Writing' mentor) in concept work.",
+    "Always include the actual active chat screen in a multi-screen AI chatbot showcase.",
+    "Give scrollable lists extra bottom inset padding so floating action buttons never obscure row timestamps."
+  ],
+  "tags": [
+    "ai-interface",
+    "dark-mode",
+    "mobile",
+    "mentor-app",
+    "amber",
+    "orb",
+    "copy-failure",
+    "contrast-failure"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What does an active conversation with a mentor look like after tapping 'Start Chat'?"
+  ]
+}

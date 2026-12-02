@@ -1,0 +1,400 @@
+{
+  "id": "vixen-ui-075",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Holographic AI OS dashboard: 3-column dark-glow bento with voice orb and chat feed",
+  "category": "ai-interface / assistant dashboard",
+  "source_files": [
+    "batch-05/img-31"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1097963584195566477/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": "Holographic humanoid bust illustration, 3D moon/cloud graphic, and three editorial thumbnail images in Trending For You.",
+  "measured": {
+    "image_dimensions": "1024x1536",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#020D24",
+        "surface/tone (~82.7%, lum 0.004)"
+      ],
+      [
+        "#051947",
+        "surface/tone (~5.6%, lum 0.012)"
+      ],
+      [
+        "#062966",
+        "surface/tone (~1%, lum 0.026)"
+      ],
+      [
+        "#F9F9FB",
+        "surface/tone (~0.2%, lum 0.948)"
+      ],
+      [
+        "#093985",
+        "surface/tone (~0.4%, lum 0.047)"
+      ],
+      [
+        "#252956",
+        "surface/tone (~0.2%, lum 0.027)"
+      ],
+      [
+        "#09194B",
+        "saturated accent (~6.2%, sat 0.88)"
+      ],
+      [
+        "#0A2E6E",
+        "saturated accent (~1.6%, sat 0.91)"
+      ],
+      [
+        "#0E4892",
+        "saturated accent (~0.5%, sat 0.9)"
+      ],
+      [
+        "#282F54",
+        "saturated accent (~0.4%, sat 0.53)"
+      ]
+    ],
+    "color_roles": "Deep cosmic midnight-navy canvas with translucent dark-blue glass cards, hairline cyan/violet borders, white primary text, muted blue-lavender secondary text, and neon magenta-to-cyan radial glows on the holographic avatar, voice orb, and active dock controls.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Greeting 'Hello, Alex'",
+        "role": "primary",
+        "bg": "#02091A",
+        "fg": "#FFFFFF",
+        "ratio": 19.88,
+        "ratio_low": 19.88,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Chat timestamp 'TODAY 12:45'",
+        "role": "secondary",
+        "bg": "#010D22",
+        "fg": "#7C8AAE",
+        "ratio": 5.66,
+        "ratio_low": 4.79,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "AI chat text 'Here's your agenda for today.'",
+        "role": "primary",
+        "bg": "#0D1934",
+        "fg": "#FFFFFF",
+        "ratio": 17.37,
+        "ratio_low": 17.37,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Shortcut subtext 'Summarize your meeting'",
+        "role": "secondary",
+        "bg": "#06112C",
+        "fg": "#919BB7",
+        "ratio": 6.73,
+        "ratio_low": 5.65,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Schedule row 'Team Stand-up'",
+        "role": "primary",
+        "bg": "#071634",
+        "fg": "#FFFFFF",
+        "ratio": 17.89,
+        "ratio_low": 17.89,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Voice status 'Listening...'",
+        "role": "primary",
+        "bg": "#010A26",
+        "fg": "#40BCF7",
+        "ratio": 9.1,
+        "ratio_low": 7.8,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Portrait tablet-proportioned dark interface with an OS status bar (12:45, signal, wifi, 100% battery), a 3-column bento layout, and a floating 5-item bottom pill dock (Home active, Chat, glowing center AI orb, Tools, Profile). Left column stacks: greeting card ('Hello, Alex / What would you like to accomplish today?', horizontal audio waveform, nested 2x3 'AI Tools' grid for Summarize, Translate, Write, Analyze, Design, Code, plus 'Explore all tools >'), 'SMART SHORTCUTS' (4 rows: Meeting Summary, Email Assistant, Study Helper, Plan My Day), and 'CONNECTED DEVICES' (Alex's Phone, AI Earbuds 100%, Smart Watch 85%, Laptop Pro 65%, 'Manage devices >'). Center column stacks: 'AI ASSISTANT' pill, glowing cyan holographic female bust wearing headphones above a projector pad, speech bubble ('Good morning, Alex. How can I help you today?'), chat log card ('TODAY 12:45' with AI agenda message, user prompt 'Prepare notes for my 2 PM meeting', AI reply with attached 'Meeting Notes / Project Sync / PDF · 2.4 MB' card and download icon, plus 4 quick-reply chips: 'Thanks!', thumbs-up, 'What's next?', 'Explain this'), and a large concentric magenta-cyan microphone orb labeled 'Listening...' and 'Tap to speak'. Right column stacks: 'WEATHER' (San Francisco, 24°, Partly Cloudy, glowing moon/cloud art, 5-day strip WED-SUN), 'AI INSIGHTS' (area sparkline, Productivity ↑ 18% vs yesterday, circular ring 76 Score), 'TODAY'S SCHEDULE' (09:00 Team Stand-up, 10:30 Project Review, 14:00 Client Meeting, 16:30 Design Feedback, 'View full calendar >'), and 'TRENDING FOR YOU' (3 thumbnail news rows + 'Explore more >').",
+    "hierarchy": "The glowing holographic bust and the magenta-cyan voice microphone orb dominate visually; the actual chat transcript and surrounding productivity widgets compete equally in the middle tier.",
+    "typography": "Clean geometric sans-serif across headings, cards, chat bubbles, and uppercase tracked section labels; oversized light numerals for temperature (24°). Typeface unconfirmed.",
+    "iconography": "Thin-stroke neon-tinted outline icons in AI Tools and dock, filled house icon for active Home tab, colored rounded-square shortcut badges, and small circular status dots for connected devices.",
+    "materials": "Semi-transparent dark glass panels with subtle 1px cyan/indigo borders and layered outer neon bloom over a starry nebula backdrop.",
+    "background": "Deep midnight-navy cosmic starfield with soft blue and violet radial nebulae."
+  },
+  "interpretation": {
+    "aesthetic": "Futuristic sci-fi HUD / personal AI operating system concept.",
+    "implementation_notes": [
+      "3-column CSS Grid dashboard layout with translucent backdrop-filter cards and radial-gradient glows.",
+      "Holographic bust and voice orb would require WebGL/Lottie/video assets with reactive audio-visualizer rings.",
+      "Mobile phone deployment would require collapsing the 3-column bento into stacked views or swipeable pages."
+    ],
+    "caveat": "Inference based on static visual presentation."
+  },
+  "concept_work": {
+    "essence": "An all-in-one ambient AI command center that fuses voice interaction, live chat, device telemetry, calendar, weather, and quick tools into a single dark sci-fi home surface.",
+    "what_makes_it_work": [
+      "Cohesive midnight-navy, electric-cyan, and violet glow palette unifies 10+ disparate widgets into one recognizable visual world.",
+      "The chat thread demonstrates concrete cross-widget utility: referencing today's agenda and generating a downloadable PDF artifact ('Meeting Notes · PDF · 2.4 MB') with one-tap follow-up chips.",
+      "Bottom dock gives clear active-state feedback on Home (filled icon + cyan label) alongside a central AI launcher."
+    ],
+    "gaps_to_make_it_work": [
+      "No text input composer exists anywhere on the screen despite showing an active text chat transcript.",
+      "Voice orb displays contradictory states simultaneously: 'Listening...' (active capture) directly above 'Tap to speak' (idle prompt).",
+      "Cross-widget content contradictions undermine credibility: status bar and chat say 12:45 while the speech bubble says 'Good morning' and weather shows a crescent moon; the 2 PM meeting is 'Client Meeting' in Today's Schedule but the generated PDF says 'Project Sync'.",
+      "The oversized holographic bust (~30% of center column) and glowing mic orb crowd the chat conversation into a narrow strip while creating four competing AI entry points (greeting card, bust bubble, mic orb, center AI dock button)."
+    ]
+  },
+  "components": [
+    {
+      "name": "Greeting & AI Tools card",
+      "role": "quick prompt launcher and tool grid",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Chat log card"
+      ]
+    },
+    {
+      "name": "Holographic AI Avatar & Speech Bubble",
+      "role": "ambient AI presence and welcome greeting",
+      "states_shown": [
+        "greeting"
+      ],
+      "connects_to": [
+        "Voice microphone orb"
+      ]
+    },
+    {
+      "name": "Chat transcript & PDF artifact card",
+      "role": "conversational thread with downloadable output and quick replies",
+      "states_shown": [
+        "active conversation",
+        "attachment ready"
+      ],
+      "connects_to": [
+        "Today's Schedule",
+        "Voice microphone orb"
+      ]
+    },
+    {
+      "name": "Voice microphone orb",
+      "role": "primary voice capture control",
+      "states_shown": [
+        "contradictory listening/idle"
+      ],
+      "connects_to": [
+        "Chat transcript & PDF artifact card"
+      ]
+    },
+    {
+      "name": "Smart Shortcuts & Connected Devices",
+      "role": "task shortcuts and peripheral battery status",
+      "states_shown": [
+        "online/battery indicators"
+      ],
+      "connects_to": [
+        "Greeting & AI Tools card"
+      ]
+    },
+    {
+      "name": "Weather, AI Insights, Schedule & Trending cards",
+      "role": "ambient personal dashboard telemetry",
+      "states_shown": [
+        "populated"
+      ],
+      "connects_to": [
+        "Chat transcript & PDF artifact card"
+      ]
+    },
+    {
+      "name": "Floating bottom dock",
+      "role": "top-level navigation and AI launcher",
+      "states_shown": [
+        "Home active"
+      ],
+      "connects_to": [
+        "Greeting & AI Tools card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "midnight-navy glass surface",
+      "1px cyan/indigo translucent border",
+      "electric cyan/magenta radial glow",
+      "uppercase tracked micro-headers",
+      "12-16px card radius"
+    ],
+    "links": [
+      "Chat thread conceptually links Today's Schedule (2 PM meeting) to an inline downloadable PDF artifact.",
+      "Cyan/violet glow language links the holographic bust, voice orb, and central AI dock button as AI-active elements."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Responsive multi-column CSS Grid dashboard for tablet/desktop with collapsible cards for mobile.",
+      "Dedicated WebGL/Canvas or Lottie layer for the audio-reactive voice orb and avatar presence.",
+      "Real-time chat stream with rich artifact attachment renderers and Web Speech/WebRTC voice state machine."
+    ],
+    "risks": [
+      "Severe information overload and tiny touch targets if scaled down to standard phone screens.",
+      "High GPU/battery cost from animated glows, blur filters, and holographic rendering.",
+      "Voice-only chat fails users in public, noisy, or accessibility-critical contexts without a text composer."
+    ]
+  },
+  "pattern": {
+    "name": "Ambient AI bento command center",
+    "use_when": [
+      "Tablet, car-console, or desktop home screens where ambient context (schedule, weather, devices) informs quick AI commands"
+    ],
+    "avoid_when": [
+      "Standard smartphone viewports where 3 columns become cramped and illegible",
+      "Deep reading or multi-turn coding/writing workflows that need a focused chat canvas"
+    ],
+    "must_preserve": [
+      "Consistent cross-widget data (schedule titles, time of day, and generated artifacts must agree)",
+      "Dual-mode input (always pair voice capture with a text prompt composer)",
+      "Unambiguous single voice state (either idle 'Tap to speak' OR active 'Listening...')"
+    ],
+    "free_to_vary": [
+      "Avatar motif (abstract orb vs waveform vs minimal badge)",
+      "Widget mix in peripheral columns",
+      "Dark vs light glass styling"
+    ],
+    "adaptation_examples": [
+      "Smart-home wall hub combining device status, calendar, weather, and a compact voice/text assistant.",
+      "Executive tablet morning-briefing dashboard where tapping a meeting pre-loads its briefing notes in the chat pane."
+    ],
+    "failure_modes": [
+      "Decorative holographic avatar eating 30%+ of vertical space and squeezing the chat log",
+      "Voice state contradiction ('Listening...' paired with 'Tap to speak')",
+      "Cross-widget data drift (12:45 paired with 'Good morning' and a night moon graphic)"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clear ambition as an all-in-one personal AI OS home dashboard, but packing 10+ widgets, a chat thread, a voice orb, and a giant holographic bust dilutes focus."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Cohesive cosmic midnight-blue glow aesthetic and tidy 3-column card alignment, but visually busy with starfield noise, glowing rims, and multiple competing focal points."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Violates core AI chat and voice conventions: active text chat lacks a text composer, voice orb contradicts itself ('Listening...' + 'Tap to speak'), and cross-widget facts conflict (12:45 with 'Good morning' and moon graphic; 2 PM 'Client Meeting' generates 'Project Sync' notes)."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Missing text input field, four redundant AI entry points, and dense 3-column controls packed into a phone-labeled concept leave core chat interactions incomplete."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Glass borders, dark-blue palette, and tracked headers are visually consistent, though media styles clash across photorealistic thumbnails, 3D moon art, holographic bust, and flat icons."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Dramatic sci-fi holographic assistant presentation, capped at 3 per rubric v1.1 because the giant bust and heavy glow spectacle displace functional chat space without adding utility."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 7.8:1; secondary text min 4.79:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 57,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 57,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-080",
+      "relation": "dark-glow holographic orb mobile AI assistant with active chat"
+    },
+    {
+      "id": "vixen-ui-084",
+      "relation": "cosmic-blue dark-mode AI orb chat with state contradictions"
+    },
+    {
+      "id": "vixen-ui-079",
+      "relation": "clean light-mode desktop AI workspace contrast"
+    }
+  ],
+  "lessons": [
+    "Never let a decorative AI avatar consume more vertical space than the active conversation it supports.",
+    "Always pair a voice orb with a text composer whenever a text chat transcript is displayed.",
+    "Audit cross-widget data coherence (clock time, greeting period, weather icon, and referenced calendar titles) so an AI OS concept feels intelligent rather than fabricated.",
+    "Mutually exclusive async states ('Listening...' vs 'Tap to speak') must never appear simultaneously."
+  ],
+  "tags": [
+    "ai-interface",
+    "dark-mode",
+    "bento",
+    "voice-ui",
+    "holographic",
+    "dashboard",
+    "chat-ui",
+    "sci-fi"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How does the 3-column layout adapt to a standard phone viewport?",
+    "Where does a user type a follow-up prompt when voice input is unavailable?"
+  ]
+}

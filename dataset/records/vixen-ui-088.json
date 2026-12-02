@@ -1,0 +1,361 @@
+{
+  "id": "vixen-ui-088",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Three-tier AI recruiting pricing cards with dual-layer white tray structure",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-44"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1089167491140257765/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "@mubixdesign",
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1440x1666",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F6F6F6",
+        "surface/tone (~93.1%, lum 0.923)"
+      ],
+      [
+        "#D5DDEE",
+        "surface/tone (~1.6%, lum 0.721)"
+      ],
+      [
+        "#1A1A1A",
+        "surface/tone (~2.4%, lum 0.01)"
+      ],
+      [
+        "#050505",
+        "surface/tone (~0.6%, lum 0.001)"
+      ],
+      [
+        "#C9C9C9",
+        "surface/tone (~0.3%, lum 0.586)"
+      ],
+      [
+        "#373737",
+        "surface/tone (~0.3%, lum 0.038)"
+      ]
+    ],
+    "color_roles": "Soft off-white canvas with layered pure-white cards; neutral grey price boxes on Starter and Enterprise contrast only with a subtle pale lavender-blue gradient price box on Professional; identical heavy dark-charcoal pill CTAs span all three tiers.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section heading 'Pricing plans'",
+        "role": "primary",
+        "bg": "#F4F4F4",
+        "fg": "#000000",
+        "ratio": 19.17,
+        "ratio_low": 19.17,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Price '$99/month' (Professional on soft blue gradient)",
+        "role": "primary",
+        "bg": "#D6DBED",
+        "fg": "#000004",
+        "ratio": 15.24,
+        "ratio_low": 15.21,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA 'Start Hiring' (Professional dark pill)",
+        "role": "primary",
+        "bg": "#1B1B1B",
+        "fg": "#FFFFFF",
+        "ratio": 17.23,
+        "ratio_low": 17.21,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Audience subtitle 'Perfect For Growing Teams'",
+        "role": "secondary",
+        "bg": "#FDFDFD",
+        "fg": "#000000",
+        "ratio": 20.72,
+        "ratio_low": 20.41,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Feature item 'Unlimited Projects'",
+        "role": "secondary",
+        "bg": "#FDFDFD",
+        "fg": "#000000",
+        "ratio": 20.71,
+        "ratio_low": 20.4,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Faint checkmark icon (Professional first feature)",
+        "role": "icon",
+        "bg": "#FFFFFF",
+        "fg": "#D5D5D5",
+        "ratio": 1.46,
+        "ratio_low": 1.32,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Centered three-column pricing section on a soft neutral off-white background with '@mubixdesign' centered at the bottom. Top header shows bold black 'Pricing plans' and one-line subtitle 'Choose the right plan for your needs.' with no billing toggle. Three equal-height cards sit side by side, each built from two stacked white layers: an elevated upper card (casting a soft bottom shadow) nested inside a lower white feature tray. Inside each upper card sits a rounded tinted price block containing a white tier pill top-left ('Starter' in title case; 'PROFESSIONAL' and 'ENTERPRISE' in all caps) and a bold price ('$0/month', '$99/month', 'Custom'), followed by a short audience label ('Perfect For Small Teams', 'Perfect For Growing Teams', 'For Large Organizations') and a full-width dark charcoal pill CTA ('Start Hiring', 'Start Hiring', 'Contact Us'). Professional's price box carries a soft lavender-to-powder-blue gradient whereas Starter and Enterprise use flat light grey. Each lower tray lists 3–4 recruiting features preceded by very faint silver-grey checkmarks.",
+    "hierarchy": "Section heading, equal-weight heavy black CTA pills across all three cards, large price numerals, audience labels, and lower feature lists.",
+    "typography": "Clean geometric sans-serif with tight tracking on 'Pricing plans' and bold price numerals. Tier pill casing is inconsistent ('Starter' vs. uppercase 'PROFESSIONAL' and 'ENTERPRISE'). Typeface unconfirmed.",
+    "iconography": "Very thin, ultra-faint light-grey checkmarks beside each feature bullet.",
+    "materials": "Dual-layer white cards using subtle elevation shadow under the upper commercial block; soft matte grey vs. pale pastel-blue gradient inner price boxes; dark matte pill buttons with soft outer drop shadows.",
+    "background": "Soft light off-white neutral."
+  },
+  "interpretation": {
+    "aesthetic": "Clean minimalist SaaS card design using tactile paper-pocket layering (elevated top commercial card over a tucked feature sheet).",
+    "implementation_notes": [
+      "Dual-layer card structure can be implemented as a nested upper white card with rounded corners and soft box-shadow over a shared outer card container holding the feature list.",
+      "Subtle pastel gradient in the Professional price box attempts quiet tier highlighting without disrupting the monochrome calm."
+    ],
+    "caveat": "Inference from static concept shot; no hover states, billing cadence toggle, or responsive layout are shown."
+  },
+  "concept_work": {
+    "essence": "Tactile dual-layer white card architecture separating commercial actions (price + CTA) from a tucked-underneath feature tray.",
+    "what_makes_it_work": [
+      "Physical card-over-tray layering cleanly groups tier identity, price, audience fit, and CTA above the feature details.",
+      "Concise, realistic AI recruiting feature ladder (3 Projects -> Unlimited + Risk-Free Guarantee -> Custom Skill Assessments & Custom AI Recruiter).",
+      "Generous whitespace and crisp dark typography keep every card uncluttered."
+    ],
+    "gaps_to_make_it_work": [
+      "All three CTAs use identical heavy black pill fills, providing zero primary vs. secondary button hierarchy.",
+      "Highlighting Professional relies solely on a faint pale-blue tint in the price box—no 'Popular' badge, elevation delta, or CTA differentiation.",
+      "Feature checkmarks are extremely low-contrast pale grey on white.",
+      "Tier pill casing is inconsistent ('Starter' in title case vs. 'PROFESSIONAL' and 'ENTERPRISE' in uppercase), and no monthly/annual toggle is present."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dual-layer pricing card",
+      "role": "two-zone tier container (raised upper card + lower feature tray)",
+      "states_shown": [
+        "neutral (Starter/Enterprise)",
+        "blue-tinted header (Professional)"
+      ],
+      "connects_to": [
+        "Tinted price box",
+        "Dark pill CTA",
+        "Feature tray"
+      ]
+    },
+    {
+      "name": "Tinted price box",
+      "role": "tier pill + price numeral anchor",
+      "states_shown": [
+        "flat grey",
+        "pale blue gradient"
+      ],
+      "connects_to": [
+        "Dual-layer pricing card"
+      ]
+    },
+    {
+      "name": "Tier pill label",
+      "role": "plan name tag",
+      "states_shown": [
+        "Starter",
+        "PROFESSIONAL",
+        "ENTERPRISE"
+      ],
+      "connects_to": [
+        "Tinted price box"
+      ]
+    },
+    {
+      "name": "Dark pill CTA",
+      "role": "conversion button",
+      "states_shown": [
+        "identical solid dark across all 3 tiers"
+      ],
+      "connects_to": [
+        "Dual-layer pricing card"
+      ]
+    },
+    {
+      "name": "Feature tray",
+      "role": "tucked lower deliverable list",
+      "states_shown": [
+        "3–4 feature items"
+      ],
+      "connects_to": [
+        "Dual-layer pricing card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "dual-layer stacked white card elevation",
+      "inset rounded price block",
+      "white pill tier label",
+      "full-width dark charcoal pill CTA"
+    ],
+    "links": [
+      "Raised upper card shadow physically separates commercial decision controls from supporting feature verification.",
+      "Only the inner price-box background token shifts (grey -> pale blue) to suggest a preferred plan."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Outer rounded card container holding a nested elevated top card (with bottom box-shadow) and a padded lower feature ul.",
+      "CSS custom property for the inner price-box fill (neutral grey vs. soft linear-gradient)."
+    ],
+    "risks": [
+      "Color-only tint differentiation on Professional fails for low-vision/color-blind users and is easy to miss at a glance.",
+      "Faint light-grey checkmarks fail non-text UI contrast (3:1 threshold)."
+    ]
+  },
+  "pattern": {
+    "name": "Dual-layer pocket pricing card",
+    "use_when": [
+      "Presenting compact 3–4 bullet SaaS plans where tactile card depth adds polish without loud brand colors",
+      "Keeping price and CTA tightly grouped above a secondary feature specification area"
+    ],
+    "avoid_when": [
+      "Complex enterprise plans require long feature lists or comparison matrices",
+      "Strong conversion anchoring is required without adding badges or button polarity shifts"
+    ],
+    "must_preserve": [
+      "Clear shadow boundary separating the upper commercial card from the lower feature tray",
+      "Consistent typography and capitalization across tier pills",
+      "Legible (>=3:1) checkmark contrast on the lower tray"
+    ],
+    "free_to_vary": [
+      "Header box tint/gradient",
+      "CTA polarity per tier",
+      "Presence of a 'Most Popular' pill next to the tier name"
+    ],
+    "adaptation_examples": [
+      "Making Starter and Enterprise CTAs light-outlined pills while keeping the solid dark pill exclusively on Professional alongside a 'Popular' badge.",
+      "Adding a Monthly/Yearly toggle above the 3-column grid."
+    ],
+    "failure_modes": [
+      "Three identical heavy black CTAs competing equally for attention",
+      "Relying exclusively on a subtle pastel tint to signal the recommended tier",
+      "Ultra-low-contrast silver checkmarks disappearing on white backgrounds"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly structured three-tier AI recruiting pricing section with coherent free-to-custom plan progression."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp tactile dual-layer card construction, clean margins, and bold price typography; faint checkmarks and equal black CTA weights flatten focal hierarchy."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Realistic recruiting features and clean price anchoring, but lacks a billing toggle, uses identical heavy dark CTAs on all three tiers, mixes casing ('Starter' vs. 'PROFESSIONAL'/'ENTERPRISE'), and highlights the middle tier via a subtle tint alone."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Easy left-to-right scanning and clear tier-appropriate CTA verbs ('Start Hiring' vs. 'Contact Us'), but identical button emphasis and ultra-faint checkmarks weaken scannability and decision guidance."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Card layout and spacing are uniform, but inconsistent tier pill casing ('Starter' vs. uppercase siblings) and barely visible checkmark strokes break token discipline."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Tactile elevated-card-over-tray layering refreshes a standard three-column SaaS pricing grid."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 15.21:1; secondary text min 20.4:1; icon min 1.32:1; non-color state cue: false."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 67,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 67,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-085",
+      "relation": "inset tinted price header box inside white pricing card"
+    },
+    {
+      "id": "vixen-ui-094",
+      "relation": "minimal monochrome three-tier pricing cards"
+    },
+    {
+      "id": "vixen-ui-086",
+      "relation": "three-tier SaaS pricing with stronger recommended-plan cueing"
+    }
+  ],
+  "lessons": [
+    "Never rely on a subtle pale-blue box tint alone to mark a recommended tier—pair it with a non-color cue (badge, elevation, and distinct CTA polarity).",
+    "Check icon contrast on light trays: delicate silver checkmarks often fall below 1.5:1 and effectively vanish on bright displays."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "saas",
+    "recruiting",
+    "three-tier",
+    "layered-cards",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Original project context for @mubixdesign's AI recruiting pricing concept?",
+    "Would monthly/annual billing toggles be added above the cards in production?"
+  ]
+}

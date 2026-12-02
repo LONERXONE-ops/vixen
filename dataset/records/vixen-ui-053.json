@@ -1,0 +1,426 @@
+{
+  "id": "vixen-ui-053",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Forest-green project & task SaaS dashboard with hatched progress states and live time tracker (Donezo)",
+  "category": "dashboard / project management saas",
+  "source_files": [
+    "batch-05/img-07"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/645492559129937278/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'Donezo' top-left; no designer handle visible.",
+  "contains_third_party_content": "Illustrated user avatars and geometric project placeholder icons.",
+  "measured": {
+    "image_dimensions": "1600x1200",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FCFCFC",
+        "surface/tone (~65%, lum 0.97)"
+      ],
+      [
+        "#E5E5E7",
+        "surface/tone (~19.1%, lum 0.786)"
+      ],
+      [
+        "#010502",
+        "surface/tone (~2.4%, lum 0.001)"
+      ],
+      [
+        "#227D52",
+        "surface/tone (~1%, lum 0.155)"
+      ],
+      [
+        "#CACBCC",
+        "surface/tone (~0.9%, lum 0.598)"
+      ],
+      [
+        "#062708",
+        "surface/tone (~0.9%, lum 0.015)"
+      ],
+      [
+        "#154E32",
+        "saturated accent (~4.3%, sat 0.74)"
+      ],
+      [
+        "#237A4F",
+        "saturated accent (~1.7%, sat 0.71)"
+      ],
+      [
+        "#60BD91",
+        "saturated accent (~0.2%, sat 0.49)"
+      ]
+    ],
+    "color_roles": "Crisp white and pale off-white workspace anchored by deep forest-green (#17603B approx) primary surfaces/CTAs, fresh emerald/mint progress tones, diagonal grey hatch for pending states, and dark slate text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Page heading 'Dashboard'",
+        "role": "primary",
+        "bg": "#F8F8F8",
+        "fg": "#000000",
+        "ratio": 19.74,
+        "ratio_low": 19.74,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Subtitle 'Plan, prioritize, and accomplish your tasks'",
+        "role": "secondary",
+        "bg": "#F8F8F8",
+        "fg": "#778E83",
+        "ratio": 3.3,
+        "ratio_low": 3.02,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Primary CTA '+ Add Project' on forest green",
+        "role": "primary",
+        "bg": "#17583A",
+        "fg": "#FFFFFF",
+        "ratio": 8.42,
+        "ratio_low": 8.42,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Secondary CTA 'Import Data' on white",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#000E00",
+        "ratio": 19.74,
+        "ratio_low": 18.16,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Hero KPI '24' on dark green card",
+        "role": "primary",
+        "bg": "#28673A",
+        "fg": "#FFFFFF",
+        "ratio": 6.79,
+        "ratio_low": 6.79,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Hero KPI delta caption 'Increased from last month' on dark green",
+        "role": "secondary",
+        "bg": "#257448",
+        "fg": "#DFFF3A",
+        "ratio": 5.01,
+        "ratio_low": 4.74,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Time Tracker readout '01:24:08' on dark green",
+        "role": "primary",
+        "bg": "#062807",
+        "fg": "#FFFFFF",
+        "ratio": 16.02,
+        "ratio_low": 16.02,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Team status pill 'In Progress' (yellow on pale tint)",
+        "role": "secondary",
+        "bg": "#FFFEFD",
+        "fg": "#EDB127",
+        "ratio": 1.91,
+        "ratio_low": 1.81,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Clean rounded desktop SaaS shell framed on a light grey backdrop. Left off-white sidebar (~17% width) houses the green 'Donezo' logo, 'MENU' group ('Dashboard' active with a left green vertical indicator bar, filled green icon, and bold black text; 'Tasks' with dark-green '12+' count pill; Calendar; Analytics; Team), 'GENERAL' group (Settings, Help, Logout), and a dark-green wavy 'Download our Mobile App' promo card ('Get easy in another way', green 'Download' pill). Top bar features a pill search box ('Search task' + '⌘ F' keycap), mail/bell icons, and 'Totok Michael / tmichael20@mail.com'. Main content header pairs 'Dashboard' + subtitle with solid green '+ Add Project' and outlined 'Import Data' CTAs. Row 1 shows four KPI cards whose figures reconcile exactly: featured deep-green 'Total Projects 24' (+5), white 'Ended Projects 10' (+6), 'Running Projects 12' (+2), and 'Pending Project 2' ('On Discuss'), each with a top-right circular '↗' link. Row 2 holds three cards: 'Project Analytics' (7 pill-shaped bars S-S mixing solid dark/medium/mint green with diagonal grey hatch and a '74%' hover badge on Tuesday, but no Y-axis or legend), 'Reminders' ('Meeting with Arc Company / Time : 02.00 pm - 04.00 pm' + full-width dark-green 'Start Meeting' pill), and 'Project' list ('+ New' button + 5 dated deliverables). Row 3 holds three cards: 'Team Collaboration' ('+ Add Member' + 4 members with illustrated avatars, active task names, and color-tinted status pills: Completed, pale-yellow In Progress, red Pending), 'Project Progress' (semi-circular gauge '41% Project Ended'—matching 10/24—with green Completed, dark-green In Progress, and grey-hatched Pending arcs + matching legend), and a dark-green wavy 'Time Tracker' card ('01:24:08' with white Pause and red Stop circles).",
+    "hierarchy": "Bold 'Dashboard' header and '+ Add Project' CTA lead cleanly to the deep-green 'Total Projects 24' anchor card, balanced diagonally by the dark-green 'Time Tracker' widget at bottom right.",
+    "typography": "Modern geometric sans-serif with clean numerical spacing and crisp weight hierarchy; typeface unconfirmed. Minor English slips: 'Pending Project' (singular), 'On Discuss', 'Get easy in another way', and extra space in 'Time : 02.00 pm'.",
+    "iconography": "Consistent 1.5px outline icons in sidebar and header, filled active dashboard icon, uniform circular ↗ links, custom geometric project badges, and recognizable video/pause/stop glyphs.",
+    "materials": "Flat white elevated bento cards on a cool off-white shell, rich deep-green gradient with subtle organic wave lines on the Time Tracker and app-promo cards, and diagonal stripe hatch textures for pending segments.",
+    "background": "Cool pale off-white (#F6F7F7 approx) shell over a soft grey presentation frame."
+  },
+  "interpretation": {
+    "aesthetic": "Calm, trustworthy editorial-emerald SaaS design that feels organic yet structured.",
+    "implementation_notes": [
+      "Standard 12-column CSS Grid: 4 equal KPI cards (3 cols each), middle row (approx 5/3/4), bottom row (approx 5/4/3).",
+      "Semi-circular progress gauge and pill bar chart share one SVG `<pattern>` for the diagonal-striped pending state.",
+      "Live Time Tracker runs an interval state machine toggling Pause/Resume and Stop-to-log."
+    ],
+    "caveat": "Inferred from a single static high-resolution frame; modal forms, sidebar collapse, and interactive hover tooltips beyond '74%' are not shown."
+  },
+  "concept_work": {
+    "essence": "An unusually math-consistent project management dashboard anchored by deep forest-green accents and a cohesive hatched-pending visual language.",
+    "what_makes_it_work": [
+      "Rare cross-widget numerical integrity: 10 Ended + 12 Running + 2 Pending = 24 Total, and 10/24 ≈ 41% Ended in the radial gauge.",
+      "Diagonal hatch pattern works cleanly as a colorblind-safe cue across both Project Analytics bars and the Project Progress gauge.",
+      "Clear primary ('+ Add Project') vs secondary ('Import Data') button hierarchy plus '⌘ F' keyboard shortcut cue.",
+      "Diagonal dark-green balance (Total Projects top-left, Time Tracker bottom-right, app card bottom-left) frames the light workspace gracefully."
+    ],
+    "gaps_to_make_it_work": [
+      "Add a legend and Y-axis scale to 'Project Analytics' so users know what hatched bars vs solid green bars represent.",
+      "Darken the pale-yellow 'In Progress' pill text in Team Collaboration and brighten 'Increased from last month' on the dark-green KPI card for stronger contrast.",
+      "Polish non-native copy slips ('Pending Project' -> 'Pending Projects', 'On Discuss' -> 'In discussion', 'Get easy in another way' -> 'Track tasks on the go').",
+      "Keep the mobile-app promo dismissible so it does not occupy permanent sidebar space."
+    ]
+  },
+  "components": [
+    {
+      "name": "Grouped left sidebar + promo tile",
+      "role": "Primary MENU/GENERAL navigation, task count badge, and mobile app promo",
+      "states_shown": [
+        "active (green left bar + filled icon + bold)",
+        "badge (12+)",
+        "default"
+      ],
+      "connects_to": [
+        "Top search bar",
+        "Dashboard KPI row"
+      ]
+    },
+    {
+      "name": "Top search & profile bar",
+      "role": "Global task search ('⌘ F'), inbox/alerts, and user profile",
+      "states_shown": [
+        "placeholder + shortcut hint"
+      ],
+      "connects_to": [
+        "Grouped left sidebar + promo tile"
+      ]
+    },
+    {
+      "name": "4-card Project KPI strip",
+      "role": "Total, Ended, Running, and Pending project breakdown with ↗ links",
+      "states_shown": [
+        "featured dark-green card",
+        "default white cards",
+        "delta pills"
+      ],
+      "connects_to": [
+        "Project Progress radial gauge"
+      ]
+    },
+    {
+      "name": "Project Analytics weekly bar chart",
+      "role": "Day-by-day pill bars with hatched vs solid green states",
+      "states_shown": [
+        "active tooltip '74%' on Tue",
+        "solid green",
+        "hatched grey"
+      ],
+      "connects_to": [
+        "4-card Project KPI strip"
+      ]
+    },
+    {
+      "name": "Reminders & Project deliverable cards",
+      "role": "Immediate meeting launcher ('Start Meeting') and upcoming due-date list",
+      "states_shown": [
+        "default",
+        "'+ New' trigger"
+      ],
+      "connects_to": [
+        "Team Collaboration list"
+      ]
+    },
+    {
+      "name": "Team Collaboration feed",
+      "role": "Shows each member's active task and status pill",
+      "states_shown": [
+        "Completed",
+        "In Progress",
+        "Pending"
+      ],
+      "connects_to": [
+        "Project Progress radial gauge"
+      ]
+    },
+    {
+      "name": "Project Progress radial gauge",
+      "role": "Semi-circular 3-segment completion arc with legend",
+      "states_shown": [
+        "41% Completed / In Progress / Pending"
+      ],
+      "connects_to": [
+        "4-card Project KPI strip"
+      ]
+    },
+    {
+      "name": "Dark-wave Time Tracker widget",
+      "role": "Live elapsed session timer with Pause and Stop controls",
+      "states_shown": [
+        "running (01:24:08)"
+      ],
+      "connects_to": [
+        "Reminders & Project deliverable cards"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Deep forest-green primary surface and CTA token",
+      "Diagonal grey hatch texture for Pending/incomplete states",
+      "Uniform ↗ circular card drill-down buttons",
+      "Left-bar active navigation marker"
+    ],
+    "links": [
+      "Total Projects (24), Ended (10), Running (12), Pending (2) numerically drive the 41% Project Progress gauge.",
+      "The diagonal hatch texture consistently represents pending/unfilled work across both the bar chart and radial gauge."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Assemble modular bento widgets in CSS Grid with shared SVG hatch patterns for charts.",
+      "Bind KPI counts and the semi-circular gauge to a single aggregated project-status selector.",
+      "Upgrade status-pill contrast tokens (especially yellow 'In Progress') to meet >= 4.5:1."
+    ],
+    "risks": [
+      "Pale yellow status pills on light tints frequently fail WCAG contrast checks.",
+      "Missing legend on the weekly pill-bar chart leaves users guessing whether hatched bars mean zero logged hours or upcoming days."
+    ]
+  },
+  "pattern": {
+    "name": "Single-hue editorial SaaS bento with hatched pending states",
+    "use_when": [
+      "Project or team workspaces want a calm, trustworthy light-mode overview combining KPIs, live timer, reminders, and progress tracking."
+    ],
+    "avoid_when": [
+      "Complex Gantt scheduling or multi-project resource allocation requiring wide horizontal timelines."
+    ],
+    "must_preserve": [
+      "Cross-widget mathematical consistency between KPI cards and progress gauges.",
+      "Patterned (hatched) visual differentiation alongside color for colorblind safety.",
+      "Clear visual weight split between primary solid CTA and secondary outlined CTA."
+    ],
+    "free_to_vary": [
+      "Primary brand hue (forest green, navy, burgundy)",
+      "Bottom-right live utility widget (timer, pomodoro, sprint countdown)",
+      "Avatar style (illustrated vs photographic)"
+    ],
+    "adaptation_examples": [
+      "Freelance studio workspace pairing active client deliverables with a live billable Time Tracker.",
+      "Course/bootcamp operations dashboard tracking Enrolled, Graduated, Active, and Pending cohorts."
+    ],
+    "failure_modes": [
+      "Omitting chart legends/axes on stylized pill bar charts.",
+      "Using low-contrast pastel yellow text for 'In Progress' tags.",
+      "Leaving non-native copy slips in high-visibility KPI cards."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Immediately clear project and task management workspace uniting KPIs, reminders, collaboration, progress gauge, and live timer."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Balanced bento composition, refined forest-green palette, tasteful dark-green diagonal anchors, and clean spacing."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Rare cross-widget math consistency (10+12+2=24; 41% Ended), clear primary/secondary CTAs, and colorblind-safe hatching; minor deductions for missing Project Analytics legend/axis and copy slips ('On Discuss', 'Pending Project')."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Strong affordances including '⌘ F' shortcut, active nav bar, '74%' chart callout, live Pause/Stop timer, and status tags, though pale-yellow 'In Progress' text is low contrast."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Highly coherent card radii, uniform ↗ drill-down links, matching hatched-pending texture across charts, and unified forest-green tokens."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Fresh editorial forest-green palette paired with diagonal-hatched pending visuals and a dark-wave live Time Tracker."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 6.79:1; secondary text min 1.81:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 78,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 78,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-049",
+      "relation": "Project management SaaS dashboard with hatched chart bars"
+    },
+    {
+      "id": "vixen-ui-047",
+      "relation": "Light-mode sidebar dashboard with promo tile and team list"
+    }
+  ],
+  "lessons": [
+    "Reconciling mock numbers across KPI tiles and progress gauges (10+12+2=24; 10/24=41%) immediately elevates a dashboard concept from decorative to believable.",
+    "Diagonal stripe hatching is an effective non-color cue for pending states across both bar and radial charts—just remember to include a legend on every chart.",
+    "Verify contrast on small light-green captions over dark-green hero cards and pastel yellow status badges."
+  ],
+  "tags": [
+    "dashboard",
+    "saas",
+    "project-management",
+    "light-mode",
+    "forest-green",
+    "radial-gauge",
+    "time-tracker",
+    "bento"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What distinguishes the hatched bars from the solid green bars in 'Project Analytics'?"
+  ]
+}

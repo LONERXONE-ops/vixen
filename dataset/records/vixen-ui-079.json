@@ -1,0 +1,379 @@
+{
+  "id": "vixen-ui-079",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Cortex desktop AI workspace: full thread sidebar, mode-toggle composer, and starter cards",
+  "category": "ai-interface / desktop chat",
+  "source_files": [
+    "batch-05/img-35"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1065242118328964793/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "App name 'Cortex'; user account 'Emerson Sterling (sterlingr@gmail.com)'; footer mentions 'valerius community'. No designer handle visible.",
+  "contains_third_party_content": "Photographic portrait avatar for Emerson Sterling; soft lilac cloud wallpaper backdrop.",
+  "measured": {
+    "image_dimensions": "1872x1396",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FBFBFB",
+        "surface/tone (~74.4%, lum 0.965)"
+      ],
+      [
+        "#C6BAD4",
+        "surface/tone (~16.2%, lum 0.521)"
+      ],
+      [
+        "#E7D9E4",
+        "surface/tone (~5.2%, lum 0.72)"
+      ],
+      [
+        "#121212",
+        "surface/tone (~1.3%, lum 0.006)"
+      ],
+      [
+        "#DAC7FD",
+        "surface/tone (~0.2%, lum 0.629)"
+      ],
+      [
+        "#ABA5BB",
+        "surface/tone (~0.2%, lum 0.39)"
+      ]
+    ],
+    "color_roles": "Soft cool-grey sidebar and pure-white main rounded workspace over a lilac cloud backdrop; near-black primary CTAs ('+ New chat', 'Upgrade') and main headline; pastel lavender brand accent for the orb, greeting, active 'Deeper Research' pill, and voice button; pale neutral greys for helper descriptions and history timestamps.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Greeting 'Hello, Jackson'",
+        "role": "primary",
+        "bg": "#FEFDFE",
+        "fg": "#A890EA",
+        "ratio": 2.65,
+        "ratio_low": 2.54,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Headline 'How can I assist you today?'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#000000",
+        "ratio": 20.81,
+        "ratio_low": 20.81,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Sidebar CTA '+ New chat'",
+        "role": "primary",
+        "bg": "#111111",
+        "fg": "#FEFEFE",
+        "ratio": 18.72,
+        "ratio_low": 18.57,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active toggle 'Deeper Research'",
+        "role": "primary",
+        "bg": "#F3EDFF",
+        "fg": "#9983C5",
+        "ratio": 2.87,
+        "ratio_low": 2.83,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Starter card body 'Turn my meeting notes...'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#A8A8A8",
+        "ratio": 2.36,
+        "ratio_low": 2.32,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "History group 'Today'",
+        "role": "secondary",
+        "bg": "#F3F3F3",
+        "fg": "#ACACAC",
+        "ratio": 2.05,
+        "ratio_low": 1.89,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Desktop web application shell framed inside a rounded container over a soft purple-cloud wallpaper. Left sidebar (~21% width, light grey) stacks: lavender 4-dot icon + 'Cortex' + sidebar collapse icon, full-width black '+ New chat' CTA, 'Search' input with '⌘' shortcut badge, 4 nav links (Explore, Library, Files, History), chronological thread list grouped under 'Today' (3 items), 'Yesterday' (2 items), and '7 days' (5 items) with realistic productivity prompts, and a bottom user card (avatar, 'Emerson Sterling', 'sterlingr@gmail.com', logout icon). Right main white panel (~79% width) displays: top bar with 'Cortex ⌄' dropdown on left and overflow '...', link/share icon, 'Export chat' button, and solid black 'Upgrade' button on right; centered hero with translucent lavender glass ring orb, 'Hello, Jackson' (pastel lavender), and 'How can I assist you today?' (bold black); centered 2-zone prompt composer (upper white box with 'Ask me anything...', active lavender pill 'Deeper Research', image & lightbulb icons, right-aligned chip/globe icons and circular lavender mic button; lower lavender-tinted tray with 'Saved prompts' on left and 'Attach file' pill on right); 3 equal prompt-starter cards below ('Synthesize Data', 'Creative Brainstorm', 'Check Facts' with icons and 2-line sample prompts); bottom footer 'Join the valerius community for more insights Join Discord' and floating bottom-right translate ('文A') and help ('?') buttons.",
+    "hierarchy": "Centered bold headline and lavender orb establish immediate focus above the composer and 3 starter cards, while the left sidebar anchors thread navigation cleanly.",
+    "typography": "Crisp neo-grotesque sans-serif with clear weight hierarchy across display greeting, bold card titles, regular sidebar threads, and small light-grey metadata. Typeface unconfirmed.",
+    "iconography": "Consistent thin-stroke monochrome outline icons across sidebar, composer, and starter cards, with subtle lavender fills on brand and active-mode badges.",
+    "materials": "Flat light-grey sidebar, pure-white elevated main canvas with 1px hairline borders, soft lavender-tinted composer tray, and subtle card drop shadows.",
+    "background": "Softly blurred pastel lilac/peach cloud wallpaper outside the application window."
+  },
+  "interpretation": {
+    "aesthetic": "Clean, approachable modern light-mode productivity SaaS AI workspace.",
+    "implementation_notes": [
+      "Standard 2-column desktop app shell (fixed 240-260px collapsible sidebar + flexible main panel).",
+      "Composer nests a white textarea panel inside a softly tinted outer tray to cleanly house 'Saved prompts' and 'Attach file'."
+    ],
+    "caveat": "Inference based on static desktop mockup."
+  },
+  "concept_work": {
+    "essence": "A well-structured light-mode desktop AI workspace combining chronological thread history, keyboard search, an explicit deep-research composer tray, and domain-concrete starter cards.",
+    "what_makes_it_work": [
+      "Chronological sidebar history ('Today', 'Yesterday', '7 days') uses realistic workplace prompts, making the workspace immediately credible.",
+      "The two-tier composer cleanly separates active mode toggles ('Deeper Research' with border+fill+icon cue) from workflow utilities ('Saved prompts' and 'Attach file').",
+      "Three starter cards ('Synthesize Data', 'Creative Brainstorm', 'Check Facts') pair crisp icons with concrete, actionable example prompts rather than vague labels."
+    ],
+    "gaps_to_make_it_work": [
+      "Pastel lavender primary typography fails contrast: 'Hello, Jackson' measures 2.54-2.65:1 on white and active 'Deeper Research' measures 2.83-2.87:1 (both borderline CF1), while secondary starter-card descriptions (2.32-2.36:1) and 'Today' group headers (1.89-2.05:1) also fall below 3:1.",
+      "Persona and brand contradictions break polish: greeting says 'Hello, Jackson' while the logged-in account is 'Emerson Sterling', and the footer says 'Join the valerius community' inside an app branded 'Cortex'.",
+      "No text Submit/Send button appears in the composer (only a lavender voice mic), and 'Export chat' is enabled in the top bar even though the canvas is an empty new chat.",
+      "Two solid black buttons ('+ New chat' and 'Upgrade') compete visually at equal weight, and right-side composer icons (chip, globe) lack text labels or active cues."
+    ]
+  },
+  "components": [
+    {
+      "name": "Collapsible thread sidebar",
+      "role": "global nav, search, chronological chat history, and account switcher",
+      "states_shown": [
+        "expanded",
+        "populated history"
+      ],
+      "connects_to": [
+        "Main chat canvas"
+      ]
+    },
+    {
+      "name": "Top workspace header",
+      "role": "model switcher, share, export, and plan upgrade",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Prompt composer"
+      ]
+    },
+    {
+      "name": "Zero-state greeting & orb",
+      "role": "personalized welcome header",
+      "states_shown": [
+        "zero-state"
+      ],
+      "connects_to": [
+        "Prompt composer"
+      ]
+    },
+    {
+      "name": "Two-tier prompt composer",
+      "role": "query input, mode toggles, saved prompts, and file attachment",
+      "states_shown": [
+        "Deeper Research active",
+        "empty input"
+      ],
+      "connects_to": [
+        "Starter prompt cards"
+      ]
+    },
+    {
+      "name": "Starter prompt cards",
+      "role": "one-click example workflows",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Two-tier prompt composer"
+      ]
+    },
+    {
+      "name": "Utility FAB cluster",
+      "role": "language/translation and help triggers",
+      "states_shown": [
+        "idle"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "light neutral sidebar (#F7F7F9)",
+      "pure white main panel",
+      "pastel lavender accent",
+      "solid black primary CTAs",
+      "1px hairline borders",
+      "thin outline icons"
+    ],
+    "links": [
+      "Lavender hue links brand badge, orb, greeting, active 'Deeper Research' pill, and voice button into a single AI-accent layer.",
+      "Saved prompts and Attach file sit in an integrated lower tray directly attached to the composer container."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "CSS Grid / Flexbox desktop app shell with collapsible sidebar state and Cmd+K search modal.",
+      "Two-tier composer component supporting dynamic mic-to-send button swap on input, darker purple token (#5B3FD9+) for text contrast, and conditional rendering of 'Export chat' only inside active threads."
+    ],
+    "risks": [
+      "Using pastel brand lavender for typography on white causes WCAG contrast failures.",
+      "Unlabeled utility icons (chip, globe, lightbulb, image) inside the composer create ambiguity without tooltips."
+    ]
+  },
+  "pattern": {
+    "name": "Light-mode desktop AI workspace with two-tier composer",
+    "use_when": [
+      "Knowledge-worker desktop AI tools needing fast thread recall, research modes, saved prompt libraries, and file uploads"
+    ],
+    "avoid_when": [
+      "Compact mobile viewports without responsive drawer adaptation"
+    ],
+    "must_preserve": [
+      "Chronological thread grouping with keyboard-accessible search",
+      "Explicit active-state styling on mode toggles (border + fill + icon)",
+      "Concrete example copy inside starter cards"
+    ],
+    "free_to_vary": [
+      "Accent color (must maintain >= 4.5:1 for text)",
+      "Orb motif above greeting",
+      "Starter card count"
+    ],
+    "adaptation_examples": [
+      "Legal research assistant with 'Case Search' toggle, 'Saved clauses' tray, and contract-comparison starter cards.",
+      "Product-analytics copilot with 'SQL Mode' toggle, 'Saved queries', and CSV attachment tray."
+    ],
+    "failure_modes": [
+      "Setting display text in pastel accent hues on pure white",
+      "Mismatched user/brand names across greeting, profile card, and footer",
+      "Showing thread-specific actions ('Export chat') in an empty zero-state"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Desktop AI productivity workspace purpose, chronological thread history, research mode, and starter workflows are instantly clear."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean, airy desktop layout with disciplined spacing, crisp hairline cards, and refined lavender accents; deducted for pale pastel greeting contrast and muted secondary text."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Strong desktop AI chat architecture (chronological sidebar, model switcher, mode toggle, starter cards), weakened by persona/brand mismatches (Jackson/Emerson, Cortex/valerius), 'Export chat' on an empty screen, and missing text send button."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear navigation, Cmd search cue, active 'Deeper Research' state with non-color border/fill cues, saved prompts, and file attachment; loses a point for missing text-send affordance and unlabeled composer icons."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Layout grid, borders, radii, and icon weights are highly cohesive, but text consistency breaks across brand and user names."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Polished, familiar execution of the modern light-mode desktop AI workspace pattern."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.54:1; secondary text min 1.89:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 66,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": true,
+        "detail": [
+          "Greeting 'Hello, Jackson': 2.54-2.65:1",
+          "Active toggle 'Deeper Research': 2.83-2.87:1"
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 66,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-083",
+      "relation": "closely related light-mode desktop AI sidebar + orb + composer layout"
+    },
+    {
+      "id": "vixen-ui-076",
+      "relation": "minimalist light-mode prompt composer omitting text send button"
+    },
+    {
+      "id": "vixen-ui-075",
+      "relation": "dark-glow sci-fi assistant dashboard contrast"
+    }
+  ],
+  "lessons": [
+    "Reserve pastel brand hues for tinted fills and decorative orbs—darken the same hue significantly when applying it to typography on white.",
+    "Cross-check identity tokens across every zone of a desktop shell (greeting name, bottom-left profile card, header logo, and footer community link).",
+    "Hide or disable thread-dependent actions like 'Export chat' on empty zero-state screens.",
+    "A two-tier composer tray ('Saved prompts' + 'Attach file' below the input box) cleanly expands workflow capability without cluttering the main text area."
+  ],
+  "tags": [
+    "ai-interface",
+    "desktop",
+    "light-mode",
+    "sidebar",
+    "thread-navigation",
+    "prompt-composer",
+    "starter-cards",
+    "saas"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Why do the greeting ('Jackson') and profile ('Emerson Sterling'), as well as 'Cortex' and 'valerius', disagree?",
+    "How does an active multi-turn conversation with 'Deeper Research' streaming progress render in the main pane?"
+  ]
+}

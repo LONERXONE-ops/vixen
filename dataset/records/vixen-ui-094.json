@@ -1,0 +1,362 @@
+{
+  "id": "vixen-ui-094",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Monochrome three-tier SaaS pricing with elevated pitch-black Pro card",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-50"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/868772584414735933/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "4096x2955",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E7E7E7",
+        "surface/tone (~84.5%, lum 0.799)"
+      ],
+      [
+        "#070707",
+        "surface/tone (~11.3%, lum 0.002)"
+      ],
+      [
+        "#222222",
+        "surface/tone (~1.6%, lum 0.016)"
+      ],
+      [
+        "#CCCCCC",
+        "surface/tone (~0.5%, lum 0.602)"
+      ],
+      [
+        "#575757",
+        "surface/tone (~0.3%, lum 0.095)"
+      ],
+      [
+        "#A7A8A8",
+        "surface/tone (~0.2%, lum 0.389)"
+      ]
+    ],
+    "color_roles": "Strict monochrome light/dark polarity system: soft light-grey canvas, near-white Starter and Enterprise cards with subtle white pill buttons, anchored by an elevated pitch-black Pro card with a crisp solid-white CTA pill.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section headline 'Plans for your need'",
+        "role": "primary",
+        "bg": "#E7E7E7",
+        "fg": "#000000",
+        "ratio": 16.97,
+        "ratio_low": 16.97,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active toggle 'Monthly' (white on black)",
+        "role": "primary",
+        "bg": "#191919",
+        "fg": "#FFFFFF",
+        "ratio": 17.62,
+        "ratio_low": 17.62,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Inactive toggle 'Anually' (dark on white)",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#1B1B1B",
+        "ratio": 17.09,
+        "ratio_low": 12.87,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Pro price '$24' (white on black)",
+        "role": "primary",
+        "bg": "#0C0C0C",
+        "fg": "#FFFFFF",
+        "ratio": 19.59,
+        "ratio_low": 19.59,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Pro badge 'Popular' (light grey on dark pill)",
+        "role": "primary",
+        "bg": "#232323",
+        "fg": "#DADADA",
+        "ratio": 11.17,
+        "ratio_low": 8.93,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Starter CTA 'Started Now' (black on white pill)",
+        "role": "primary",
+        "bg": "#F0F1F3",
+        "fg": "#0F1012",
+        "ratio": 16.85,
+        "ratio_low": 12.68,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Pro subtitle 'For Pro most advance reliability.' (grey on black)",
+        "role": "secondary",
+        "bg": "#080808",
+        "fg": "#CFCFCF",
+        "ratio": 12.92,
+        "ratio_low": 10.66,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Centered three-column monochrome pricing section on a soft neutral light-grey canvas. Header stack: soft-shadow white eyebrow pill 'Pricing', bold black headline 'Plans for your need', grey subtitle 'We have actually analyse the business need, and created a pricing that suits you.', and a white segmented pill toggle ('Monthly' active in solid black pill with white text | 'Anually' [misspelled] on white). Below sit three rounded vertical cards, each carrying an identical abstract two-comma/swirl icon top-left: Left card 'Starter' (light off-white surface, 'For Starter most advance reliability.', '$0 /month', soft-shadow white pill CTA 'Started Now' [grammatical typo], divider, 'Features' + 3 items: 'Unlimited updates and products', 'Custom permission', 'Custom infrastructure'). Center card 'Pro' (taller elevated pitch-black card with dark-grey 'Popular' pill top-right, 'For Pro most advance reliability.', '$24 /month', bright white pill CTA 'Subscribe Now', 'Features' + 4 items adding 'Custom updates'). Right card 'Enterprise' (light off-white surface, 'For Enterprise most advance reliability.', '$49 /month', soft-shadow white pill CTA 'Subscribe Now', 'Features' + 5 items adding 'Custom update' [singular] and 'Custom Animations').",
+    "hierarchy": "Bold headline, black-pill Monthly toggle, elevated pitch-black Pro card with bright white CTA, then flanking white Starter and Enterprise cards.",
+    "typography": "Clean geometric grotesque sans-serif with bold display prices and tidy feature spacing. Pervasive spelling/grammar errors appear across core UI labels ('Anually', 'Started Now', 'actually analyse', 'most advance reliability'). Typeface unconfirmed.",
+    "iconography": "Identical abstract swirl mark repeated on all three cards (black on light cards, white on dark card) and uniform thin-stroke circular checkmarks on every feature row.",
+    "materials": "Soft-neumorphic elevated white pills and crisp matte cards over light grey; stark pitch-black matte surface for the featured Pro card.",
+    "background": "Soft neutral light grey."
+  },
+  "interpretation": {
+    "aesthetic": "Stark monochrome minimalist SaaS pricing inspired by modern black-and-white developer brands, relying on full light/dark inversion rather than chromatic accents.",
+    "implementation_notes": [
+      "Elevating the dark Pro card by ~24px vertically and inverting its background creates dramatic focal gravity without introducing any brand hue.",
+      "Subtle soft shadows give white-on-white flanking CTA pills physical affordance."
+    ],
+    "caveat": "Inference from static concept shot; annual pricing numbers, hover states, and responsive stacking are not shown."
+  },
+  "concept_work": {
+    "essence": "Zero-hue monochrome three-tier pricing using full pitch-black surface inversion and height elevation to anchor the recommended Pro plan.",
+    "what_makes_it_work": [
+      "Pitch-black Pro card on a light-grey canvas creates instant, unmistakable focal anchoring without relying on brand color.",
+      "Crisp bright-white CTA pill inside the black card wins visual priority effortlessly over the soft-shadow flanking buttons.",
+      "Clean whitespace, generous card padding, and strong price-numeral scale deliver immediate visual polish."
+    ],
+    "gaps_to_make_it_work": [
+      "Spelling and grammar errors appear in primary interactive controls: 'Anually' (Annually) in the billing toggle and 'Started Now' (Start Now) on the Starter CTA.",
+      "Broken template copy repeats across header and all three subtitles ('We have actually analyse the business need', 'For Starter/Pro/Enterprise most advance reliability.').",
+      "Tier value logic makes little economic sense: '$0 /month' Starter already promises 'Unlimited updates and products' and 'Custom infrastructure', while '$24' Pro adds redundant 'Custom updates' and '$49' Enterprise adds 'Custom Animations'.",
+      "Minor list inconsistencies ('Custom updates' plural on Pro vs. 'Custom update' singular on Enterprise; capitalized 'Custom Animations') and no annual discount badge."
+    ]
+  },
+  "components": [
+    {
+      "name": "Monochrome billing toggle",
+      "role": "Monthly/Annually segmented switch",
+      "states_shown": [
+        "Monthly active (black pill)"
+      ],
+      "connects_to": [
+        "Light pricing cards",
+        "Inverted Pro card"
+      ]
+    },
+    {
+      "name": "Light pricing card",
+      "role": "flanking tier offer (Starter, Enterprise)",
+      "states_shown": [
+        "default off-white"
+      ],
+      "connects_to": [
+        "Soft-shadow white CTA pill",
+        "Features list"
+      ]
+    },
+    {
+      "name": "Inverted Pro card",
+      "role": "elevated pitch-black focal tier",
+      "states_shown": [
+        "Popular badge + elevated dark fill"
+      ],
+      "connects_to": [
+        "High-contrast white CTA pill",
+        "Features list"
+      ]
+    },
+    {
+      "name": "Card tier icon",
+      "role": "brand mark repeated across tiers",
+      "states_shown": [
+        "black on light",
+        "white on black"
+      ],
+      "connects_to": [
+        "Light pricing card",
+        "Inverted Pro card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "achromatic black/white/grey surface polarity pair",
+      "soft-elevated white pill buttons and eyebrow badge",
+      "24px–28px rounded card shells",
+      "thin-stroke circular checkmark icons"
+    ],
+    "links": [
+      "Active black pill in the billing toggle echoes the pitch-black Pro card directly beneath it.",
+      "Card icon and text tokens cleanly invert between light flanking cards and the dark center card."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "3-column CSS Grid with theme class (`.tier-dark`) swapping surface, foreground, border, and CTA elevation tokens.",
+      "Vertical elevation offset (~-24px) on the center Pro card with crisp shadow separation.",
+      "Proofread all interactive labels and define real progressive tier entitlements before shipping."
+    ],
+    "risks": [
+      "White-on-off-white flanking buttons rely heavily on subtle drop shadows for boundary clarity and should carry a crisp 1px border (#D4D4D8) for accessibility.",
+      "Dark-grey 'Popular' badge on a pitch-black card can drop to borderline contrast if the badge text is muted."
+    ]
+  },
+  "pattern": {
+    "name": "Monochrome inverted-center 3-tier SaaS pricing",
+    "use_when": [
+      "Minimalist, editorial, or developer-focused products that prefer stark black-and-white contrast over chromatic brand fills",
+      "Anchoring one dominant self-serve middle plan cleanly in light mode"
+    ],
+    "avoid_when": [
+      "Brand identity depends on warm or expressive color coding across multiple product tiers",
+      "White-on-white secondary buttons lack sufficient border contrast for low-vision users"
+    ],
+    "must_preserve": [
+      "Stark surface inversion and vertical elevation on the recommended center card",
+      "Visible 1px border (not shadow alone) on white flanking CTA pills",
+      "Proofread control labels and genuinely escalating tier value"
+    ],
+    "free_to_vary": [
+      "Subtle background warmth (cool grey vs. warm stone)",
+      "Distinct icons per tier instead of repeating one mark three times",
+      "Adding a 'Save X%' badge beside 'Annually'"
+    ],
+    "adaptation_examples": [
+      "Adding crisp 1px borders to Starter/Enterprise CTAs, differentiating the three tier icons, fixing 'Annually' + 'Start Free', and replacing generic bullets with real quotas.",
+      "Inverting the entire section for dark mode (charcoal flanking cards + bright white center card)."
+    ],
+    "failure_modes": [
+      "Typos inside primary interactive buttons and toggles ('Anually', 'Started Now')",
+      "Giving away 'Unlimited' and 'Custom infrastructure' on the $0 tier so paid tiers look redundant",
+      "Low-contrast white-on-off-white secondary buttons disappearing on low-contrast monitors"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Visually unmistakable monochrome three-tier pricing layout, though broken grammar and nonsensical feature scaling reduce real-world readiness."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp high-contrast monochrome composition with strong vertical elevation on the pitch-black Pro card, generous whitespace, and clear price hierarchy."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Strong visual anchoring (inverted Pro card, 'Popular' pill, segmented toggle), undermined by typos in primary controls ('Anually', 'Started Now'), broken template subtitles ('most advance reliability'), and illogical entitlements ('$0' includes 'Unlimited updates' and 'Custom infrastructure' while '$49' Enterprise adds 'Custom Animations')."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Toggle state, focal tier, and CTA placement are immediately legible, though ungrammatical control labels, missing annual discount cue, and soft-bordered white flanking buttons weaken clarity."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Visual tokens (radii, shadows, monochrome polarity, type scale) are clean, but copy slips ('Custom updates' vs. 'Custom update', capitalized 'Custom Animations') and identical repeated tier icons reduce coherence."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar monochrome inverted-center pricing pattern executed with clean minimalist restraint."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 8.93:1; secondary text min 10.66:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 64,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 64,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-091",
+      "relation": "elevated color-inverted center card in 3-tier pricing"
+    },
+    {
+      "id": "vixen-ui-089",
+      "relation": "full surface polarity inversion to highlight one tier"
+    },
+    {
+      "id": "vixen-ui-088",
+      "relation": "minimal light-mode three-tier pricing cards"
+    }
+  ],
+  "lessons": [
+    "Monochrome black-on-light surface inversion anchors a recommended pricing tier as forcefully as saturated brand color—no rainbow palette needed.",
+    "Always pair soft-shadow white secondary buttons with a crisp visible border so their clickable boundary does not dissolve on bright displays.",
+    "Proofread every primary control ('Annually', 'Start Now') and check economic sanity across tiers before publishing a pricing concept."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "saas",
+    "three-tier",
+    "monochrome",
+    "polarity-inversion",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What product category is this pricing section intended for (given 'Custom infrastructure' alongside 'Custom Animations')?"
+  ]
+}

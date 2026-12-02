@@ -1,0 +1,335 @@
+{
+  "id": "vixen-ui-112",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "WebContainers developer bento: crisp 2x2 hairline-bordered technical feature grid",
+  "category": "bento grid / developer product section",
+  "source_files": [
+    "batch-05/img-69"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1063342162020814423/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Product name 'WebContainer' / 'WebContainers' referenced in card descriptions",
+  "contains_third_party_content": "Ecosystem logos: npm, pnpm, Yarn, Chrome, Brave, Edge, Firefox, Safari, Solid/Remix/Astro/Next.js/Nuxt/Svelte, Ruby, Python, WebAssembly (WA).",
+  "measured": {
+    "image_dimensions": "1200x1115",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FEFEFE",
+        "surface/tone (~88.5%, lum 0.991)"
+      ],
+      [
+        "#E9EAF6",
+        "surface/tone (~5%, lum 0.828)"
+      ],
+      [
+        "#D5D6D8",
+        "surface/tone (~0.5%, lum 0.67)"
+      ],
+      [
+        "#FADCD8",
+        "surface/tone (~0.6%, lum 0.764)"
+      ],
+      [
+        "#76767A",
+        "surface/tone (~0.2%, lum 0.183)"
+      ],
+      [
+        "#A6A7AB",
+        "surface/tone (~0.1%, lum 0.387)"
+      ]
+    ],
+    "color_roles": "Pure crisp white cards and canvas separated solely by ultra-fine light-grey 1px borders; vibrant multi-color ecosystem brand marks float over whisper-quiet grey/violet diagrammatic backdrops, paired with high-contrast charcoal headings and medium-slate body text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Heading 'Run native package managers'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#2F2F36",
+        "ratio": 13.2,
+        "ratio_low": 12.65,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Body 'Run the native versions...'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#5E5E63",
+        "ratio": 6.44,
+        "ratio_low": 5.82,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Heading 'Full browser support'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#2F2F36",
+        "ratio": 13.25,
+        "ratio_low": 12.74,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Body 'Run WebContainer in all major...'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#5F5F64",
+        "ratio": 6.3,
+        "ratio_low": 5.71,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Heading 'Run Wasm out of the box'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#2F2F36",
+        "ratio": 13.26,
+        "ratio_low": 12.79,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Heading 'All major frameworks'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#2F2F36",
+        "ratio": 13.26,
+        "ratio_low": 12.78,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Strictly symmetric 2x2 feature card grid on a pure white background with uniform ~16px gutters, hairline ~1px light-grey borders, and consistent ~14px corner radii. Every card shares an identical internal layout: top ~65% holds a custom technical diagram/badge composition, bottom ~35% holds a crisp 1-line bold heading and a 2-line body description. Top-left ('Run native package managers') floats npm, pnpm, and Yarn circular badges over a faint grey grid; top-right ('Full browser support') floats 5 browser logos over a ghosted wireframe browser window; bottom-left ('All major frameworks') fans six pastel-tinted translucent terminal windows ('>_') stamped with framework icons; bottom-right ('Run Wasm out of the box') centers Ruby, Python, and WebAssembly ('WA') badges over concentric lavender rings and a dotted circle matrix.",
+    "hierarchy": "Equal-weight 2x2 grid gives all four capabilities identical structural prominence; colorful centered brand badges draw initial focus in each tile, immediately guiding the eye downward to the bold left-aligned heading and concise body copy.",
+    "typography": "Clean modern UI sans-serif (Inter-like) with crisp semibold dark charcoal titles and regular slate-grey 2-line descriptions; inline package names (`npm`, `pnpm`, `yarn`) appear in subtle monospace styling on card 1. Typeface unconfirmed.",
+    "iconography": "Full-color official developer ecosystem logos (package managers, browsers, web frameworks, languages, Wasm) plus minimalist terminal prompt glyphs ('>_').",
+    "materials": "Flat pure-white cards with 1px hairline borders, soft diffused glow halos behind glossy circular badges, translucent pastel glass terminal cards, and faint geometric line backdrops.",
+    "background": "Pure solid white (#FFFFFF)."
+  },
+  "interpretation": {
+    "aesthetic": "Precision developer-platform marketing bento (Vercel/Linear/StackBlitz school of technical minimalism).",
+    "implementation_notes": [
+      "Simple `grid-template-columns: repeat(2, 1fr)` collapsing cleanly to `1fr` on mobile with zero complex span math.",
+      "Low-opacity diagrammatic backgrounds (ghosted browser chrome, faint grid, dotted circle matrix) anchor colorful third-party logos without competing with body text."
+    ],
+    "caveat": "Inference from static webpage feature section capture."
+  },
+  "concept_work": {
+    "essence": "Pairing whisper-quiet hairline white cards with bespoke diagrammatic backdrops lets 18+ colorful third-party developer logos coexist cleanly with benchmark technical readability.",
+    "what_makes_it_work": [
+      "Zero wasted words: every card hits the exact 1-line heading + 2-line copy cadence, maintaining immaculate horizontal text alignment across both columns.",
+      "Each illustration communicates its technical point instantaneously—familiar ecosystem icons prove compatibility faster than text ever could.",
+      "Hairline borders and airy white padding prevent 18 colorful brand logos from feeling like a cluttered NASCAR logo wall."
+    ],
+    "gaps_to_make_it_work": [
+      "Strict equal-size 2x2 symmetry sacrifices the focal-anchor hierarchy of asymmetric bentos—no single capability is elevated as the headline differentiator.",
+      "Zero interactive entry points (no 'Read docs', 'Try template', or clickable framework badges) are indicated.",
+      "Subtle background density imbalance: bottom-right's concentric lavender rings and dotted circles carry noticeably heavier visual ink than top-left's barely visible grey grid."
+    ]
+  },
+  "components": [
+    {
+      "name": "Package manager feature card",
+      "role": "capability proof with floating glossy npm/pnpm/yarn badges",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Browser support feature card",
+      "role": "compatibility proof with 5 browser icons over wireframe chrome",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Frameworks feature card",
+      "role": "fanned translucent terminal windows ('>_') with framework logos",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Wasm runtime feature card",
+      "role": "Ruby/Python/Wasm badges over concentric ripple backdrop",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pure white surface + 1px hairline border",
+      "uniform ~14px card radius and ~16px gutter",
+      "65/35 vertical art-to-copy ratio per tile",
+      "charcoal semibold heading + slate regular body + subtle monospace inline code"
+    ],
+    "links": [
+      "Consistent 1-line heading + 2-line copy height aligns baselines horizontally across left and right cards.",
+      "Faint structural motifs (grid, browser frame, terminal window, concentric matrix) unify four distinct ecosystem illustrations."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Symmetric 2-column CSS Grid (`repeat(2, minmax(0, 1fr))`) with `1px solid #EAECEF` hairline borders",
+      "SVG diagrammatic layers with radial fade masks (`mask-image: radial-gradient(...)`) beneath crisp SVG ecosystem logos",
+      "Single-column stack below 768px with preserved 16:10 illustration aspect ratio"
+    ],
+    "risks": [
+      "Longer localized copy (e.g., German) could wrap titles to 2 lines and break horizontal baseline alignment unless flex `mt-auto` anchors copy cleanly",
+      "Third-party logos must stay current as ecosystem branding evolves"
+    ]
+  },
+  "pattern": {
+    "name": "Hairline-bordered 2x2 developer ecosystem bento",
+    "use_when": [
+      "Developer tools, SDKs, and cloud infrastructure pages communicating 4 co-equal technical capabilities backed by ecosystem logos"
+    ],
+    "avoid_when": [
+      "One flagship feature needs dominant hero weighting over supporting capabilities"
+    ],
+    "must_preserve": [
+      "Ultra-clean white surface + 1px hairline border to neutralize multi-color ecosystem logos",
+      "Strict 1-line heading + 2-line description length parity across rows",
+      "Faded diagrammatic backdrops (grids, wireframes, terminals) that ground floating logos"
+    ],
+    "free_to_vary": [
+      "light vs dark hairline theme",
+      "addition of subtle top-right external-doc links on hover",
+      "2x2 vs 3x2 grid count"
+    ],
+    "adaptation_examples": [
+      "Database/ORM docs page: drivers, edge runtimes, cloud providers, and migration tools in 4 hairline cards.",
+      "CI/CD platform section: Git providers, container registries, test runners, and deploy targets."
+    ],
+    "failure_modes": [
+      "Inconsistent copy lengths breaking row baseline alignment",
+      "Heavy background gradients clashing with colorful third-party brand logos",
+      "Uncentered or inconsistently scaled SVG icons"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 5,
+        "weight": 15,
+        "points": 15,
+        "evidence": [
+          "Communicates four concrete WebContainers technical capabilities (package managers, browsers, frameworks, Wasm) in seconds for a developer audience."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Immaculate typography alignment, hairline refinement, and clean custom illustrations; slight optical density variance between top-left and bottom-right backdrops."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Textbook developer-product feature grid with accurate inline code formatting and concise technical claims; lacks per-card doc links."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Effortlessly scannable informational section, though purely static with no interactive links, hover previews, or CTAs shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Borders, radii, gutters, 65/35 art-to-copy split, and 1-line/2-line text rhythm are impeccably uniform across all four cards."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Refined, high-craft execution of the established modern developer hairline-card convention (fanned translucent terminals add nice polish)."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 12.65:1; secondary text min 5.71:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 82,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 82,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-109",
+      "relation": "white-card editorial feature grid showcasing distinct capabilities"
+    },
+    {
+      "id": "vixen-ui-105",
+      "relation": "neutral-surface bento letting visual assets supply all color"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "contrast against art-led asymmetric dark bento"
+    }
+  ],
+  "lessons": [
+    "When showcasing 15+ multi-colored third-party logos, a pure-white 1px-hairline bento with faint faded wireframes prevents visual chaos better than colored cards.",
+    "Enforcing strict 1-line title + 2-line description discipline keeps symmetric feature grids scanning like a Swiss timetable.",
+    "Balance background-pattern ink weight across tiles—check that concentric rings or grids feel optically equivalent from card to card."
+  ],
+  "tags": [
+    "bento",
+    "developer-tools",
+    "2x2-grid",
+    "light-mode",
+    "hairline-border",
+    "webcontainers",
+    "feature-grid"
+  ],
+  "open_questions": [
+    "Creator confirmation (StackBlitz WebContainers marketing site section)?"
+  ]
+}

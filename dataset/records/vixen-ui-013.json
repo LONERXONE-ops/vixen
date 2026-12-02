@@ -85,7 +85,7 @@
     "Original interaction video available?"
   ],
   "id": "vixen-ui-013",
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "type": "concept",
   "discipline": "ui-design",
   "creator": null,
@@ -172,7 +172,7 @@
       "purpose": {
         "score": 4,
         "weight": 15,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "The component's job (navigate between a set of tools) and its clone-ready packaging are clear."
         ],
@@ -181,7 +181,7 @@
       "visual": {
         "score": 3,
         "weight": 20,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "Clean and spacious but the strip has almost no contrast with the page, weakening the container."
         ],
@@ -190,7 +190,7 @@
       "discipline": {
         "score": 3,
         "weight": 20,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "Dock magnification is a desktop-OS metaphor; labels, focus and touch behavior are not addressed."
         ],
@@ -199,7 +199,7 @@
       "usability": {
         "score": 2,
         "weight": 15,
-        "points": 6.0,
+        "points": 6,
         "evidence": [
           "Only the hover state is shown; no active, focus, touch or overflow states."
         ],
@@ -208,7 +208,7 @@
       "consistency": {
         "score": 4,
         "weight": 10,
-        "points": 8.0,
+        "points": 8,
         "evidence": [
           "Uniform tile size, radius and spacing across the row."
         ],
@@ -217,7 +217,7 @@
       "originality": {
         "score": 4,
         "weight": 10,
-        "points": 8.0,
+        "points": 8,
         "evidence": [
           "Applying the OS dock to site navigation is a distinctive, motion-led idea."
         ],
@@ -226,20 +226,95 @@
       "accessibility": {
         "score": 3,
         "weight": 10,
-        "points": 6.0,
+        "points": 6,
         "evidence": [
           "Scored on conservative values: primary text min 8.5:1; secondary text min 2.53:1; icon min n/a:1; non-color state cue: True."
         ],
         "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
       }
     },
-    "raw_total": 64.0,
+    "raw_total": 64,
     "critical_failures": [],
     "cf1_watchlist": [],
-    "final_total": 64.0,
+    "final_total": 64,
     "cap_applied": false,
     "readiness": "B",
     "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
     "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
-  }
+  },
+  "components": [
+    {
+      "name": "Dock strip container",
+      "role": "horizontal rail holding 11 square app tiles",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "App tiles"
+      ]
+    },
+    {
+      "name": "App tiles (11 brand icons)",
+      "role": "icon-based navigation items with distance-based hover magnification",
+      "states_shown": [
+        "default",
+        "hovered (Webflow enlarged)"
+      ],
+      "connects_to": [
+        "Dock strip container",
+        "Floating tooltip label"
+      ]
+    },
+    {
+      "name": "Floating tooltip label",
+      "role": "reveals destination name above hovered tile",
+      "states_shown": [
+        "visible on hover"
+      ],
+      "connects_to": [
+        "App tiles"
+      ]
+    },
+    {
+      "name": "Showcase page chrome",
+      "role": "header wordmark, link, footer index, and Clone button",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Dock strip container"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "uniform rounded-square tile geometry",
+      "warm neutral grey page ground",
+      "high-contrast white tooltip pill"
+    ],
+    "links": [
+      "Hovered tile enlargement triggers the aligned tooltip label directly above it.",
+      "Uniform resting tile grid anchors the eye while pointer distance drives scale."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Pointer-distance scaling via JS/CSS transforms with neighbor falloff",
+      "Positioned tooltip anchored to active/focused tile",
+      "prefers-reduced-motion static fallback"
+    ],
+    "risks": [
+      "Hover-only labels exclude keyboard and touch users",
+      "Dock strip barely separates from the page background",
+      "Scaling tiles risk layout shift if not transform-isolated",
+      "Footer index text measures ~2.5-2.8:1"
+    ]
+  },
+  "related": [
+    {
+      "id": "vixen-ui-040",
+      "relation": "desktop dock interaction metaphor"
+    }
+  ]
 }

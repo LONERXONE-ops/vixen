@@ -1,0 +1,343 @@
+{
+  "id": "vixen-ui-064",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "FinSight monochrome mobile wallet: obsidian balance card and floating pill nav",
+  "category": "mobile fintech / digital wallet",
+  "source_files": [
+    "batch-05/img-18"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/221380137940880794/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "'FinSight' logo top-left (card reads 'Finsight') and '/Orbo Studio' top-right.",
+  "contains_third_party_content": "Visa logo, Uber/Spotify/Amazon brand names (generic category icons), user portrait photo.",
+  "measured": {
+    "image_dimensions": "2731x4096",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#1A1418",
+        "surface/tone (~59.2%, lum 0.008)"
+      ],
+      [
+        "#F8F8FA",
+        "surface/tone (~23%, lum 0.938)"
+      ],
+      [
+        "#030303",
+        "surface/tone (~2.6%, lum 0.001)"
+      ],
+      [
+        "#373338",
+        "surface/tone (~4%, lum 0.034)"
+      ],
+      [
+        "#585658",
+        "surface/tone (~1%, lum 0.094)"
+      ],
+      [
+        "#A5A3A5",
+        "surface/tone (~0.9%, lum 0.37)"
+      ]
+    ],
+    "color_roles": "Monochrome luxury palette: warm alabaster-white screen canvas, matte obsidian-black virtual card, solid black circular action badges and active nav pill, with muted neutral greys for metadata.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "User name 'Jane Cooper'",
+        "role": "primary",
+        "bg": "#F3F4FA",
+        "fg": "#0F131F",
+        "ratio": 16.83,
+        "ratio_low": 16.03,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card label 'Current Balance' on dark card",
+        "role": "secondary",
+        "bg": "#231C24",
+        "fg": "#878187",
+        "ratio": 4.38,
+        "ratio_low": 4,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Metallic balance '$12505.58' on dark card",
+        "role": "primary",
+        "bg": "#241C24",
+        "fg": "#E6E5E7",
+        "ratio": 13.19,
+        "ratio_low": 12.1,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card expiry '10/28' on dark card",
+        "role": "secondary",
+        "bg": "#221B21",
+        "fg": "#E4DEE2",
+        "ratio": 12.72,
+        "ratio_low": 11.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Action tile label 'Send'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#363F4E",
+        "ratio": 10.57,
+        "ratio_low": 9.71,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction title 'Uber Ride'",
+        "role": "primary",
+        "bg": "#F9F7F6",
+        "fg": "#313948",
+        "ratio": 10.84,
+        "ratio_low": 10.12,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Moody dark plum-charcoal showcase backdrop with 'FinSight' top-left, '/Orbo Studio' top-right, and oversized metallic-gradient 'Fintech App' display text behind a single centered black-bezeled iPhone. Screen canvas is warm off-white: iOS status bar '10:02', circular portrait avatar, 'Good Morning' / 'Jane Cooper', circular bell button with tiny red unread dot. Section title 'My Wallet' above a large rounded matte-black virtual card ('Finsight' in muted grey, white 'VISA', 'Current Balance' in muted grey, metallic silver-grey gradient '$12505.58', '**** **** **** 6925', 'Exp.Date 10/28'). Below: 3 equal white rounded action tiles—'Send' (black circle with up-right arrow), 'Request' (black circle with down-left arrow), 'Add Fund' (black circle with card+ icon). Below: 'Transaction' + 'View All' with 3 rows—'Uber Ride' ('Transport · May 29', '$8.75'), 'Spotify Premium' ('Entertainment · May 15', '$19.99'), and 'Amazon Purchase' ('Shopping · May 3', '$120.00'), whose subtitle is partially overlapped by a floating white pill bottom tab bar containing 4 unlabeled icons (Home active inside a solid dark pill, Chart, Wallet, Profile).",
+    "hierarchy": "The dark obsidian card anchors the screen immediately, followed by the 3 quick-action tiles, transaction rows, and floating pill nav.",
+    "typography": "Clean geometric sans-serif; metallic gradient fill on the hero balance figure reduces perceived weight and legibility. Typeface unconfirmed.",
+    "iconography": "Crisp white glyphs inside solid black circles for actions, fine-stroke outline icons for transaction categories and inactive nav tabs.",
+    "materials": "Matte obsidian card with subtle warm radial highlight, soft warm-white tiles with minimal elevation, and floating white pill dock.",
+    "background": "Dark charcoal-plum presentation backdrop with subtle ambient glow."
+  },
+  "interpretation": {
+    "aesthetic": "Luxury minimalist monochrome fintech—reminiscent of metal credit cards and neo-editorial hardware presentation.",
+    "implementation_notes": [
+      "Hero balance metallic effect uses background-clip: text with a horizontal grey-to-white linear gradient.",
+      "Floating bottom pill uses position: sticky/fixed with rounded-full container and soft ambient shadow."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Strips a mobile wallet home screen to an understated monochrome system—one obsidian card, three quick actions, and a clean ledger—where visual restraint carries the brand.",
+    "what_makes_it_work": [
+      "Disciplined monochrome contrast (obsidian card against warm off-white canvas) creates immediate focal hierarchy without relying on loud gradients.",
+      "Three generously sized action tiles ('Send', 'Request', 'Add Fund') give core wallet tasks clear touchable prominence.",
+      "Solid dark pill behind the active Home icon provides an unmistakable non-color active indicator."
+    ],
+    "gaps_to_make_it_work": [
+      "Metallic gradient on '$12505.58' stays legible at its bright edge (~12.1:1 peak) but fades unevenly across digits, while muted grey card labels ('Current Balance' ~4.0-4.38:1, 'Finsight') sit below AA large/small targets.",
+      "Missing thousands comma in '$12505.58' and missing minus signs ('-') on expense rows ('$8.75', '$19.99', '$120.00') break basic financial scannability.",
+      "Floating bottom pill overlaps and clips the 3rd transaction's metadata ('Shopping · May 3') with no fade mask or bottom scroll inset.",
+      "Icon-only bottom nav omits labels, minor copy slips ('Add Fund', 'Transaction' singular, 'FinSight' vs 'Finsight'), and only one screen state is presented."
+    ]
+  },
+  "components": [
+    {
+      "name": "Obsidian virtual card",
+      "role": "displays brand, current balance, masked PAN, and expiry",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Quick action tiles"
+      ]
+    },
+    {
+      "name": "3-column quick action tiles",
+      "role": "triggers Send, Request, and Add Fund flows",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Obsidian virtual card"
+      ]
+    },
+    {
+      "name": "Transaction feed",
+      "role": "lists recent expenses with category icons and dates",
+      "states_shown": [
+        "3 rows (3rd clipped by dock)"
+      ],
+      "connects_to": [
+        "View All link"
+      ]
+    },
+    {
+      "name": "Floating pill bottom dock",
+      "role": "4-tab icon-only navigation",
+      "states_shown": [
+        "Home active (solid dark pill)",
+        "3 inactive outline icons"
+      ],
+      "connects_to": [
+        "Home"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "warm alabaster surface",
+      "matte obsidian dark surface",
+      "solid black circular icon badges",
+      "20-24px card radius",
+      "full-pill floating dock"
+    ],
+    "links": [
+      "Obsidian fill links the virtual card, quick-action icon circles, and the active tab pill into one monochrome hierarchy."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Replace metallic-grey gradient text on the balance with high-contrast pure white or warm silver (#F5F5F7)",
+      "Add bottom scroll padding and subtle fade scrim above the floating pill dock",
+      "Format balances with thousands separators and explicit +/- transaction signs"
+    ],
+    "risks": [
+      "Gradient-clipped balance text degrades accessibility on dark cards",
+      "Unsigned transaction amounts leave users unsure whether items are debits or refunds",
+      "Unlabeled floating icon dock lowers tab discoverability"
+    ]
+  },
+  "pattern": {
+    "name": "Monochrome obsidian-card wallet home",
+    "use_when": [
+      "A premium card-first wallet or private-banking app wants restrained luxury aesthetics over colorful consumer widgets"
+    ],
+    "avoid_when": [
+      "Multi-account or complex cashflow analytics require semantic color coding on the home screen"
+    ],
+    "must_preserve": [
+      "High-contrast figure-ground separation between the dark card and warm light canvas",
+      "Three primary action tiles directly beneath the card",
+      "Safe scroll clearance above any floating bottom dock"
+    ],
+    "free_to_vary": [
+      "Card texture (matte obsidian, brushed titanium, subtle radial sheen)",
+      "3 vs 4 quick-action tiles",
+      "Floating pill dock vs full-bleed labeled tab bar"
+    ],
+    "adaptation_examples": [
+      "Metal corporate expense card app showing remaining monthly limit on an obsidian card above Submit Receipt / Lock Card / Virtual Card tiles.",
+      "Minimalist savings vault app pairing one dark vault card with Deposit, Withdraw, and Auto-Save tiles."
+    ],
+    "failure_modes": [
+      "Applying low-contrast metallic grey gradients to primary monetary figures",
+      "Omitting thousands commas and debit minus signs",
+      "Letting floating navigation pills clip underlying list items"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Card-first mobile wallet home is immediately clear—balance card, three core actions, and recent transactions."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Restrained monochrome obsidian-and-alabaster palette with clean proportions; minor visual deductions for the dimmed metallic balance gradient and clipped 3rd transaction row."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Follows standard wallet structure, but omits thousands separator ('$12505.58'), omits minus signs on all expenses, uses singular 'Add Fund' / 'Transaction', and relies on icon-only nav."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clear quick-action affordances and strong active-pill state on Home, but icon-only dock lacks labels, clips content underneath, and only one static state is shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Disciplined monochrome token system, consistent radii, and matching black circular badges; minor 'FinSight' vs 'Finsight' casing slip."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Refined monochrome execution of a standard card-actions-transactions mobile wallet template."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 9.71:1; secondary text min 4:1; icon min n/a:1; non-color state cue: true. Capped at 3: meaning depends on icon recognition or hover-only labels."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 69,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-061",
+      "relation": "minimal single-screen light fintech home"
+    },
+    {
+      "id": "vixen-ui-058",
+      "relation": "dark card wallet with transaction feed"
+    }
+  ],
+  "lessons": [
+    "Never sacrifice contrast on the hero balance figure for a metallic grey gradient—make monetary totals pure high-contrast white on dark cards.",
+    "Always include thousands separators and explicit debit/credit signs ('-'/'+') in transaction feeds.",
+    "Give floating bottom docks generous bottom padding or a gradient fade so underlying list rows never get awkwardly sliced."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "wallet",
+    "monochrome",
+    "minimal",
+    "virtual-card",
+    "icon-only-nav"
+  ],
+  "open_questions": [
+    "Confirm whether '/Orbo Studio' is the original creator.",
+    "How does the Wallet tab differentiate from the 'My Wallet' Home screen?"
+  ]
+}

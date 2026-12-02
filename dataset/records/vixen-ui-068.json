@@ -1,0 +1,400 @@
+{
+  "id": "vixen-ui-068",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Dark frosted collapsible workspace sidebar with neon-green edge indicator, plugin dock, and settings drawer",
+  "category": "navigation / sidebar",
+  "source_files": [
+    "batch-05/img-22"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/616219161545451911/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Visible user profile name: 'Vitaliy D.'. Creator unconfirmed.",
+  "contains_third_party_content": "Third-party service logos shown inside the 'Service: 3' integration card: Jira, Slack, and Intercom.",
+  "measured": {
+    "image_dimensions": "1440x1440",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#534854",
+        "surface/tone (~26.3%, lum 0.071)"
+      ],
+      [
+        "#DCB5B4",
+        "surface/tone (~37.5%, lum 0.516)"
+      ],
+      [
+        "#ACC3C9",
+        "surface/tone (~13.9%, lum 0.518)"
+      ],
+      [
+        "#DA9B95",
+        "surface/tone (~7.8%, lum 0.405)"
+      ],
+      [
+        "#D8857C",
+        "surface/tone (~0.9%, lum 0.329)"
+      ],
+      [
+        "#382B38",
+        "surface/tone (~0.7%, lum 0.029)"
+      ],
+      [
+        "#D88E87",
+        "saturated accent (~4.8%, sat 0.38)"
+      ],
+      [
+        "#B7716B",
+        "saturated accent (~0.9%, sat 0.41)"
+      ]
+    ],
+    "color_roles": "Translucent dark charcoal-slate glass container with darker nested sub-cards; neon lime-green edge bar for active route; bright white for active item, integrations, and CTA; muted grey for inactive menu labels; glowing cobalt blue for primary Create CTA; crimson red for notification badges; warm amber for secondary invite link.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Vitaliy D. profile name",
+        "role": "primary",
+        "bg": "#4C5261",
+        "fg": "#F8FDFF",
+        "ratio": 7.59,
+        "ratio_low": 7.42,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "My project task active label",
+        "role": "primary",
+        "bg": "#524A55",
+        "fg": "#FDFDFF",
+        "ratio": 8.38,
+        "ratio_low": 8.11,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dashboard inactive label",
+        "role": "primary",
+        "bg": "#524955",
+        "fg": "#A199A4",
+        "ratio": 3.12,
+        "ratio_low": 3.01,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Notification inactive label",
+        "role": "primary",
+        "bg": "#544A55",
+        "fg": "#A099A4",
+        "ratio": 3.05,
+        "ratio_low": 2.95,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Jira software service label",
+        "role": "primary",
+        "bg": "#463C47",
+        "fg": "#FFFEFF",
+        "ratio": 10.5,
+        "ratio_low": 10.45,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Menu: 6 section header",
+        "role": "secondary",
+        "bg": "#524854",
+        "fg": "#F6F1F6",
+        "ratio": 7.74,
+        "ratio_low": 5.07,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Create new task CTA label",
+        "role": "primary",
+        "bg": "#3A333C",
+        "fg": "#FFFEFF",
+        "ratio": 12.14,
+        "ratio_low": 12.07,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two floating vertical dark-glass macOS-framed sidebars shown side by side over a soft sculpted peach-and-teal backdrop: an expanded panel on the left and a collapsed icon rail on the right. Both show macOS traffic-light dots at top and a circular user avatar ('Good Day 👋 / Vitaliy D.' with a right-edge collapse chevron tab in expanded). Below sit four zones: (1) 'Menu: 6' with Dashboard (filter icon), active 'My project task' (bright neon-green pill flush on the left edge, white icon and text), Calendar (plus icon), Mail (3 mini avatars + red '4' badge in expanded vs red '2' badge in collapsed), Notification, Sales; (2) 'Service: 3' nested dark card listing Jira software, Slack, Intercom, and 'Add new plugin' (collapsed into a vertical icon pill); (3) 'Settings: 6' horizontal 6-icon strip (with red '6' badge on user icon) that folds into a 3-icon vertical strip with a downward expand chevron in the collapsed rail; (4) bottom 'Create new task / Or use invite link' card with a glowing blue '+' button, collapsing to the standalone glowing blue '+' circle.",
+    "hierarchy": "Glowing blue '+' create button and neon-green active edge bar compete cleanly as action vs location anchors; white active row ('My project task') and white plugin labels rise above noticeably dimmed inactive menu labels.",
+    "typography": "Clean geometric sans-serif; bold white profile name and CTA title, medium white active/service rows, dimmed grey inactive rows, tiny mixed-weight group counts ('Menu: 6', 'Service: 3', 'Settings: 6'). Typeface unconfirmed.",
+    "iconography": "Solid white/grey filled UI glyphs for main menu and settings strip, colored third-party brand logos inside dark circular chips for integrations, and glowing white '+' inside the primary action circle.",
+    "materials": "Frosted dark translucent glass with subtle backdrop bleed from the warm peach background, darker recessed rounded cards for sub-groups, soft radial blue bloom around the '+' button, and subtle glowing edge bar.",
+    "background": "Soft 3D-rendered pastel peach-pink curved petals against a pale cool-blue gradient."
+  },
+  "interpretation": {
+    "aesthetic": "Rich macOS productivity/project-hub dark glassmorphism balancing dense workspace tools with tactile collapsed-rail choreography.",
+    "implementation_notes": [
+      "Left-edge active indicator is a 3-4px wide rounded vertical pill positioned flush against the sidebar's outer left border with a matching green box-shadow glow.",
+      "Settings strip transitions from flex-row (6 items) in expanded mode to a capped flex-column (3 visible + overflow chevron popover) in collapsed mode.",
+      "Inactive menu labels need lighter foreground luminance (~#A8A8B3+) over translucent glass to stay reliably above WCAG AA 4.5:1 regardless of wallpaper brightness."
+    ],
+    "caveat": "Inference from a static image; animation transitions and tooltip behavior on the collapsed rail are inferred, not shown."
+  },
+  "concept_work": {
+    "essence": "Pair full expanded-to-collapsed structural parity—including nested plugin docks, an adaptive 6-to-3 settings drawer, and a bottom create FAB—with separate visual channels for active route (green edge bar) and primary action (blue glow).",
+    "what_makes_it_work": [
+      "Thoughtful collapsed-state engineering: the 6-icon horizontal settings dock cleanly folds into 3 vertical icons plus a chevron rather than disappearing or overflowing.",
+      "Separate semantic channels: neon-green left-edge bar marks current location while the glowing blue bottom circle marks primary creation.",
+      "Inline row micro-actions (filter on Dashboard, '+' quick-add on Calendar, edit pencils on Service/Settings) add real workspace utility."
+    ],
+    "gaps_to_make_it_work": [
+      "Inactive menu labels ('Dashboard' ~3.01-3.12:1, 'Notification' ~2.95-3.05:1) sit right on the 3:1 minimum threshold over the warm translucent glass, failing WCAG AA 4.5:1.",
+      "State parity bug: Mail shows unread badge '4' (+ avatars) in expanded view but badge '2' in the collapsed rail.",
+      "Group count headers ('Menu: 6', 'Service: 3', 'Settings: 6') remain as tiny text inside the narrow collapsed rail, and 'Service: 3' contains 4 rows including 'Add new plugin'.",
+      "No hover tooltips are shown for the collapsed icon rail or the 6 unlabeled icons in the Settings strip."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dual-state glass sidebar shell",
+      "role": "macOS-style expanded panel and matching narrow icon rail",
+      "states_shown": [
+        "expanded",
+        "collapsed"
+      ],
+      "connects_to": [
+        "Profile header",
+        "Primary menu list",
+        "Service plugin dock",
+        "Settings icon strip",
+        "Create task CTA"
+      ]
+    },
+    {
+      "name": "Profile header & collapse handle",
+      "role": "User identity greeting and right-edge collapse chevron",
+      "states_shown": [
+        "expanded",
+        "collapsed (avatar only)"
+      ],
+      "connects_to": [
+        "Dual-state glass sidebar shell"
+      ]
+    },
+    {
+      "name": "Primary menu list with edge indicator",
+      "role": "Six core workspace routes with inline micro-actions and badges",
+      "states_shown": [
+        "active (My project task, green edge bar)",
+        "inactive (5 routes)",
+        "badged (Mail)"
+      ],
+      "connects_to": [
+        "Dual-state glass sidebar shell"
+      ]
+    },
+    {
+      "name": "Service plugin dock",
+      "role": "Nested dark card listing connected third-party tools plus 'Add new plugin'",
+      "states_shown": [
+        "expanded list",
+        "collapsed icon pill"
+      ],
+      "connects_to": [
+        "Dual-state glass sidebar shell"
+      ]
+    },
+    {
+      "name": "Adaptive Settings strip",
+      "role": "Six utility quick-triggers with badge counter",
+      "states_shown": [
+        "expanded 6-icon horizontal bar (1 active chip)",
+        "collapsed 3-icon vertical bar + overflow chevron"
+      ],
+      "connects_to": [
+        "Dual-state glass sidebar shell"
+      ]
+    },
+    {
+      "name": "Create new task CTA card",
+      "role": "Primary bottom workspace creation action with secondary invite link",
+      "states_shown": [
+        "expanded card",
+        "collapsed glowing '+' FAB"
+      ],
+      "connects_to": [
+        "Dual-state glass sidebar shell"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "translucent charcoal-slate glass shell + deeper matte recessed sub-cards",
+      "neon lime-green left-edge indicator = current route",
+      "glowing cobalt blue '+' circle = primary creation action",
+      "red circular badges = unread/pending counts",
+      "consistent ~20px outer rail radius and ~12px inner card radius"
+    ],
+    "links": [
+      "Every expanded module has an explicit collapsed geometry: menu -> icons, service card -> vertical icon pill, 6-icon settings strip -> 3-icon + chevron drawer, bottom CTA card -> circular FAB.",
+      "Location (green edge bar) and primary action (blue bottom glow) occupy distinct edges and hues so they never conflict."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "CSS backdrop-filter: blur() on outer shell with dark alpha fallback to protect contrast over bright wallpapers",
+      "Shared state model driving both expanded and collapsed widths so unread badge counts stay synchronized",
+      "Popover/tooltip layer for collapsed icons and the 6-icon settings strip, plus expandable overflow menu on the collapsed settings chevron"
+    ],
+    "risks": [
+      "Muted inactive labels over translucent glass can drop below WCAG contrast depending on background imagery",
+      "Synchronizing badge counts and avatars across collapsed/expanded views requires a single source of truth",
+      "Six unlabeled icons in the Settings dock hurt discoverability without tooltips"
+    ]
+  },
+  "pattern": {
+    "name": "Full-parity collapsible workspace sidebar with adaptive utility strip",
+    "use_when": [
+      "Desktop SaaS or native productivity apps combining routes, third-party integrations, quick utilities, and a dominant create action",
+      "Power-user workspaces where users frequently toggle between full sidebar and compact icon rail"
+    ],
+    "avoid_when": [
+      "Simple sites with fewer than 6 flat links",
+      "Strict high-contrast environments where translucent glass blurs variable content underneath"
+    ],
+    "must_preserve": [
+      "1:1 structural parity across expanded and collapsed states",
+      "Distinct visual channels for active route vs primary CTA",
+      "Graceful overflow strategy for horizontal sub-toolbars when collapsed"
+    ],
+    "free_to_vary": [
+      "Glass translucency vs opaque dark surface",
+      "Active indicator color and placement",
+      "Integration list items and bottom CTA copy"
+    ],
+    "adaptation_examples": [
+      "Developer IDE hub: replace Jira/Slack/Intercom with Git/CI/Deploy plugins and 'Create new task' with 'New Workspace'.",
+      "Opaque light theme: swap frosted dark glass for light slate surfaces with crisp borders and dark-grey inactive labels at >= 5:1."
+    ],
+    "failure_modes": [
+      "Dim grey inactive labels failing contrast over translucent glass",
+      "Mismatched badge counts between expanded and collapsed rails",
+      "Keeping cramped text headers ('Menu: 6') inside a narrow icon rail"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly structured productivity hub combining core routes, third-party integrations (Jira, Slack, Intercom), settings utilities, and a bottom 'Create new task' CTA."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Cohesive dark frosted-glass aesthetic with recessed sub-cards, crisp glowing blue CTA anchor, and balanced side-by-side collapsed/expanded framing."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong expanded-to-collapsed parity including edge active indicator, collapsed integration pill, and 6-to-3 folding settings dock; slightly weakened by Mail badge mismatch ('4' vs '2') and duplicated macOS traffic lights."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Shows expanded/collapsed states, inline quick actions ('+', filter, edit), unread badges, and dominant create CTA; lacks tooltips for collapsed icons and the 6 unlabeled settings icons."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Cohesive dark-glass surface tokens, but Mail badge disagrees between views ('4' vs '2'), tiny 'Menu: 6'/'Service: 3'/'Settings: 6' text remains cramped in the collapsed rail, and 'Service: 3' holds four rows."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Creative collapsed-rail choreography—especially folding the 6-icon horizontal settings strip into a 3-icon vertical drawer with an expand chevron."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.95:1; secondary text min 5.07:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 2; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 72,
+    "critical_failures": [],
+    "cf1_watchlist": [
+      "Notification inactive label: 2.95-3.05:1 (conservative value below 3, best estimate above)"
+    ],
+    "final_total": 72,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-011",
+      "relation": "sibling collapsible sidebar presented side-by-side in expanded and icon-rail states"
+    },
+    {
+      "id": "vixen-ui-071",
+      "relation": "sibling dark macOS-framed collapsible sidebar with hover flyout tooltips"
+    },
+    {
+      "id": "vixen-ui-010",
+      "relation": "sibling dark navigation separating active location (green) from primary action (glowing blue)"
+    }
+  ],
+  "lessons": [
+    "Design the collapsed behavior for every horizontal sub-component (like a 6-icon utility bar) explicitly—folding to 3 icons plus an overflow chevron scales far better than shrinking icons.",
+    "Keep translucent dark-glass inactive labels bright enough to clear 4.5:1 even when warm or light backgrounds bleed through behind the panel."
+  ],
+  "tags": [
+    "sidebar",
+    "collapsible",
+    "dark-mode",
+    "glassmorphism",
+    "macos",
+    "edge-indicator",
+    "workspace"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What do the six icons in the Settings strip represent when hovered or expanded?"
+  ]
+}

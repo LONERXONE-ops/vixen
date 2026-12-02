@@ -1,0 +1,353 @@
+{
+  "id": "vixen-ui-099",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Mobile OTP verification modal: active six-digit focus caret and authenticator deep-link chip",
+  "category": "authentication / onboarding",
+  "source_files": [
+    "batch-05/img-56"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1124985181976245692/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "xchylerdrenth@gmail.com (email visible in modal body copy)",
+  "contains_third_party_content": "Google Authenticator multi-color asterisk icon.",
+  "measured": {
+    "image_dimensions": "2560x1920",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FFFFFF",
+        "surface/tone (~85%, lum 0.996)"
+      ],
+      [
+        "#EAEAEC",
+        "surface/tone (~14.1%, lum 0.824)"
+      ],
+      [
+        "#555656",
+        "surface/tone (~0.1%, lum 0.092)"
+      ],
+      [
+        "#888888",
+        "surface/tone (~0.1%, lum 0.246)"
+      ],
+      [
+        "#181919",
+        "surface/tone (~0.1%, lum 0.01)"
+      ],
+      [
+        "#0A77F4",
+        "surface/tone (~0%, lum 0.199)"
+      ]
+    ],
+    "color_roles": "Soft off-white mobile sheet over a pale grey backdrop; cool light-grey fills utility buttons, deep-link pill, and filled OTP slots, while bright system blue marks the active 6th-digit focus border, refresh glyph, and tinted incomplete 'Continue' pill.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Modal title 'Generated Code'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#0C0D0D",
+        "ratio": 19.3,
+        "ratio_low": 18.79,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Helper copy 'We generated a code...'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#777777",
+        "ratio": 4.41,
+        "ratio_low": 4.23,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Deep-link chip 'Open Authenticator App'",
+        "role": "primary",
+        "bg": "#F2F4F4",
+        "fg": "#4A4C4D",
+        "ratio": 7.76,
+        "ratio_low": 7.38,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Entered OTP digit '1'",
+        "role": "primary",
+        "bg": "#F1F3F4",
+        "fg": "#141618",
+        "ratio": 16.26,
+        "ratio_low": 6.43,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Action link 'Regenerate code'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#4B4B4B",
+        "ratio": 8.65,
+        "ratio_low": 8.26,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Incomplete CTA 'Continue'",
+        "role": "primary",
+        "bg": "#E1EFFF",
+        "fg": "#156CC5",
+        "ratio": 4.51,
+        "ratio_low": 4.28,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Centered rounded mobile modal sheet inside a pale-grey phone frame on an off-white background. Header aligns a circular light-grey '?' help button on the left, bold 'Generated Code' title in the center, and circular light-grey 'X' close button on the right. Below sits centered two-line helper text ('We generated a code for you in your authenticator app with an email of: xchylerdrenth@gmail.com'), followed by a rounded grey pill chip displaying the Google Authenticator asterisk logo, 'Open Authenticator App', and a northeast external-link arrow. Centerpiece is a horizontal row of six rounded-square OTP slots: slots 1-5 are light grey containing '1', '0', '3', '4', '8', while slot 6 has a crisp 2px blue border, pale-blue fill, and a centered dark vertical text cursor ('|'). Beneath sits a blue refresh arrow icon paired with 'Regenerate code', and at the bottom a full-width rounded pill button in pale ice-blue with medium-blue 'Continue' text.",
+    "hierarchy": "Six large OTP digit squares with the blue-ringed active 6th slot form the immediate focal point, bracketed by the 'Generated Code' title above and the wide 'Continue' pill below.",
+    "typography": "Clean grotesque sans-serif (SF Pro / Inter-like) with semibold header, legible medium numerals in OTP slots, and smaller grey body copy with darker email emphasis. Exact typeface unconfirmed.",
+    "iconography": "Simple circular '?' and 'X' header icons, multi-color Google Authenticator emblem, northeast launch arrow, and circular blue refresh arrow.",
+    "materials": "Flat soft-grey layered surfaces with generous rounded pill and squircle corners; subtle cool-blue tinting for active slot and incomplete CTA.",
+    "background": "Pale grey mobile viewport frame on an off-white presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Native iOS-inspired minimalist authentication sheet emphasizing tactile focus states and low-friction app switching.",
+    "implementation_notes": [
+      "Support full 6-digit paste and iOS/Android one-time-code autofill (autocomplete='one-time-code') across the segmented slots.",
+      "Fix the mental-model copy: for TOTP authenticator apps, tell users 'Enter the 6-digit code shown in your authenticator app' and remove 'Regenerate code'; or if using email/SMS OTP, replace the Authenticator chip with 'Open Mail App' and a cooldown timer on 'Resend code'.",
+      "Render the incomplete 'Continue' pill with clearly muted disabled styling until all 6 digits are entered, or auto-submit upon the 6th digit."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "Streamline mobile 2FA entry with a live-focus 6-slot OTP input and an inline deep-link chip straight to the authenticator app.",
+    "what_makes_it_work": [
+      "Clearly shows a mid-entry interactive state: 5 digits entered, 6th slot framed by a crisp blue focus ring and vertical caret.",
+      "'Open Authenticator App ↗' deep-link chip removes app-switching friction on mobile.",
+      "Symmetrical header pairs '?' contextual help with 'X' dismissal without cluttering the body.",
+      "Generous spacing and large digit boxes make 6-digit entry scannable at a glance."
+    ],
+    "gaps_to_make_it_work": [
+      "Core domain/mental-model error: TOTP authenticator apps (represented by the Google Authenticator icon) generate rolling codes locally—the server does not 'generate a code in your authenticator app' and cannot 'Regenerate code' on demand, conflating Email/SMS OTP with TOTP 2FA.",
+      "The incomplete/disabled 'Continue' button uses bright blue text on a soft blue pill, which still looks active/clickable rather than clearly disabled.",
+      "No invalid-code error state, paste hint, or SMS/recovery-code fallback link is shown."
+    ]
+  },
+  "components": [
+    {
+      "name": "Modal header bar",
+      "role": "frames task title between circular '?' help and 'X' close controls",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Authenticator deep-link chip"
+      ]
+    },
+    {
+      "name": "Authenticator deep-link chip",
+      "role": "one-tap external launcher with app icon and northeast arrow to switch into the authenticator",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Segmented 6-digit OTP input"
+      ]
+    },
+    {
+      "name": "Segmented 6-digit OTP input",
+      "role": "six individual numeral slots with active focus ring and caret",
+      "states_shown": [
+        "filled (slots 1-5)",
+        "focused/caret active (slot 6)"
+      ],
+      "connects_to": [
+        "Primary Continue pill"
+      ]
+    },
+    {
+      "name": "Code recovery action",
+      "role": "inline refresh trigger labeled 'Regenerate code'",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Segmented 6-digit OTP input"
+      ]
+    },
+    {
+      "name": "Primary Continue pill",
+      "role": "full-width submission CTA shown in tinted incomplete state",
+      "states_shown": [
+        "incomplete / soft-disabled"
+      ],
+      "connects_to": [
+        "Segmented 6-digit OTP input"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "soft cool-grey filled controls on off-white modal sheet",
+      "bright system blue for focus ring, refresh icon, and CTA tint",
+      "generous rounded-squircle OTP slots and full-pill action chips"
+    ],
+    "links": [
+      "Pairs naturally as step 2 after the QR enrollment modal in vixen-ui-095.",
+      "System blue focus border ties active typing directly to the 'Continue' submission pill below."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Segmented OTP input component supporting paste, backspace navigation, and autocomplete='one-time-code'",
+      "Platform URL scheme / universal link for 'Open Authenticator App' with graceful fallback",
+      "Auto-submit or promote 'Continue' to full-contrast solid fill once 6 digits are entered"
+    ],
+    "risks": [
+      "Incorrect TOTP copy ('We generated a code... / Regenerate code') will confuse security-savvy users and fail product review",
+      "Tinted blue 'Continue' button may invite premature taps before all 6 digits are entered",
+      "No invalid-code or expired-code recovery state defined"
+    ]
+  },
+  "pattern": {
+    "name": "Mobile OTP verification sheet with app deep-link",
+    "use_when": [
+      "Mobile 2FA sign-in, step-up authentication, or step 2 of 2FA enrollment"
+    ],
+    "avoid_when": [
+      "Flows using passkeys/biometrics where manual 6-digit entry can be eliminated completely"
+    ],
+    "must_preserve": [
+      "Clear active-slot focus ring and caret",
+      "Copy and secondary actions that accurately match the OTP mechanism (TOTP vs Email/SMS)",
+      "Unambiguous distinction between incomplete/disabled and ready-to-submit CTA states"
+    ],
+    "free_to_vary": [
+      "deep-link target (Authenticator vs Mail app)",
+      "auto-submit vs explicit Continue button",
+      "slot corner radius and tint"
+    ],
+    "adaptation_examples": [
+      "Email OTP: keep 'Resend code' with a 30s countdown and swap chip to 'Open Mail App ↗'.",
+      "TOTP 2FA: replace 'Regenerate code' with 'Use a backup code' and clarify 'Enter the 6-digit code from your authenticator app'."
+    ],
+    "failure_modes": [
+      "Conflating TOTP rolling codes with server-generated resendable codes",
+      "Breaking paste across segmented input boxes",
+      "Disabled primary button styled too close to an active tinted button"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "6-digit verification task, authenticator launcher, help, and dismiss affordances are immediately legible."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Polished iOS-like rounded geometry, clean centered alignment, and crisp active-slot focus ring."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Conflates TOTP authenticator apps with server-generated OTPs ('We generated a code in your authenticator app' + 'Regenerate code' under a Google Authenticator icon), and styles the incomplete Continue button with bright blue text that still reads as active."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Shows live 5-of-6 entry state with clear focus ring and caret, deep-link app chip, and help/close controls; lacks error state and clear disabled cue."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Cohesive soft-grey surfaces, circular icon buttons, rounded squircle/pill geometry, and single blue accent."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar 6-slot OTP sheet thoughtfully enhanced with an inline 'Open Authenticator App' deep-link chip."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 4.28:1; secondary text min 4.23:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 4; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 66,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 66,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-095",
+      "relation": "companion step 1 QR enrollment modal preceding 6-digit verification"
+    },
+    {
+      "id": "vixen-ui-044",
+      "relation": "iOS-native mobile modal geometry and centered single-CTA framing"
+    }
+  ],
+  "lessons": [
+    "Never mix TOTP authenticator branding with 'We generated a code' or 'Regenerate code' copy; match helper copy and recovery actions strictly to the underlying auth protocol.",
+    "An inline deep-link chip ('Open Authenticator App ↗') is a high-leverage mobile UX detail that cuts app-switching friction.",
+    "Make disabled/incomplete CTAs visually unmistakable—bright blue text on a soft blue fill still reads as clickable."
+  ],
+  "tags": [
+    "otp",
+    "2fa",
+    "authentication",
+    "mobile",
+    "modal",
+    "focus-state",
+    "light"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Is this intended for TOTP authenticator apps or email-delivered OTP codes?"
+  ]
+}

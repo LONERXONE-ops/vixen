@@ -1,0 +1,15 @@
+{
+  "name": "vixen-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated dataset ingestion, pixel-level palette/contrast measurement, rubric v1.1 evaluation, validation, and index synthesis for VIXEN.",
+  "scripts": {
+    "validate": "node validate_records.mjs ../dataset/records",
+    "index": "node build_index.mjs ../dataset/records ../dataset/records/INDEX.md",
+    "stats": "node build_index.mjs ../dataset/records --stats-only"
+  },
+  "dependencies": {
+    "sharp": "^0.34.1"
+  }
+}

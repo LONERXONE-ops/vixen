@@ -83,7 +83,7 @@
     "Creator and source?"
   ],
   "id": "vixen-ui-017",
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "type": "concept",
   "discipline": "ui-design",
   "creator": null,
@@ -174,7 +174,7 @@
       "purpose": {
         "score": 4,
         "weight": 15,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "Controls map to the generate workflow and results are central."
         ],
@@ -183,7 +183,7 @@
       "visual": {
         "score": 4,
         "weight": 20,
-        "points": 16.0,
+        "points": 16,
         "evidence": [
           "Palette harmony between UI and content; clear focal points."
         ],
@@ -192,7 +192,7 @@
       "discipline": {
         "score": 4,
         "weight": 20,
-        "points": 16.0,
+        "points": 16,
         "evidence": [
           "Prompt, style and model selectors, loading tile, gallery and collections follow generation-tool conventions."
         ],
@@ -201,7 +201,7 @@
       "usability": {
         "score": 4,
         "weight": 15,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "Loading state and mode tabs are shown; many small controls and no error or empty states."
         ],
@@ -210,7 +210,7 @@
       "consistency": {
         "score": 3,
         "weight": 10,
-        "points": 6.0,
+        "points": 6,
         "evidence": [
           "Consistent components, but prompt text contradicts the images shown."
         ],
@@ -219,7 +219,7 @@
       "originality": {
         "score": 4,
         "weight": 10,
-        "points": 8.0,
+        "points": 8,
         "evidence": [
           "Content-derived accent and stacked collections card go beyond a stock dark dashboard."
         ],
@@ -228,14 +228,14 @@
       "accessibility": {
         "score": 1,
         "weight": 10,
-        "points": 2.0,
+        "points": 2,
         "evidence": [
           "Scored on conservative values: primary text min 2.76:1; secondary text min 2.15:1; icon min n/a:1; non-color state cue: True."
         ],
         "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
       }
     },
-    "raw_total": 72.0,
+    "raw_total": 72,
     "critical_failures": [
       {
         "code": "CF1",
@@ -247,10 +247,103 @@
       }
     ],
     "cf1_watchlist": [],
-    "final_total": 69.0,
+    "final_total": 69,
     "cap_applied": true,
     "readiness": "B",
     "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
     "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
-  }
+  },
+  "components": [
+    {
+      "name": "Left icon rail",
+      "role": "compact top-level tool switcher (5 circular icons)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Top mode tabs",
+        "Generate Images panel"
+      ]
+    },
+    {
+      "name": "Top mode tabs",
+      "role": "switches generation mode (Image active in orange, Video, AI tools)",
+      "states_shown": [
+        "Image active",
+        "Video/AI tools inactive"
+      ],
+      "connects_to": [
+        "Generate Images panel",
+        "Result gallery"
+      ]
+    },
+    {
+      "name": "Generate Images control panel",
+      "role": "workflow-ordered controls: prompt textarea, AI prompt toggle, style selector, model/style rows, detail slider, Generate button",
+      "states_shown": [
+        "filled prompt",
+        "slider set",
+        "default CTA"
+      ],
+      "connects_to": [
+        "Hero preview",
+        "Result gallery"
+      ]
+    },
+    {
+      "name": "Hero preview & tags",
+      "role": "large generated image with aspect/style chips and caption",
+      "states_shown": [
+        "loaded"
+      ],
+      "connects_to": [
+        "Generate Images control panel",
+        "Result gallery"
+      ]
+    },
+    {
+      "name": "Result gallery & loading tile",
+      "role": "variant grid with live 'Generation...' placeholder and Collections peach card",
+      "states_shown": [
+        "loaded",
+        "loading"
+      ],
+      "connects_to": [
+        "Generate Images control panel",
+        "Hero preview"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "near-black panel hierarchy (#121212 / #221F1F)",
+      "single warm orange accent derived from portrait imagery",
+      "consistent panel corner radii",
+      "circular outline icons"
+    ],
+    "links": [
+      "Orange accent connects active top mode tab ('Image') and primary 'Generate' CTA to the warm palette of the generated artwork.",
+      "In-grid 'Generation...' tile closes the async loop between clicking Generate and viewing outputs."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Multi-pane CSS grid workspace",
+      "Dynamic or themed CSS custom property for accent color",
+      "Async loading card skeleton inside the results grid"
+    ],
+    "risks": [
+      "White text on orange Generate button measures ~2.8:1 (CF1 borderline)",
+      "Slider labels measure ~2.2-2.5:1",
+      "Very small type across dense controls",
+      "Prompt text contradicts displayed portrait outputs"
+    ]
+  },
+  "related": [
+    {
+      "id": "vixen-ui-037",
+      "relation": "three-column desktop workspace dashboard"
+    }
+  ]
 }

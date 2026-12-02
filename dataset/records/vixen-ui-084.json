@@ -1,0 +1,373 @@
+{
+  "id": "vixen-ui-084",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Nebula cosmic-blue dark mobile AI chat: glowing orbital sphere with follow-up chips",
+  "category": "ai-interface / mobile chat",
+  "source_files": [
+    "batch-05/img-40"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/996280748848008202/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Assistant brand 'Nebula' ('PERSONAL INTELLIGENCE' clipped at top); no creator credit visible.",
+  "contains_third_party_content": "AI-generated cosmic blue plasma sphere and orbital rings illustration.",
+  "measured": {
+    "image_dimensions": "841x1682",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#010A1B",
+        "surface/tone (~58.9%, lum 0.003)"
+      ],
+      [
+        "#031838",
+        "surface/tone (~22%, lum 0.01)"
+      ],
+      [
+        "#042557",
+        "surface/tone (~3.9%, lum 0.02)"
+      ],
+      [
+        "#022A76",
+        "surface/tone (~1.6%, lum 0.03)"
+      ],
+      [
+        "#FAFCFD",
+        "surface/tone (~0.4%, lum 0.972)"
+      ],
+      [
+        "#0248B7",
+        "surface/tone (~0.3%, lum 0.08)"
+      ],
+      [
+        "#07244F",
+        "saturated accent (~19.6%, sat 0.91)"
+      ],
+      [
+        "#02348D",
+        "saturated accent (~1.1%, sat 0.98)"
+      ],
+      [
+        "#034CB1",
+        "saturated accent (~1%, sat 0.99)"
+      ],
+      [
+        "#0671EF",
+        "saturated accent (~0.9%, sat 0.97)"
+      ]
+    ],
+    "color_roles": "Deep abyssal midnight-navy canvas, translucent dark-cobalt chat bubbles and pill inputs framed by crisp 1px electric-cyan glowing strokes, pure white primary chat copy and heading, glowing sky-cyan status text and active nav/send highlights, and muted steel-blue timestamps and placeholders.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Status 'NEBULA IS LISTENING'",
+        "role": "secondary",
+        "bg": "#001A48",
+        "fg": "#00FFFF",
+        "ratio": 13.48,
+        "ratio_low": 12.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Headline 'How can I help you today?'",
+        "role": "primary",
+        "bg": "#011538",
+        "fg": "#FFFFFF",
+        "ratio": 18.07,
+        "ratio_low": 18.07,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "User bubble 'Help me plan a productive morning.'",
+        "role": "primary",
+        "bg": "#021A48",
+        "fg": "#FFFFFF",
+        "ratio": 16.84,
+        "ratio_low": 16.84,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "AI bubble 'Absolutely. Let's build a morning'",
+        "role": "primary",
+        "bg": "#06193A",
+        "fg": "#FFFFFF",
+        "ratio": 17.34,
+        "ratio_low": 17.34,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Follow-up chip 'Morning routine'",
+        "role": "primary",
+        "bg": "#01122B",
+        "fg": "#FFFFFF",
+        "ratio": 18.68,
+        "ratio_low": 18.68,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Composer placeholder 'Ask Nebula anything...'",
+        "role": "secondary",
+        "bg": "#081C3A",
+        "fg": "#6484AF",
+        "ratio": 4.42,
+        "ratio_low": 4.05,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Tall mobile portrait dark-mode interface whose top header ('PERSONAL INTELLIGENCE' and top corner icons) and bottom tab labels ('Chat', 'Discover', 'Saved', 'Profile') are slightly clipped at the frame edges. Upper ~42% is occupied by a large glowing electric-blue plasma sphere with orbital rings hovering over concentric circular rings on black space. Directly below: glowing cyan status dot + 'NEBULA IS LISTENING' and white heading 'How can I help you today?'. Middle chat area displays one right-aligned user bubble ('Help me plan a productive morning.', 10:24 AM ✓✓), one left-aligned AI bubble with a circular cyan 4-point sparkle avatar ('Absolutely. Let's build a morning routine that helps you feel focused and energized.', 10:24 AM), a horizontal row of 3 outlined follow-up chips ('Morning routine >', 'Focus techniques >', 'Daily goals >'), and a centered 3-dot indicator above muted text 'Ready to assist'. Bottom dock contains a cyan-rimmed pill composer (circular paperclip attach button, 'Ask Nebula anything...', bright glowing cyan circular send paper-plane button), muted tagline 'Powered by intelligent conversations', and a 4-tab bottom navigation bar ('Chat' active in cyan, 'Discover', 'Saved', 'Profile').",
+    "hierarchy": "The giant luminous blue orb dominates the upper half, followed by the bright cyan send button and crisp white dialogue text in the lower half.",
+    "typography": "Clean geometric sans-serif across heading, chat bubbles, chips, and tracked uppercase status micro-label. Typeface unconfirmed.",
+    "iconography": "Crisp monochrome/cyan outline icons (sparkle avatar, chevrons, paperclip, send plane, bottom nav tabs).",
+    "materials": "Deep midnight background with translucent navy-blue glass containers, luminous cyan hairline borders, and soft outer bloom.",
+    "background": "Near-black deep-navy cosmic space with subtle cyan stardust around the orb."
+  },
+  "interpretation": {
+    "aesthetic": "Restrained monochrome-cyan sci-fi dark mode—cleaner than multi-hue neon peers.",
+    "implementation_notes": [
+      "Monochrome cyan/navy token palette reduces chromatic noise compared to magenta-cyan-purple sci-fi concepts.",
+      "Follow-up chips act as guided sub-topic branches directly underneath the AI's opening reply."
+    ],
+    "caveat": "Inference from static portrait mockup."
+  },
+  "concept_work": {
+    "essence": "A disciplined monochrome-cyan dark-mode mobile AI chat with crisp bubble legibility and helpful contextual follow-up chips, held back by conflicting voice/idle states and an oversized persistent orb.",
+    "what_makes_it_work": [
+      "Sticking to a single midnight-navy + electric-cyan palette delivers far calmer visual coherence and better legibility than multi-color neon concepts.",
+      "Contextual follow-up pills ('Morning routine >', 'Focus techniques >', 'Daily goals >') directly under the assistant's reply give users effortless next steps.",
+      "High-contrast white message text inside dark translucent bubbles and a glowing cyan send CTA keep the core reading and sending path clear."
+    ],
+    "gaps_to_make_it_work": [
+      "Three conflicting assistant states appear simultaneously: 'NEBULA IS LISTENING' (active voice capture) at top, a 3-dot typing/loading motif paired with 'Ready to assist' (idle) below the chips, AND zero microphone button anywhere in the composer!",
+      "The giant plasma orb and zero-state prompt 'How can I help you today?' permanently consume ~45% of the screen even during an active conversation, leaving room for barely two short messages.",
+      "Top header ('PERSONAL INTELLIGENCE') and bottom tab labels ('Chat', 'Discover', 'Saved', 'Profile') are clipped at the image borders.",
+      "AI messages lack copy/feedback/regenerate controls, and the filler footer 'Powered by intelligent conversations' wastes vertical space above the tab bar."
+    ]
+  },
+  "components": [
+    {
+      "name": "Cosmic plasma orb & status header",
+      "role": "AI brand presence and listening indicator",
+      "states_shown": [
+        "NEBULA IS LISTENING"
+      ],
+      "connects_to": [
+        "Active chat thread"
+      ]
+    },
+    {
+      "name": "Active chat thread & follow-up chips",
+      "role": "conversational bubbles and guided next-step pills",
+      "states_shown": [
+        "1-turn exchange",
+        "3 contextual follow-up chips"
+      ],
+      "connects_to": [
+        "Bottom pill composer"
+      ]
+    },
+    {
+      "name": "Ready/typing status indicator",
+      "role": "secondary assistant status",
+      "states_shown": [
+        "3 dots + 'Ready to assist' (contradicts top listening state)"
+      ],
+      "connects_to": [
+        "Bottom pill composer"
+      ]
+    },
+    {
+      "name": "Bottom pill composer",
+      "role": "file attachment, text query, and send button",
+      "states_shown": [
+        "empty placeholder",
+        "no mic button"
+      ],
+      "connects_to": [
+        "Active chat thread"
+      ]
+    },
+    {
+      "name": "4-tab bottom navigation bar",
+      "role": "top-level app sections",
+      "states_shown": [
+        "Chat active (labels clipped)"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "abyssal midnight-navy base",
+      "translucent cobalt-glass bubbles",
+      "1px electric-cyan stroke",
+      "pure white body copy",
+      "full-pill chips and composer"
+    ],
+    "links": [
+      "Electric cyan links the orb glow, active listening status, AI sparkle badge, send CTA, and active 'Chat' nav icon.",
+      "The top status badge ('NEBULA IS LISTENING') and bottom status indicator ('• • • Ready to assist') contradict each other instead of sharing one unified state model."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Standard mobile chat layout with a collapsible header that shrinks the orb into a compact status bar once messages exist.",
+      "Drive all assistant status indicators from a single finite state machine (idle | listening | thinking | streaming) and add a microphone trigger beside the send button."
+    ],
+    "risks": [
+      "Conflicting state indicators confuse users about whether the microphone is actively recording.",
+      "Persistent 45%-height decorative orb forces excessive scrolling during real multi-turn chats."
+    ]
+  },
+  "pattern": {
+    "name": "Monochrome-cyan dark mobile AI chat with contextual follow-up chips",
+    "use_when": [
+      "Voice-and-text mobile AI companions that want sleek dark-mode polish and guided follow-up branching"
+    ],
+    "avoid_when": [
+      "Long-form technical or document analysis threads that need full-height scrollable transcript real estate"
+    ],
+    "must_preserve": [
+      "Monochrome dark-plus-single-accent color restraint for strong readability",
+      "Contextual follow-up chips directly beneath AI replies",
+      "Single source of truth for assistant state (never mix 'Listening', typing dots, and 'Ready')"
+    ],
+    "free_to_vary": [
+      "Accent hue (cyan, emerald, indigo)",
+      "Orb animation style",
+      "Bubble corner radius"
+    ],
+    "adaptation_examples": [
+      "Daily wellness/habit coach mobile chat collapsing the glowing orb to a subtle pulsing header dot after the first user turn.",
+      "Customer-support mobile assistant using contextual chevron follow-up pills under every answer."
+    ],
+    "failure_modes": [
+      "Displaying contradictory async states ('LISTENING' + 3-dot indicator + 'Ready to assist') without even a mic button",
+      "Keeping a 45%-height decorative orb pinned above an active conversation",
+      "Clipping bottom tab labels and omitting AI message actions (copy/feedback)"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clear mobile AI chat assistant with helpful contextual follow-up chips, though the massive orb and conflicting listening/ready states blur voice vs text focus."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Cohesive monochrome-cyan dark palette, clean single-column rhythm, crisp borders, and legible chat bubbles; deducted for oversized decorative orb and cropped top/bottom edges."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Direct AI state contradictions: 'NEBULA IS LISTENING' at top, 3-dot typing dots labeled 'Ready to assist' below, zero microphone button in composer, and zero-state greeting persists over an active chat."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clear attach + bright send CTA, legible bubbles, and actionable follow-up chips; weakened by missing mic control, absent copy/feedback actions on replies, and clipped bottom tab labels."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Disciplined midnight-navy and electric-cyan visual system, consistent pill/bubble radii, and crisp outline iconography throughout."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Sleek monochrome-cyan plasma orb aesthetic, capped at 3 per rubric v1.1 because the 42%-height decorative orb displaces active conversation space without functional benefit."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 16.84:1; secondary text min 4.05:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 64,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 64,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-080",
+      "relation": "holographic dark mobile AI chat with persistent orb hero"
+    },
+    {
+      "id": "vixen-ui-075",
+      "relation": "sci-fi dark-glow AI assistant with contradictory voice states"
+    },
+    {
+      "id": "vixen-ui-081",
+      "relation": "contrast: retires large orb cleanly once active chat begins"
+    }
+  ],
+  "lessons": [
+    "Drive every AI status cue from a single state machine—showing 'LISTENING', a 3-dot typing animation, and 'Ready to assist' on the same screen breaks user trust.",
+    "Monochrome dark-mode glow (navy + one electric cyan accent) reads far cleaner than rainbow neon sci-fi palettes.",
+    "Retire the decorative hero orb and 'How can I help you today?' greeting once a conversation starts so messages have room to breathe."
+  ],
+  "tags": [
+    "ai-interface",
+    "dark-mode",
+    "mobile",
+    "chat-ui",
+    "orb",
+    "follow-up-chips",
+    "state-contradiction",
+    "monochrome-cyan"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was the top header and bottom tab bar cropped during screenshot export?",
+    "How does the user toggle voice input when no microphone button appears in the composer?"
+  ]
+}

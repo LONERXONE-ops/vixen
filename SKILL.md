@@ -1,53 +1,69 @@
 ---
 name: vixen
-description: Design intelligence for building or editing interfaces and visual concepts. Use when creating or redesigning UI (navigation, cards, profile screens, landing pages, dashboards, onboarding, widgets) and you want to pick patterns by need, adapt them to the project instead of copying a style, and check the result for contrast and usability. Draws on a dataset of analyzed concept designs with measured contrast, scores and failure modes.
+description: Evidence-based design intelligence for building or redesigning interfaces (SaaS dashboards, mobile fintech, navigation/sidebars, AI chat workspaces, pricing & e-commerce, onboarding/auth/settings, bento grids, profile cards, landing heroes). Picks structural skeletons by user need, enforces peak composition and single-token systems, and blocks measured contrast, semantic, and state-machine failures derived from 113 analyzed concept designs.
 ---
 
-# VIXEN
+# VIXEN — Universal Design Intelligence
 
-VIXEN gives you an evidence base of analyzed concept designs and a method for using it. The goal is a result that fits this project, not a copy of a reference.
+VIXEN replaces generic "Dribbble/Pinterest copy" aesthetics with an evidence-backed design system built from **113 analyzed UI concepts (104 pixel-measured under rubric v1.1)**. Across those 104 concepts, Visual Quality averages **3.91/5** while Discipline averages **3.08/5** and Measured Accessibility averages **2.83/5** (**56.7%** contain text under 3:1; **26.9%** have critical failures; only **11 records** reach Readiness A). Copying pretty surfaces creates broken UI. Preserving proven structural mechanics while enforcing contrast, state completeness, and data honesty produces peak software.
 
-## Scope today
-The dataset covers UI concepts: navigation, cards and profiles, landing and hero pages, dashboards, onboarding, widgets, product pages. If the request is outside that (print, 3D, motion), say the dataset has no records for it and work from general design judgment.
+## 1. Execution Protocol (Do Not Narrate Steps to the User)
 
-## Method
+1. **Classify first (zero style yet):** Primary user job (< 5s), domain density, platform/viewport, polarity (light/dark), brand/media constraints, and build effort budget. See `core/reasoning.md`.
+2. **Retrieve by need, not by look:** Open ONLY the matching family file in `dataset/families/` (and optionally 1–2 specific records in `dataset/records/`—one Readiness A anchor + one flawed peer to spot traps upfront). Do not read the whole dataset.
+3. **Architect one skeleton + one semantic token set:** Lock surfaces (`--bg-canvas`, `--bg-surface`, `--bg-anchor`), verified inks (`--ink-primary`, `--ink-secondary`), one semantic `--accent` + `--ink-on-accent`, concentric `--radius-*`, and one `--space-gutter`. Wire explicit `system.links` across components. See `core/adaptation.md`.
+4. **Build the full state matrix:** Implement active, hover, `:focus-visible`, collapsed/expanded parity, loading/streaming, empty, error, and decline/exit states—not only the default frame. See `knowledge/surfaces-and-states.md`.
+5. **Run the Pre-Ship Gate below** and fix every critical failure (`CF1`–`CF4`) before delivering.
+6. **Log real adaptations** in `dataset/learning/adaptation-log.jsonl` when working in a repo that permits it.
 
-1. **Classify the request.** What is being built, for whom, under what constraints (platform, brand, content, audience, light or dark). Do not choose a style yet.
-2. **Retrieve by need, not by look.** Read `dataset/records/INDEX.md`, then open only the records whose `pattern.use_when` matches the need and whose `pattern.avoid_when` does not. For several records of one component, check `dataset/families/`.
-3. **Compare candidates.** Weigh each record's `evaluation`, `failure_modes` and `build.effort` before committing to one.
-4. **Adapt, do not copy.** Keep the pattern's `must_preserve` items and the `system.links` that make its components work together. Change `free_to_vary` items to fit the brand and content. Never reproduce a source design's layout, art, logos or characters.
-5. **Build from one set of tokens.** Use the record's `system.shared_tokens` idea: one accent role, one radius scale, one type pairing, so every part looks like one product.
-6. **Self-evaluate** with `evaluation/concept-rubric.md`. Check contrast on every text line, including secondary text on photos and gradients. Fix any critical failure before delivering.
-7. **Log real adaptations** in `dataset/learning/adaptation-log.jsonl` (template in `dataset/learning/README.md`) when the project allows it.
+## 2. Seven Structural Laws of Peak UI (`core/philosophy.md`)
 
-Do not narrate these steps to the user. Show the result and the reasons that matter.
+1. **Polarity & visual gravity:** Establish focus with ONE controlled polarity shift or inverted anchor (dark focal card, inverted recommended plan, dark master-detail dock, or diagonal dark tiles)—never flat uniform boxes or four competing neon glows.
+2. **One dominant action per view/card:** Give the primary action unmistakable weight; keep sibling buttons outlined or ghost. Never drop the Send button in AI chat or push the Subscribe CTA below the fold.
+3. **Contrast is architecture:**
+   - Bright accents (lime, mint, gold, coral, neon cyan) take **near-black ink (`#09090B`)** -> `7–18:1`.
+   - White ink (`#FFFFFF`) sits ONLY on **deep grounds** (`<= #1F2937`, deep forest, deep navy) -> `>= 4.8:1`. Never put white text on orange, sky blue, periwinkle, pastel lavender, or muted sage (fails at `1.9–3.9:1`).
+   - Pastels take **deep tonal dark ink of the same hue** (`5.3–8.2:1`), never washed-out grey.
+   - Text over photos or gradients sits on a **measured dark scrim (`rgba(0,0,0,0.75+)`)** or solid inset panel—never raw `backdrop-filter` blur alone.
+4. **Connected systems (`system.links`):** Active nav matches the page header (`070`), collapsed pills mirror expanded counts (`103`), and one accent carries interactive meaning exclusively.
+5. **Discipline over trendy skeletons:** Grid topology alone (`1x2`, `2x1`, `1x1` bento) never creates quality; clean concentric radii, 1-job-per-tile discipline, sentence-case copy, and crisp edge alignment do (`105`, `106`, `112`).
+6. **Honest semantics & reconciled data:** Units go inside stat values (`$50/hr`, `$24 / mo`); use `tabular-nums` for metrics; KPI totals reconcile with breakdown widgets; radios = single-select, checkboxes = multi-select; async states are mutually exclusive; zero typos or cloned rows.
+7. **Earn complexity:** 86.5% of strong concepts are Low or Medium effort. Retire decorative AI orbs into tiny avatars once chat starts (`081`); never trap primary navigation inside a bento tile (`108`) or lock mobile orientation (`021`).
 
-## Rules that apply to every output
+## 3. On-Demand Knowledge & Family Router
 
-- Primary text needs 4.5:1 contrast. Secondary text and icons need at least 3:1. Do not carry state or meaning by color alone.
-- Icon-only navigation, or labels visible only on hover, is an accessibility weakness. Add labels or a visible active state.
-- One dominant action per view. Two equal-weight primary actions is a failure the dataset records repeatedly.
-- Put the unit inside each stat value ("$50/hr", "12 yrs"). Ambiguous stat labels cost points in the dataset.
-- Proofread all visible text. Typos and mismatched content recur across records.
-- Text over photos or gradients needs a scrim or a solid panel.
-- Show the states the component needs (active, collapsed, hover, focus, loading, error), not only the default.
-- Overlap and breakout effects must never cover text.
+Load only the file(s) matching the current task:
 
-## Using the records honestly
+| Need | Load File |
+|---|---|
+| SaaS dashboards, analytics, admin consoles | `dataset/families/dashboard-saas.md` |
+| Mobile wallets, banking, investing, swaps | `dataset/families/mobile-fintech.md` |
+| Sidebars, collapsible rails, mobile tab bars | `dataset/families/navigation.md` |
+| AI chat workspaces, copilots, voice assistants | `dataset/families/ai-interface.md` |
+| Pricing tables, paywalls, e-commerce PDPs | `dataset/families/pricing-ecommerce.md` |
+| Onboarding wizards, checklists, 2FA/OTP, settings | `dataset/families/onboarding-settings.md` |
+| Bento grids, feature showcases, widget boards | `dataset/families/bento-widgets.md` |
+| Profile, talent & creator cards | `dataset/families/profile-card.md` |
+| Landing & hero sections | `dataset/families/landing-hero.md` |
+| Color orchestration & measured contrast floors | `knowledge/color-and-contrast.md` |
+| Grid topologies, polarity anchors & geometry | `knowledge/composition-and-layout.md` |
+| Type scale, numerals & zero-slop copy checklist | `knowledge/typography-and-hierarchy.md` |
+| Elevation ladder, hatching & mandatory state matrix | `knowledge/surfaces-and-states.md` |
+| Top 12 measured anti-patterns | `knowledge/anti-patterns.md` |
+| Core philosophy / reasoning / adaptation | `core/philosophy.md`, `core/reasoning.md`, `core/adaptation.md` |
+| End-to-end build workflow / dataset automation | `workflows/design-and-build.md`, `workflows/dataset-automation.md` |
 
-- A record describes a concept as presented in a static image. Behavior, motion and states that were not shown were not scored.
-- Scores are calibrated judgments, except accessibility, which is measured. Contrast values flagged `near_threshold` need checking in the real implementation.
-- Family pages are drafts until reviewed. Treat their guidance as hypotheses.
-- `creator`, `source` and `license` are unknown for every record. Do not attribute a record to anyone.
-- Records `001` to `019` may be at an older schema and may lack scores or components. Check `schema_version` before relying on a field.
+## 4. Non-Negotiable Pre-Ship Gate
 
-## Files
+Before finishing any UI output, verify:
+- [ ] Primary text, buttons, nav labels, KPIs `>= 4.5:1`; secondary text, captions, placeholders, skip links `>= 4.5:1`; icons/borders `>= 3.0:1`.
+- [ ] No state/meaning by color alone (pair with weight, fill/border, icon, `+/-`, or 45° hatch).
+- [ ] Persistent labels on primary nav (plus hover + focus tooltips & preserved badges on collapsed desktop rails); spatially stable mobile tabs.
+- [ ] Exactly ONE dominant CTA per view; honest decline (`Not now`/`X`) on modals; explicit Send/Stop in AI chat.
+- [ ] All visible copy proofread, sentence-case body text, units inside values, numbers reconciled, zero cloned placeholder rows.
+- [ ] Responsive reflow at 375px and 1440px; overlap/breakout elements never cover text.
 
-- `dataset/dataset-guidelines.md`: schema and the full agent protocol
-- `dataset/records/`: one JSON record per concept, with `INDEX.md`
-- `dataset/families/`: comparisons of records of the same component
-- `evaluation/concept-rubric.md`: scoring rules, accessibility rule, critical failures
-- `tools/contrast.py`: measure contrast from boxes drawn on an image (needs Python, `numpy`, `Pillow`)
-- `dataset/learning/`: adaptation log template
-
-Load files on demand. Do not read the whole dataset.
+## 5. Honest Dataset Boundaries
+- Scope covers UI/product design. For print, 3D, or bespoke motion outside this evidence base, state that clearly and work from general design judgment.
+- `creator` and `license` remain unknown unless verified; never attribute a record to an unconfirmed creator. Never copy reference layouts, logos, photos, or characters.
+- Legacy records `001`–`009` are schema v1.0 (unscored); rely on `010`–`113` (104 schema v2.1 pixel-measured records) for evaluated guidance.

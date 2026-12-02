@@ -1,0 +1,386 @@
+{
+  "id": "vixen-ui-065",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Mint & obsidian retail investing suite: portfolio, stock detail with InveAI, markets & events",
+  "category": "mobile fintech / investing & trading",
+  "source_files": [
+    "batch-05/img-19"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1078471442016070893/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "In-app domain 'vondoe@invanze.co' and AI assistant label 'InveAI' visible; no creator credit visible.",
+  "contains_third_party_content": "Company/ETF logos and tickers (TSLA/Tesla, GOOGLE/Alphabet, FACEBOOK/Meta, AAPL/Apple, VanEck SMH, SPDR SPY, Invesco QQQ, iShares ICLN, Nasdaq); photograph of a green-gloved hand holding an iPhone.",
+  "measured": {
+    "image_dimensions": "736x1421",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FCFEFE",
+        "surface/tone (~43.4%, lum 0.987)"
+      ],
+      [
+        "#111A19",
+        "surface/tone (~25.9%, lum 0.009)"
+      ],
+      [
+        "#CCEEF0",
+        "surface/tone (~9%, lum 0.803)"
+      ],
+      [
+        "#283434",
+        "surface/tone (~2.7%, lum 0.031)"
+      ],
+      [
+        "#030505",
+        "surface/tone (~1%, lum 0.001)"
+      ],
+      [
+        "#374647",
+        "surface/tone (~0.8%, lum 0.057)"
+      ],
+      [
+        "#294A37",
+        "saturated accent (~0.9%, sat 0.45)"
+      ],
+      [
+        "#0BEE69",
+        "saturated accent (~0.7%, sat 0.95)"
+      ],
+      [
+        "#538E6C",
+        "saturated accent (~0.5%, sat 0.41)"
+      ],
+      [
+        "#6DB28A",
+        "saturated accent (~0.4%, sat 0.39)"
+      ]
+    ],
+    "color_roles": "Pale mint-ice upper headers and crisp white cards anchored by matte obsidian-black containers (balance pill, chart tooltip, active tabs, AI badges) and electric emerald green for primary trading CTAs ('Trade >', 'Rewards >', 'Deposit Funds Now') and positive deltas; coral red marks negative returns.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Hero portfolio balance '$2411.24' on obsidian pill",
+        "role": "primary",
+        "bg": "#131919",
+        "fg": "#FCFFFF",
+        "ratio": 17.67,
+        "ratio_low": 17.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Button 'Rewards >' (dark on emerald green)",
+        "role": "primary",
+        "bg": "#09EC68",
+        "fg": "#000000",
+        "ratio": 13.21,
+        "ratio_low": 13.21,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Heading 'Return Statistics'",
+        "role": "primary",
+        "bg": "#FDFDFD",
+        "fg": "#151918",
+        "ratio": 17.54,
+        "ratio_low": 15.04,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Watchlist ticker 'TSLA'",
+        "role": "primary",
+        "bg": "#F6FEFE",
+        "fg": "#454A4C",
+        "ratio": 8.75,
+        "ratio_low": 6.07,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Watchlist subtitle 'Tesla Inc.'",
+        "role": "secondary",
+        "bg": "#F7FDFE",
+        "fg": "#7F8486",
+        "ratio": 3.69,
+        "ratio_low": 3.14,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Stock detail price '$211.25' on TSLA screen",
+        "role": "primary",
+        "bg": "#FDFEFD",
+        "fg": "#000100",
+        "ratio": 20.61,
+        "ratio_low": 20.03,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Tall dark showcase graphic: top rounded white frame shows a metallic green-gloved hand holding an iPhone displaying the Portfolio home screen; below sits a 3x2 grid of 6 full screens. (1) Profile/Assets: obsidian profile card ('Von Doe', 'vondoe@invanze.co', 'Premium', '0 Followers | 3 Following', emerald 'Edit Profile'), 'Portfolio | Posts' toggle, 'Asset' ETF rows with % and dollar deltas, 'Watchlist'. (2) Stock Detail ('TSLA $211.25'): 'Your Position' 3-tab strip ('Equity Get Started' active dark, 'Options Chain', 'Bonds 2 available'), 'Equities +4.59 (+0.24%) Today • live', green area chart, 'TSLA is Up' + dark 'Learn more with InveAI ✨' pill, 'Investment plans', and sticky split emerald/dark-green bottom bar ('Trade >' + 'Buying Power $25.11'). (3) Portfolio (Home): pale mint header with 4-dot menu, AI sparkle button, 'Portfolio', 'Search markets...', obsidian balance pill ('$2411.24' + emerald 'Rewards >'), 'Return Statistics v' ('Today v') green area chart with black '+4.59 (+0.24%)' tooltip, 'Watchlist Equities' ('TSLA $517.11', 'GOOGLE $2739.45', 'FACEBOOK $330.15'), and floating dark bottom nav ('Portfolio' expanded labeled pill + 3 circular icon buttons). (4) Trade Hub: 'Trade', 'Search trades...', emerald 'Deposit Funds Now' banner, 2x3 'Invest' tiles ('Stocks', 'ETFs', 'Crypto', 'Options New', 'Boards ETF', 'Investment Plans'), 'Yield Accounts' ('Bond 25.11% Yield'). (5) Markets: 'Markets', 'Search markets...', two dark feature tiles ('Earning Upcoming events', 'Compare Asset charts & data'), 'Equities v' multi-line comparison chart ('Earning +0.25%', 'Nasdaq -0.49%'). (6) Trade/Events: 'Trade' + 'Calendar' + filter icon, filter tabs ('All' active dark, 'Price Alerts', 'Earnings', 'Dividends'), chronological event cards for AAPL, TSLA, GOOGL earnings and dividends.",
+    "hierarchy": "Obsidian balance pill and live area chart dominate Portfolio; stock price, interactive chart, InveAI prompt, and sticky Trade/Buying Power bar anchor Stock Detail.",
+    "typography": "Tight, crisp geometric sans-serif optimized for high-density ticker symbols, badge chips, and financial deltas. Typeface unconfirmed.",
+    "iconography": "Rounded dark square/circle chrome icons, brand ticker badges, AI sparkle emblem, and subtle directional arrows.",
+    "materials": "Pale mint-tinted translucent headers transitioning into flat white content bodies, contrasted by solid obsidian pills and neon emerald action blocks.",
+    "background": "Dark charcoal-emerald presentation background with a white rounded hero card at top."
+  },
+  "interpretation": {
+    "aesthetic": "Tech-forward retail brokerage aesthetic blending neo-brokerage clarity (Robinhood/Public style) with an assertive mint-obsidian-emerald color identity.",
+    "implementation_notes": [
+      "Expanded-active-pill bottom navigation reveals the label of the current tab while keeping inactive siblings as compact circular icons.",
+      "Sticky split CTA bar embeds contextual 'Buying Power $25.11' inside the primary 'Trade >' container to reduce pre-order friction."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "A dense, cohesive 6-screen retail investing system that pairs high-contrast obsidian balance/nav modules with contextual AI insights and a split Trade/Buying-Power action bar.",
+    "what_makes_it_work": [
+      "Embedding 'Buying Power $25.11' directly inside the sticky 'Trade >' CTA bar answers the user's immediate pre-trade question in place.",
+      "Contextual 'TSLA is Up / Learn more with InveAI' places AI assistance directly beneath the price movement instead of burying it in a separate chatbot tab.",
+      "Expanded active pill in the bottom dock balances compact space with clear current-location labeling."
+    ],
+    "gaps_to_make_it_work": [
+      "Cross-screen data inconsistencies: TSLA trades at '$517.11' on Watchlist vs '$211.25' on Stock Detail; identical '+4.59 (+0.24%)' delta appears on both a '$2411.24' portfolio and '$211.25' stock (mathematically inconsistent); 'Bond 25.11% Yield' is unrealistic.",
+      "Missing thousands commas on '$2411.24' and '$2739.45', plus outdated 'FACEBOOK' ticker label for Meta Platforms.",
+      "Two distinct screens share the identical top-level title 'Trade' (the Trade Hub asset catalog and the Earnings/Dividends feed).",
+      "Inactive bottom dock tabs are unlabeled icons, and small micro-badges ('ETF', '25.11% Yield', 'Revenue') are tiny on mobile viewports."
+    ]
+  },
+  "components": [
+    {
+      "name": "Obsidian balance & Rewards pill",
+      "role": "highlights total portfolio value with inline Rewards CTA",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Return Statistics chart"
+      ]
+    },
+    {
+      "name": "Interactive area chart with dark tooltip",
+      "role": "displays intraday return curve and point readout",
+      "states_shown": [
+        "Today selected",
+        "active dot + '+4.59 (+0.24%)' tooltip"
+      ],
+      "connects_to": [
+        "InveAI contextual prompt"
+      ]
+    },
+    {
+      "name": "Split Trade & Buying Power sticky bar",
+      "role": "initiates order entry while surfacing available cash",
+      "states_shown": [
+        "default ($25.11 buying power)"
+      ],
+      "connects_to": [
+        "Your Position switcher"
+      ]
+    },
+    {
+      "name": "Asset-class switcher (Equity/Options/Bonds)",
+      "role": "pivots security detail across instrument types",
+      "states_shown": [
+        "Equity active dark tile",
+        "Options/Bonds available"
+      ],
+      "connects_to": [
+        "Equities chart"
+      ]
+    },
+    {
+      "name": "Expandable dark pill bottom nav",
+      "role": "4-tab top-level navigation",
+      "states_shown": [
+        "Portfolio active labeled pill + 3 inactive icon circles"
+      ],
+      "connects_to": [
+        "Portfolio",
+        "Markets",
+        "Trade",
+        "Profile"
+      ]
+    },
+    {
+      "name": "Events & dividends filterable feed",
+      "role": "tracks earnings reports, price alerts, and dividend payouts",
+      "states_shown": [
+        "All active",
+        "Revenue / Missed / Dividends badges"
+      ],
+      "connects_to": [
+        "Calendar trigger"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pale mint-ice header tint",
+      "obsidian-black containers",
+      "electric emerald CTA green",
+      "semantic green/red return deltas",
+      "pill-shaped search and filter chips"
+    ],
+    "links": [
+      "Pale mint header band + 4-dot menu + AI sparkle button create an identical top chrome across Portfolio, Trade, Markets, and Events.",
+      "Obsidian containers consistently denote high-priority interactive chrome (balance pill, chart tooltip, active filters, bottom dock)."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Real-time WebSocket quote store keeping Watchlist, Portfolio, and Stock Detail synchronized",
+      "Interactive SVG/canvas chart engine supporting multi-series overlays and touch-scrubbed tooltips",
+      "Split sticky CTA bar and contextual AI summary drawer wired to live price-move triggers"
+    ],
+    "risks": [
+      "Inconsistent prices or miscalculated percentage deltas break brokerage compliance and trust",
+      "Small 8-9px pill badges ('ETF', 'Missed', 'Dividends') risk failing legibility on smaller phones",
+      "Duplicate screen title ('Trade') across Hub and Events confuses navigation mental models"
+    ]
+  },
+  "pattern": {
+    "name": "Obsidian-anchored brokerage suite with contextual AI and split Trade bar",
+    "use_when": [
+      "A retail investing app needs to surface live charts, multi-asset discovery, and pre-trade buying power without visual clutter"
+    ],
+    "avoid_when": [
+      "Active day-traders need full Level-2 order books, candlesticks, and multi-indicator technical toolbars"
+    ],
+    "must_preserve": [
+      "Buying Power paired directly inside the sticky Trade CTA",
+      "Contextual AI explainer anchored to live price action",
+      "Clear green/red plus explicit +/- signs on every return delta"
+    ],
+    "free_to_vary": [
+      "Mint-ice header hue",
+      "Expanded-pill vs all-labeled bottom tab bar",
+      "Rewards CTA inside balance pill vs Deposit shortcut"
+    ],
+    "adaptation_examples": [
+      "Crypto exchange app pairing Available USDC directly inside the sticky Buy/Sell bar.",
+      "Retirement portfolio app placing an AI fee/rebalance explainer right beneath performance charts."
+    ],
+    "failure_modes": [
+      "Showing conflicting stock prices or miscalculated percentage changes across screens",
+      "Naming two distinct navigation destinations identically ('Trade')",
+      "Using unreadable micro-badges for critical status labels"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Complete retail investing suite covering portfolio, stock detail, AI insight, asset discovery, markets comparison, and earnings/dividends."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Distinctive mint-ice, obsidian, and electric emerald identity with tight visual hierarchy and strong hero presentation."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Strong brokerage patterns (Buying Power inside Trade bar, Equity/Options/Bonds switcher, earnings/dividends feed), weakened by conflicting TSLA prices ('$517.11' vs '$211.25'), mismatched '+4.59 (+0.24%)' math, missing commas, outdated 'FACEBOOK' ticker, and 'Bond 25.11% Yield'."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear search bars, active labeled pill in bottom nav, inline Buying Power, segmented event filters, and active chart tooltip; minor penalty for unlabeled inactive nav circles and duplicate 'Trade' screen title."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform mint header chrome, obsidian interactive containers, emerald CTAs, and card tokens across all 6 screens; minor title duplication."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Memorable mint-and-obsidian palette paired with functional innovations: inline Buying Power inside the Trade bar and contextual 'InveAI' directly under price charts."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 6.07:1; secondary text min 3.14:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 76,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 76,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-057",
+      "relation": "crypto asset tracking & dark accent controls"
+    },
+    {
+      "id": "vixen-ui-066",
+      "relation": "investing & portfolio mobile screen comparison"
+    }
+  ],
+  "lessons": [
+    "Embedding Buying Power inside the sticky Trade CTA eliminates an extra navigation check before placing an order.",
+    "Anchor AI assistants contextually to live data movements ('TSLA is Up -> Learn more') rather than isolating them in a generic chat tab.",
+    "Double-check ticker math, thousands separators, and cross-screen share prices—brokerage users spot numerical contradictions immediately."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "investing",
+    "trading",
+    "brokerage",
+    "ai-insight",
+    "mint-obsidian",
+    "watchlist"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Is the Events/Dividends screen meant to live under Markets rather than sharing the 'Trade' header?"
+  ]
+}

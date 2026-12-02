@@ -1,0 +1,387 @@
+{
+  "id": "vixen-ui-107",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "CUBO agency bento moodboard: blush-and-black 4-column grid with breakout central portrait",
+  "category": "bento grid / agency showcase",
+  "source_files": [
+    "batch-05/img-64"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/268527196526848753/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand logo and wordmark 'CUBO'; typeface specimen label 'Sk- Modernist'",
+  "contains_third_party_content": "Portrait photo of woman with phone, two studio work photos, multiple small user avatar photos.",
+  "measured": {
+    "image_dimensions": "752x564",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FEF5F5",
+        "surface/tone (~39.4%, lum 0.93)"
+      ],
+      [
+        "#FDDCDB",
+        "surface/tone (~23.6%, lum 0.77)"
+      ],
+      [
+        "#131313",
+        "surface/tone (~15.6%, lum 0.006)"
+      ],
+      [
+        "#D79ABA",
+        "surface/tone (~0.7%, lum 0.41)"
+      ],
+      [
+        "#B67798",
+        "surface/tone (~0.6%, lum 0.254)"
+      ],
+      [
+        "#282626",
+        "surface/tone (~0.4%, lum 0.02)"
+      ],
+      [
+        "#AE6C8E",
+        "saturated accent (~0.7%, sat 0.38)"
+      ],
+      [
+        "#4F3328",
+        "saturated accent (~0.6%, sat 0.5)"
+      ],
+      [
+        "#955171",
+        "saturated accent (~0.5%, sat 0.45)"
+      ],
+      [
+        "#B06E50",
+        "saturated accent (~0.4%, sat 0.54)"
+      ]
+    ],
+    "color_roles": "Pure jet-black outer canvas provides maximum border contrast around warm off-white and soft blush-pink cards, punctuated by jet-black display ink, a glossy black 3D asterisk, a metallic chrome 3D coil, and small salmon/green metric accents.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Metric value '57K'",
+        "role": "primary",
+        "bg": "#FEF5F5",
+        "fg": "#000000",
+        "ratio": 19.63,
+        "ratio_low": 19.62,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Growth delta '+10%'",
+        "role": "secondary",
+        "bg": "#FDF5F5",
+        "fg": "#51874C",
+        "ratio": 3.98,
+        "ratio_low": 3.58,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Growth delta '+40%'",
+        "role": "secondary",
+        "bg": "#FDF5F4",
+        "fg": "#B2797B",
+        "ratio": 3.3,
+        "ratio_low": 3.01,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Headline 'We Build Future of Design Industry'",
+        "role": "primary",
+        "bg": "#FCDCDB",
+        "fg": "#050000",
+        "ratio": 16.24,
+        "ratio_low": 16.2,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Subtitle 'Crafting Meaningful UXU I Design'",
+        "role": "secondary",
+        "bg": "#FBDBDB",
+        "fg": "#130302",
+        "ratio": 15.67,
+        "ratio_low": 13.92,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Heart icon beside '4.875'",
+        "role": "icon",
+        "bg": "#FEF6F6",
+        "fg": "#000000",
+        "ratio": 19.7,
+        "ratio_low": 19.7,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Four-column dense asymmetric bento grid on a near-black ground with tight uniform gutters and large rounded corners. Col 1 splits into a top blush card ('First Round of funding', 75% ring, '2.5K', '263 Contributions in the las year') and a bottom off-white card with a black stepped highlight headline ('Smart Digital Agency For Your Business') above two pill-masked portraits. Cols 2-3 stack two compact stat tiles ('4.875' + heart 'Project Views last year'; 'New Users 57K +10%') above a large central 2-column blush anchor card featuring a smiling woman whose curly hair breaks cleanly upward into the gutter between the two top tiles, flanked by floating mini-charts ('26,807', 'Segmentation Age', '19,46% Engagement Rate +102,48%'). Bottom row under the center holds a 1x1 style-guide tile ('Font Sk- Modernist' + 4 color swatches) and a 2x1 blush statement tile ('We Build Future of Design Industry / Crafting Meaningful UXU I Design' + black 3D asterisk) spanning Cols 3-4. Col 4 holds a tall white card ('Team of passionate designers and developers', avatar stack + '+2', 'Daily New clients 54 +40%' with a chrome 3D spring overlapping the right edge) above a compact 'CUBO' logo tile.",
+    "hierarchy": "The central breakout portrait acts as the unmistakable focal hub; oversized black metrics ('4.875', '57K', '54', '2.5K') and the black stepped agency label compete strongly for secondary attention.",
+    "typography": "Geometric sans-serif ('Sk- Modernist' named inside the bottom-left specimen card) in bold/medium weights. Contains visible copy errors ('in the las year', 'UXU I Design') and mixed number locales ('4.875', '2.5K', '26,807', '19,46%').",
+    "iconography": "Solid black heart icon, three-circle geometric CUBO emblem, play circle and heart icons inside floating mini-cards, glossy black 3D asterisk, chrome 3D coil.",
+    "materials": "Flat blush and warm-white card fills on jet-black frame, soft-shadowed floating white overlay widgets, photographic cutouts, chrome and obsidian 3D sculptures.",
+    "background": "Solid near-black (#0A0A0C-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Portfolio/Dribbble agency bento moodboard fusing brand-guideline tiles with product-analytics widgets.",
+    "implementation_notes": [
+      "Central portrait uses a masked transparent PNG positioned with negative top margin and higher `z-index` so the hair rises into the gap between top stat tiles.",
+      "Stepped black highlight behind 'Smart Digital Agency For Your Business' mimics inline-span rounded box decoration (`box-decoration-break: clone`) or custom SVG path."
+    ],
+    "caveat": "Inference from static Behance/Pinterest-style showcase image; clearly a design presentation board rather than a shipped web component."
+  },
+  "concept_work": {
+    "essence": "A central breakout portrait bridging three bento tiles on a jet-black frame creates instant editorial drama, but mixing agency pitch copy, product analytics, and a font specimen card muddies what the product actually is.",
+    "what_makes_it_work": [
+      "The central woman's head rising cleanly into the gutter between two upper stat cards creates a memorable focal anchor that ties columns 2 and 3 together.",
+      "Jet-black frame against blush pink and warm off-white delivers crisp card separation and unmistakable contrast for primary black typography.",
+      "Alternating card heights across columns 1, 2-3, and 4 avoids rigid horizontal table lines."
+    ],
+    "gaps_to_make_it_work": [
+      "Multiple proof-reading and formatting flaws erode credibility: 'in the las year', 'UXU I Design', and conflicting decimal/thousand separators ('4.875' vs '2.5K' vs '26,807' vs '19,46%').",
+      "Semantic identity conflict: combines a design-system spec ('Font Sk- Modernist' + swatches), funding tracker ('First Round of funding'), SaaS metrics ('New Users 57K'), and agency pitch ('Smart Digital Agency') with zero primary CTA.",
+      "Low-contrast colored deltas: bright green '+10%' and pale salmon '+40%' on near-white surfaces fail contrast thresholds.",
+      "Floating 'Segmentation Age' bar chart is awkwardly clipped behind the woman's hair, and the chrome spring crowds '54 / +40%'."
+    ]
+  },
+  "components": [
+    {
+      "name": "Funding progress ring tile",
+      "role": "circular gauge ('75%') and contribution count",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Compact KPI tiles",
+      "role": "headline counters ('4.875', '57K +10%')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Central breakout portrait card"
+      ]
+    },
+    {
+      "name": "Central breakout portrait card",
+      "role": "hero visual anchor with floating analytics overlays",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Compact KPI tiles"
+      ]
+    },
+    {
+      "name": "Agency tagline & photo tile",
+      "role": "stepped black highlight headline with pill portraits",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Team & daily clients tile",
+      "role": "avatar stack and client KPI with 3D chrome coil",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "CUBO logo tile"
+      ]
+    },
+    {
+      "name": "Brand specimen tile",
+      "role": "font name ('Sk- Modernist') and 4-color palette bar",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "CUBO logo tile"
+      ]
+    },
+    {
+      "name": "Closing statement tile",
+      "role": "wide 2x1 slogan with 3D black asterisk",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "jet-black grid canvas",
+      "two-surface blush (#FDE4E6) and warm-white (#FDF6F6) cards",
+      "large uniform card border-radius",
+      "Sk- Modernist geometric sans",
+      "salmon and bright-green positive-delta accents"
+    ],
+    "links": [
+      "The bottom-left specimen tile explicitly publishes the four palette swatches and typeface used across the surrounding tiles.",
+      "The central portrait's pink sweater and scarf echo the blush card fill, integrating photography into the palette."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "4-column asymmetric CSS Grid with sub-grid tracks and `z-index` layering for the overhanging portrait cutout",
+      "Responsive reflow must remove or re-anchor the overhanging portrait so it does not cover stat labels on narrow screens",
+      "SVG progress ring and lightweight mini-chart components"
+    ],
+    "risks": [
+      "Hair-cutout overlap between tiles breaks unpredictably as viewport aspect ratio changes",
+      "Decorative floating charts over photography clutter small viewports and obscure data",
+      "Zero CTA or interactive states make it unsuitable as a live landing hero without structural rework"
+    ]
+  },
+  "pattern": {
+    "name": "Dark-framed hero-breakout agency bento",
+    "use_when": [
+      "Visual brand case studies or creative agency overview grids where a human subject anchors surrounding proof points"
+    ],
+    "avoid_when": [
+      "Shipped product landing pages requiring clear conversion flow, accurate data localization, and responsive resilience"
+    ],
+    "must_preserve": [
+      "High-contrast dark outer frame unifying pastel/light tiles",
+      "Color coordination between central portrait wardrobe and card tint",
+      "Clean visual separation around any breakout silhouette"
+    ],
+    "free_to_vary": [
+      "accent card tint",
+      "number of surrounding metric tiles",
+      "presence of 3D accents"
+    ],
+    "adaptation_examples": [
+      "Creator platform hero: breakout creator photo surrounded by subscriber count, payout speed, and one clear 'Start Creating' CTA.",
+      "Design studio capability grid: replace the style-guide swatch tile with a 'Book a Call' dark accent tile."
+    ],
+    "failure_modes": [
+      "Stuffing unrelated content types (funding, SaaS KPIs, font spec, agency pitch) into one grid",
+      "Proofreading errors and inconsistent locale punctuation across metric tiles",
+      "Low-contrast pastel/neon delta badges on white cards"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Blends an agency pitch, SaaS user analytics, a funding round tracker, and a font/palette spec sheet with no clear user action or single purpose."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong blush/white/black contrast frame and clever central portrait breakout, though the chrome spring and clipped 'Segmentation Age' card add clutter."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Visible copy typos ('in the las year', 'UXU I Design'), mixed number formatting ('4.875' vs '2.5K' vs '19,46%'), and no CTA violate card/landing conventions."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Purely static collage with no interactive states, navigation, or conversion path; crowded floating mini-cards hinder scanning."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Surface palette, gutters, and radii stay cohesive, but content genres and numeric conventions clash across cards."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "The hair-overlap breakout between top stat tiles is a neat compositional trick, while the surrounding agency bento tropes are familiar."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 16.2:1; secondary text min 3.01:1; icon min 19.7:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 56,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 56,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-104",
+      "relation": "4-column dark-framed bento sharing 'New Users +10%' KPI card and 3D asterisk sculpture"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "art-led bento where subject color harmonizes with surrounding panels"
+    },
+    {
+      "id": "vixen-ui-106",
+      "relation": "breakout visual elements crossing bento tile borders"
+    }
+  ],
+  "lessons": [
+    "A central subject breaking into the gutter above its tile is a powerful focal anchor—just keep secondary floating charts from getting clipped behind the subject.",
+    "Do not mix Figma style-guide swatches, agency pitches, and live SaaS telemetry in one bento; decide whether the grid is a brand board or a product interface.",
+    "Consistent number formatting and clean copy are non-negotiable in stat-heavy bentos—'las year', 'UXU I Design', and mixed comma/dot decimals immediately undermine polish."
+  ],
+  "tags": [
+    "bento",
+    "agency",
+    "moodboard",
+    "blush",
+    "dark-frame",
+    "breakout-portrait",
+    "typography-errors",
+    "kpi"
+  ],
+  "open_questions": [
+    "Creator confirmation and whether this was created as a CUBO brand presentation slide rather than a live website?"
+  ]
+}

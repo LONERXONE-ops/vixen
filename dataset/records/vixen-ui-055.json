@@ -1,0 +1,397 @@
+{
+  "id": "vixen-ui-055",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Two-screen dark e-commerce admin panel with inverted hero KPI and color-capped order states",
+  "category": "dashboard / e-commerce admin saas",
+  "source_files": [
+    "batch-05/img-09"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1141029255624641071/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Unlabeled monochrome spiral emblem top-left; no brand name or designer handle visible.",
+  "contains_third_party_content": "Product names (Apple MacBook Air M2, Apple Watch Series 9, JBL Charge 5, Divoom SongBird-HQ, AirPods Pro 2), PayPal name, and stock user avatar.",
+  "measured": {
+    "image_dimensions": "736x1104",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#1A181B",
+        "surface/tone (~70.4%, lum 0.01)"
+      ],
+      [
+        "#030109",
+        "surface/tone (~18.9%, lum 0.001)"
+      ],
+      [
+        "#6893FD",
+        "surface/tone (~1.7%, lum 0.309)"
+      ],
+      [
+        "#F9F7FD",
+        "surface/tone (~1.6%, lum 0.938)"
+      ],
+      [
+        "#373638",
+        "surface/tone (~1.6%, lum 0.038)"
+      ],
+      [
+        "#575659",
+        "surface/tone (~0.2%, lum 0.095)"
+      ],
+      [
+        "#6C94FA",
+        "saturated accent (~2.2%, sat 0.57)"
+      ],
+      [
+        "#ED9969",
+        "saturated accent (~0.3%, sat 0.56)"
+      ],
+      [
+        "#76F0A9",
+        "saturated accent (~0.2%, sat 0.51)"
+      ],
+      [
+        "#FEE38A",
+        "saturated accent (~0.2%, sat 0.46)"
+      ]
+    ],
+    "color_roles": "Deep obsidian canvas (#0D0D0F) and charcoal cards (#1A1A1D) accented by an inverted pure-white hero KPI and primary CTA, electric periwinkle-blue chart bars, and pastel blue/coral/yellow/mint order-status card headers.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Screen 1 greeting 'Hello, Barbara!'",
+        "role": "primary",
+        "bg": "#030107",
+        "fg": "#FFFFFF",
+        "ratio": 20.74,
+        "ratio_low": 20.74,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Screen 1 hero KPI '$ 99.560' on inverted white card",
+        "role": "primary",
+        "bg": "#F9F7FD",
+        "fg": "#060408",
+        "ratio": 19.15,
+        "ratio_low": 18.13,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Screen 1 caption 'This month vs last' on dark card",
+        "role": "secondary",
+        "bg": "#1C1C1C",
+        "fg": "#4E4E4E",
+        "ratio": 2.04,
+        "ratio_low": 1.86,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Screen 2 heading 'Order list'",
+        "role": "primary",
+        "bg": "#030108",
+        "fg": "#FFFFFF",
+        "ratio": 20.71,
+        "ratio_low": 20.71,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Screen 2 primary CTA '+ Add order' on white pill",
+        "role": "primary",
+        "bg": "#FAF7FD",
+        "fg": "#07050B",
+        "ratio": 19.05,
+        "ratio_low": 12.85,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Screen 2 card header 'New orders' on blue cap",
+        "role": "primary",
+        "bg": "#7B9AEA",
+        "fg": "#000000",
+        "ratio": 7.65,
+        "ratio_low": 7.65,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Screen 2 caption 'Than last week' on dark card",
+        "role": "secondary",
+        "bg": "#1C1C1C",
+        "fg": "#4F4F4F",
+        "ratio": 2.08,
+        "ratio_low": 1.93,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two stacked dark-mode desktop e-commerce admin screens presented vertically on a matte charcoal canvas. Both screens share a narrow icon-only collapsible left rail (spiral emblem + '>>' expand arrow, six monochrome icons with the active section inverted in a white rounded square, bottom logout icon) and a dark top bar (search input, 'Today, Mon 22 Nov' on screen 1, settings, bell, avatar). Screen 1 (Overview): 'Hello, Barbara!' + 'This month' dropdown and calendar button; upper row pairs a 2x2 KPI grid (inverted white 'Total revenue $ 99.560' with blue ↗ button and green ↑2,67%, plus dark 'Total orders 35', 'Total visitors 45.600', 'Net profit $ 60.450') beside a blue vertical 'Revenue' bar chart (1 AUG–8 AUG, $0–$25,000, floating black tooltip '$ 14.867' on 3 AUG); lower row places two paired dark alert cards ('98 orders / 12 orders are awaiting confirmation' and '17 customers / 17 customers are waiting for response', linked by an overlapping white ↗ circle) beside a 5-segment 'Sales by Category' donut chart whose legend actually lists individual products (Apple MacBook Air M2, Apple Watch Series 9, etc.). Screen 2 (Order list): 'Order list' heading; four color-capped status cards (blue 'New orders 12', coral 'Await accepting orders 20', yellow 'On way orders 57', mint 'Delivered orders 98'—summing to 187, each reading 'Than last week'); toolbar with Search, '180 orders', Export, 'Sort: default', and white '+ Add order' CTA; filter chips ('Laptops x', 'PayPal x', 'Clear all (2)') + pagination ('1 of 18 < >'); and a 7-row order table where all seven rows duplicate '№674839 | Kris Payer | Laptops | $ 1302,38 | 26.07.2024 | PayPal' (row 7 omits price) with dark translucent status dropdowns ('on way', 'delivered', 'await').",
+    "hierarchy": "Inverted white surfaces ('Total revenue' card on Screen 1, '+ Add order' CTA on Screen 2, active white icon-rail squares) and saturated blue/pastel accents drive rapid scanning across both dark views.",
+    "typography": "Clean sans-serif using European numeric punctuation ('$ 99.560', '2,67%', '$ 1302,38'); typeface unconfirmed. Non-native phrasing appears in 'Await accepting orders', 'On way orders', and 'Than last week'.",
+    "iconography": "Thin-stroke white/grey outline icons on the collapsed rail, diagonal ↗ card links, chevron sort/status triggers, and small filter-dismiss 'x' icons.",
+    "materials": "Matte obsidian and dark-charcoal rounded cards with subtle translucent wave flourishes inside action/status tiles, solid pastel header caps on Order List cards, and high-contrast pure-white hero surfaces.",
+    "background": "Matte dark charcoal (#222224 approx) presentation backdrop behind near-black (#0E0E10) app frames."
+  },
+  "interpretation": {
+    "aesthetic": "Sleek dark-mode merchant analytics aesthetic using strategic white-surface inversion and vibrant pastel status coding.",
+    "implementation_notes": [
+      "Collapsible sidebar transitions from 64px icon rail ('>>') to 220px labeled sidebar.",
+      "Color-capped status cards use a split card header (saturated pastel top band + dark charcoal body) to double as quick-filter triggers.",
+      "Order table integrates inline status `<select>` pills, multi-chip filter bar, and server-side pagination."
+    ],
+    "caveat": "Inferred from a compressed vertical two-screen image; expanded sidebar labels, hover states, and inline status dropdown menus are not shown."
+  },
+  "concept_work": {
+    "essence": "A cohesive two-screen dark e-commerce workflow linking an executive KPI overview to an active filterable order-fulfillment console.",
+    "what_makes_it_work": [
+      "Showing two linked screens (Overview -> Order list) validates shell consistency and active-nav state transitions.",
+      "Inverting the single most important KPI ('Total revenue') to pure white creates instant focal hierarchy without adding noise.",
+      "Order List includes realistic operational controls: active filter chips ('Laptops', 'PayPal'), 'Clear all (2)', sort, export, pagination, and inline status dropdowns."
+    ],
+    "gaps_to_make_it_work": [
+      "Resolve data contradictions: Screen 1 shows 'Total orders: 35' above '98 orders', Screen 2 status cards sum to 187 beside '180 orders', and 'Sales by Category' lists individual products instead of categories.",
+      "Replace the 7 copy-pasted '№674839 / Kris Payer' rows (and restore row 7's missing price) with varied realistic order data.",
+      "Lighten muted dark-grey captions ('This month vs last', 'Than last week', '180 orders') and dark status dropdowns ('on way', 'delivered', 'await') so secondary text clears >= 4.5:1 contrast.",
+      "Show the expanded labeled sidebar (or add persistent labels) so navigation does not rely solely on unlabeled icons.",
+      "Polish copy ('Await accepting orders' -> 'Pending approval', 'On way orders' -> 'In transit', 'Than last week' -> 'vs. last week')."
+    ]
+  },
+  "components": [
+    {
+      "name": "Collapsible icon-only left rail",
+      "role": "Global admin section navigation with '>>' expand affordance",
+      "states_shown": [
+        "Overview active (Screen 1)",
+        "Orders active (Screen 2)",
+        "collapsed"
+      ],
+      "connects_to": [
+        "Overview KPI grid",
+        "Order list console"
+      ]
+    },
+    {
+      "name": "Inverted-hero 2x2 KPI cluster",
+      "role": "Highlights Total revenue in white beside Orders, Visitors, and Net profit",
+      "states_shown": [
+        "white featured card",
+        "dark default cards",
+        "up/down delta pills"
+      ],
+      "connects_to": [
+        "Revenue vertical bar chart"
+      ]
+    },
+    {
+      "name": "Revenue bar chart & Sales donut",
+      "role": "Daily revenue trajectory with hover callout and product-share ring",
+      "states_shown": [
+        "hover tooltip ($ 14.867)",
+        "segmented donut + legend"
+      ],
+      "connects_to": [
+        "Inverted-hero 2x2 KPI cluster"
+      ]
+    },
+    {
+      "name": "Paired attention cards (orders / customers)",
+      "role": "Surfaces pending confirmations and customer replies with shared ↗ link",
+      "states_shown": [
+        "warning copy highlighted in coral"
+      ],
+      "connects_to": [
+        "Order list console"
+      ]
+    },
+    {
+      "name": "Color-capped order-status KPI cards",
+      "role": "Counts across New, Await accepting, On way, and Delivered stages",
+      "states_shown": [
+        "4 stage color caps"
+      ],
+      "connects_to": [
+        "Order list data table"
+      ]
+    },
+    {
+      "name": "Filterable Order list table",
+      "role": "Search, export, sort, active filter chips, pagination, bulk checkboxes, and inline status dropdowns",
+      "states_shown": [
+        "active filter chips (2)",
+        "on way / delivered / await pills"
+      ],
+      "connects_to": [
+        "Color-capped order-status KPI cards"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Obsidian (#0D0D0F) and charcoal (#1A1A1D) dark surfaces",
+      "Pure-white inverted emphasis (active nav square, hero KPI, '+ Add order')",
+      "Pastel stage accents (blue, coral, yellow, mint)",
+      "Consistent ↗ circular expand buttons"
+    ],
+    "links": [
+      "Both screens share exact chrome geometry, icon rail, top bar, and card corner radii.",
+      "The white-inverted emphasis rule cleanly designates the top focal element on each screen ('Total revenue' on Screen 1, '+ Add order' on Screen 2)."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Implement shared dark dashboard shell with a collapsible sidebar defaulting to expanded on desktop (>=1280px).",
+      "Wire the 4 color-capped status cards as interactive filter toggles synchronized with the filter chip bar.",
+      "Raise text luminance of secondary metadata and status dropdown text to meet WCAG AA contrast on dark charcoal."
+    ],
+    "risks": [
+      "Low-contrast muted grey subtitles and dark translucent status pills become unreadable on dim monitors.",
+      "Icon-only collapsed navigation hurts discoverability for occasional store managers."
+    ]
+  },
+  "pattern": {
+    "name": "Two-screen dark merchant suite with inverted focal highlight",
+    "use_when": [
+      "E-commerce or logistics admins want a dark overview-to-operations flow where one hero KPI and one primary CTA pop via white inversion."
+    ],
+    "avoid_when": [
+      "Environments where operators need persistent text-labeled navigation and high-contrast dense spreadsheet scanning."
+    ],
+    "must_preserve": [
+      "Reserve pure-white inversion for at most one hero element per viewport so hierarchy stays crisp.",
+      "Include active filter chips, Clear All, and pagination on high-volume order tables."
+    ],
+    "free_to_vary": [
+      "Stage cap colors",
+      "Chart types on the overview screen",
+      "Default sidebar collapsed vs expanded state"
+    ],
+    "adaptation_examples": [
+      "Dark-mode fulfillment portal pairing daily GMV metrics with a filterable shipment tracker.",
+      "SaaS support admin pairing ticket-volume overview with a status-capped ticket queue."
+    ],
+    "failure_modes": [
+      "Dropping secondary text and colored status pills below 3:1 contrast on dark surfaces.",
+      "Leaving contradictory totals across KPI cards and table headers.",
+      "Defaulting to unlabeled icon-only navigation on wide desktop screens."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly demonstrates a connected two-screen e-commerce workflow from store KPI overview to filterable order management."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong dark-mode composition using strategic pure-white hero inversion, crisp blue bars, and color-capped status cards."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Includes solid operational patterns (filter chips, pagination, inline status dropdowns), but has conflicting counts (35 vs 98; 187 vs 180), copy-pasted table rows, products under 'Sales by Category', and awkward labels ('Await accepting orders')."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Connected two-screen state transition, active filters, and chart hover callout work well, but icon-only navigation hides labels and dark status pills/subtitles have weak contrast."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Both screens share identical shell chrome, card radii, inverted-white emphasis rules, and accent tokens."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Well-executed dark bento admin with clever color-capped status cards and a shared-button paired KPI block."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 7.65:1; secondary text min 1.86:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 69,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-050",
+      "relation": "Dark-mode SaaS dashboard using pure-white inverted active states"
+    },
+    {
+      "id": "vixen-ui-051",
+      "relation": "Filterable SaaS list with active filter count and status tags"
+    }
+  ],
+  "lessons": [
+    "Using pure-white inversion sparingly (one hero KPI on Overview, one primary CTA on Order List) anchors dark-mode hierarchy effortlessly.",
+    "Dark-mode muted labels ('This month vs last', 'Than last week') and colored status pills require careful luminance calibration so they don't vanish into charcoal cards.",
+    "Never leave identical copy-pasted rows or conflicting order totals (35 vs 98; 187 vs 180) across linked dashboard screens."
+  ],
+  "tags": [
+    "dashboard",
+    "e-commerce",
+    "saas",
+    "dark-mode",
+    "two-screen",
+    "icon-rail",
+    "order-table",
+    "inverted-hero",
+    "donut-chart"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What do the expanded sidebar labels read when clicking '>>'?"
+  ]
+}

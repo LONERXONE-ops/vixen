@@ -1,0 +1,348 @@
+{
+  "id": "vixen-ui-067",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Minimalist light e-commerce sidebar with high-contrast dark active pill (StoreUI)",
+  "category": "navigation / sidebar",
+  "source_files": [
+    "batch-05/img-21"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1108378158351533461/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Visible brand wordmark: 'StoreUI'. Creator unconfirmed.",
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1200x1800",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FFFEFE",
+        "surface/tone (~92.6%, lum 0.994)"
+      ],
+      [
+        "#191330",
+        "surface/tone (~6.4%, lum 0.009)"
+      ],
+      [
+        "#8E8F95",
+        "surface/tone (~0.1%, lum 0.275)"
+      ],
+      [
+        "#BBBBC4",
+        "surface/tone (~0.1%, lum 0.501)"
+      ],
+      [
+        "#393947",
+        "surface/tone (~0.1%, lum 0.043)"
+      ],
+      [
+        "#E3E3E5",
+        "surface/tone (~0.1%, lum 0.771)"
+      ]
+    ],
+    "color_roles": "Pure white card on pastel sky-lavender backdrop; deep midnight-indigo pill for active row; near-black for inactive labels and icons; light cool grey for uppercase section headers; coral-to-violet gradient confined to the brand mark.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "StoreUI brand wordmark",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#191330",
+        "ratio": 17.83,
+        "ratio_low": 17.83,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "MENU section label",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#BBBBC4",
+        "ratio": 1.9,
+        "ratio_low": 1.9,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dashboard inactive label",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#1E202B",
+        "ratio": 16.19,
+        "ratio_low": 16.19,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Analytics active label",
+        "role": "primary",
+        "bg": "#191330",
+        "fg": "#FFFFFF",
+        "ratio": 17.84,
+        "ratio_low": 17.84,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Products inactive icon",
+        "role": "icon",
+        "bg": "#FFFFFF",
+        "fg": "#1E202B",
+        "ratio": 16.18,
+        "ratio_low": 16.18,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "APPS section label",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#BBBBC4",
+        "ratio": 1.9,
+        "ratio_low": 1.9,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Single white rounded-top vertical sidebar card centered on a soft blue-to-lavender diagonal gradient canvas, clipping cleanly at the bottom edge. Header displays a gradient twin-rhombus mark beside bold 'StoreUI'. Below sit two labeled groups: 'MENU' with six rows (Dashboard, Analytics, My Shop, Products, Discounts, Payouts) and 'APPS' with two rows (Calendar, Chat). 'Analytics' is enclosed in a full-width dark midnight-indigo rounded rectangle with inverted white icon and text. No collapse control, search bar, badge counts, or account footer are shown.",
+    "hierarchy": "Active 'Analytics' pill dominates via full fill inversion; 'StoreUI' header anchors the top; inactive items share equal high-contrast dark weight; muted uppercase 'MENU' and 'APPS' labels provide gentle section breaks.",
+    "typography": "Clean geometric sans-serif; bold dark wordmark, regular-to-medium nav labels, small tracked-out uppercase grey section dividers. Typeface unconfirmed.",
+    "iconography": "Consistent medium-stroke monochrome outline icons (pie chart, wave curve, storefront, isometric cube, percent starburst, tilted bill, calendar grid, double speech bubbles) switching cleanly to white inside the active pill.",
+    "materials": "Flat crisp white surface with very subtle elevation against a pastel gradient backdrop; matte dark solid active container.",
+    "background": "Soft light cyan-white to pale lavender diagonal gradient."
+  },
+  "interpretation": {
+    "aesthetic": "Modern merchant/e-commerce SaaS minimalism emphasizing high-contrast monochrome restraint with a single vibrant gradient brand mark.",
+    "implementation_notes": [
+      "Active pill can be rendered with a full-width rounded container (border-radius ~14-16px) and inverted foreground/icon tokens.",
+      "Icons use a shared currentColor stroke so active/inactive inversion needs only a parent color token swap.",
+      "Section headers should darken slightly from light grey to meet WCAG AA 4.5:1 without competing with primary nav labels."
+    ],
+    "caveat": "Inference from a static concept presentation; hover, focus, responsive, and collapsed behaviors are not shown."
+  },
+  "concept_work": {
+    "essence": "Anchor a calm white merchant sidebar with a single full-bleed dark inverted pill so active location reads instantaneously without relying on brand-hue saturation.",
+    "what_makes_it_work": [
+      "Maximum-contrast dark-on-white inactive labels paired with inverted white-on-indigo active pill make current location unmistakable.",
+      "Logical domain split separates core storefront operations ('MENU') from supporting productivity tools ('APPS').",
+      "Generous vertical padding and clean 1:1 icon-to-label alignment yield effortless visual scanning."
+    ],
+    "gaps_to_make_it_work": [
+      "Uppercase section headers ('MENU', 'APPS') measure only 1.9:1 (#BBBBC4 on #FFFFFF), well below readable contrast thresholds.",
+      "No collapsed rail state, toggle affordance, hover/focus state, or notification badges are defined.",
+      "Missing utility/footer zone (Settings, Store switcher, User profile) needed by real merchant dashboards."
+    ]
+  },
+  "components": [
+    {
+      "name": "Sidebar card shell",
+      "role": "Primary vertical navigation container",
+      "states_shown": [
+        "expanded"
+      ],
+      "connects_to": [
+        "Brand header",
+        "Navigation group headers",
+        "Navigation rows"
+      ]
+    },
+    {
+      "name": "Brand header (StoreUI)",
+      "role": "Product identity anchor at top of sidebar",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Sidebar card shell"
+      ]
+    },
+    {
+      "name": "Navigation group headers (MENU, APPS)",
+      "role": "Categorical labels separating core commerce routes from auxiliary apps",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Navigation rows"
+      ]
+    },
+    {
+      "name": "Navigation rows",
+      "role": "Icon-plus-label route links",
+      "states_shown": [
+        "active (Analytics)",
+        "inactive (7 routes)"
+      ],
+      "connects_to": [
+        "Sidebar card shell",
+        "Navigation group headers"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "white card surface (#FFFFFF)",
+      "deep indigo-black active surface + white inverted ink",
+      "near-black primary nav ink and stroke icons",
+      "muted uppercase tracked section headers",
+      "generous uniform row height and ~16px pill radius"
+    ],
+    "links": [
+      "Brand color is strictly isolated to the top logo mark so the active state relies purely on dark-vs-light polarity inversion.",
+      "Section spacing between 'MENU' and 'APPS' doubles standard row pitch to create clear visual chunking without divider lines."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Flex column nav container with semantic <nav>, <ul>, and aria-current='page' on the active link",
+      "Single color-token inversion class for the active dark pill using currentColor on inline SVG icons",
+      "Add collapsible rail breakpoint and keyboard focus ring tokens before shipping"
+    ],
+    "risks": [
+      "Pale grey section labels ('MENU', 'APPS') may fail contrast checks on white",
+      "No collapsed state or settings/account slot defined in the concept",
+      "Large vertical row padding may force scrolling on shorter laptop screens once more routes are added"
+    ]
+  },
+  "pattern": {
+    "name": "Inverted dark active-pill light sidebar",
+    "use_when": [
+      "Light-mode SaaS or e-commerce admin panels with 6-10 flat top-level routes",
+      "Products wanting zero hue competition between navigation chrome and colorful dashboard charts"
+    ],
+    "avoid_when": [
+      "Deep multi-level hierarchies requiring nested accordions",
+      "Dense enterprise tools needing 15+ visible routes without scrolling"
+    ],
+    "must_preserve": [
+      "High-contrast polarity inversion for the active pill",
+      "Persistent icon + label pairing on every row",
+      "Consistent icon stroke weight using currentColor"
+    ],
+    "free_to_vary": [
+      "Active pill dark tint (pure black, deep indigo, charcoal)",
+      "Corner radius of card and active pill",
+      "Number of top-level groups",
+      "Presence of trailing count badges"
+    ],
+    "adaptation_examples": [
+      "Creator storefront: add a store switcher in the header and compact row padding to fit a bottom Settings/Account row.",
+      "Dark mode counterpart: swap white card to charcoal and active dark pill to pure white with dark ink."
+    ],
+    "failure_modes": [
+      "Ultra-light grey section headers failing contrast",
+      "Missing collapsed rail state on narrow viewports",
+      "Over-padded rows pushing utility links below the fold"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear e-commerce merchant navigation ('StoreUI', My Shop, Products, Discounts, Payouts) split logically into core MENU and auxiliary APPS, though utility/account destinations are absent."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp spacing, generous cadence, high-contrast active pill focal point, and restrained pastel backdrop; slightly sparse vertical density."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Current location ('Analytics') is unmistakable and grouping is clean, but no collapsed state, collapse toggle, or nested/utility navigation is defined."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Main active and inactive states are immediately legible with clear icon+label pairs, but hover/focus, collapsed rail, search, and badge states are missing."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform outline icon stroke weight, consistent horizontal alignment, typography, and vertical rhythm across all eight rows."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Competent execution of a standard light-mode SaaS sidebar with a dark pill active highlight; minimal structural novelty."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 16.19:1; secondary text min 1.9:1; icon min 16.18:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 67,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 67,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-070",
+      "relation": "sibling light-mode commerce sidebar that adds curved-branch nested accordions and count badges"
+    },
+    {
+      "id": "vixen-ui-073",
+      "relation": "multi-variant SaaS sidebar kit demonstrating light/dark parity and utility footers"
+    }
+  ],
+  "lessons": [
+    "Polarity inversion (dark active pill on a white rail) delivers effortless location clarity while keeping colorful brand accents out of dashboard chrome.",
+    "Do not let uppercase section labels fade below readable contrast just to look subtle; spacing alone already creates hierarchy."
+  ],
+  "tags": [
+    "sidebar",
+    "light-mode",
+    "e-commerce",
+    "active-pill",
+    "minimal",
+    "saas"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How does the sidebar collapse on narrow screens and where do Settings/Account live?"
+  ]
+}

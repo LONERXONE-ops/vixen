@@ -1,0 +1,389 @@
+{
+  "id": "vixen-ui-111",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Highpo tennis & fitness bento: pine-teal, pistachio-lime, and court-photo dashboard",
+  "category": "bento grid / fitness dashboard",
+  "source_files": [
+    "batch-05/img-68"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/609252655873176838/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'Highpo' centered on top-right tennis racket photo",
+  "contains_third_party_content": "HEAD logo visible on tennis racket frame, Puma logo on neon tennis shoes, tennis ball and workout athlete photographs, small user avatars.",
+  "measured": {
+    "image_dimensions": "640x800",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#ECECEC",
+        "surface/tone (~68.3%, lum 0.838)"
+      ],
+      [
+        "#125B5C",
+        "surface/tone (~6.2%, lum 0.084)"
+      ],
+      [
+        "#C4E8A2",
+        "surface/tone (~3.9%, lum 0.722)"
+      ],
+      [
+        "#6A98AB",
+        "surface/tone (~3.5%, lum 0.285)"
+      ],
+      [
+        "#87946B",
+        "surface/tone (~1.7%, lum 0.274)"
+      ],
+      [
+        "#486578",
+        "surface/tone (~0.4%, lum 0.121)"
+      ],
+      [
+        "#115A5A",
+        "saturated accent (~7.4%, sat 0.82)"
+      ],
+      [
+        "#6B98AD",
+        "saturated accent (~3%, sat 0.38)"
+      ],
+      [
+        "#486578",
+        "saturated accent (~1%, sat 0.4)"
+      ]
+    ],
+    "color_roles": "Soft light-grey canvas frames crisp white data cards, one deep pine-teal anchor tile ('Daily Challenge'), and pistachio-lime accents lifted directly from the sunlit tennis ball and neon court shoes in the photography.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Card title 'Daily Challenge'",
+        "role": "primary",
+        "bg": "#135A5B",
+        "fg": "#FFFFFF",
+        "ratio": 7.9,
+        "ratio_low": 7.9,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "CTA button 'Start Plan'",
+        "role": "primary",
+        "bg": "#FCFDFA",
+        "fg": "#050908",
+        "ratio": 19.65,
+        "ratio_low": 16.35,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card title 'Calorie Overview'",
+        "role": "primary",
+        "bg": "#FBFBF9",
+        "fg": "#010502",
+        "ratio": 19.84,
+        "ratio_low": 18.01,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Metric '- 3,890 Kcal' on white",
+        "role": "secondary",
+        "bg": "#FBFBF9",
+        "fg": "#BDBDBB",
+        "ratio": 1.82,
+        "ratio_low": 1.72,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Metric '+1,750 Kcal' on lime",
+        "role": "secondary",
+        "bg": "#C5EAA4",
+        "fg": "#7DA15D",
+        "ratio": 2.19,
+        "ratio_low": 2.04,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Play button icon",
+        "role": "icon",
+        "bg": "#16595A",
+        "fg": "#FFFFFF",
+        "ratio": 8.04,
+        "ratio_low": 8.04,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Three-row asymmetric fitness bento layout centered on a neutral light-grey frame with tight uniform gutters and ~18px corner radii. Row 1 pairs a ~58%-wide dark pine-teal 'Daily Challenge' tile ('Do your Plan Every day before 12 pm', '28 users already started', 3 avatars + '+25') with a ~42%-wide photo tile of a tennis racket overlaid with bold white 'Highpo'. Row 2 has three columns: a tall photo tile ('Daily Tennis / 2,780 Kcal' + white pill 'Start Plan' over a tennis ball on court), a wide white 'Calorie Overview' card ('SEP 12 - SEP 17 / 24', '-587 Kcal AVERAGE', Weekly/Monthly segmented control, diverging teal/lime bar chart Mon-Sun where every day displays '12', footer 'You must to burn 4,780 Kcal next week.'), and two stacked right cards (white 'Workout - 3,890 Kcal' with lime runner icon; pistachio-lime 'Meals +1,750 Kcal' with white bottle icon). Row 3 places a white semicircular segmented gauge ('+2,425 Kcal were burned overall.', Burned/Taken legend) on the left, three stacked workout timer strips in the center (lime '01:05:38 time' + bike, white 'Next Side-Kick Squat' + thumbnail + dark teal play circle, white '00:48:20 time' + weights), and a narrow vertical photo of neon-lime tennis shoes on a blue court at bottom-right.",
+    "hierarchy": "Top-left deep teal tile and top-right 'Highpo' photo establish brand and challenge context; the central 'Calorie Overview' diverging bar chart and 'Daily Tennis / Start Plan' card anchor the middle row, while the radial calorie gauge and timer bars anchor the bottom.",
+    "typography": "Clean geometric sans-serif throughout. Bold/medium dark charcoal on white/lime cards, crisp white on dark teal and photos. Notable copy/label flaws: 'You must to burn 4,780 Kcal next week.', erratic capitalization ('Do your Plan Every day'), and every x-axis date repeating '12' ('Mon 12, TUE 12, WED 12...'). Typeface unconfirmed.",
+    "iconography": "Thin-line athletic icons (runner, bottle, bicycle, kettlebells/weights), minimal two-line menu indicators, circular dark-teal play button.",
+    "materials": "Flat matte cards (white, deep pine-teal, pistachio-lime) paired with full-bleed crisp daylight photography.",
+    "background": "Solid neutral pale grey (#EAEBEA-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Athletic lifestyle bento dashboard connecting real sports photography directly to UI color tokens.",
+    "implementation_notes": [
+      "Sub-row CSS Grid (or nested column tracks per row) allows Row 1's 58/42 split, Row 2's 28/45/27 split, and Row 3's 38/42/20 split while maintaining uniform outer edges and gutters.",
+      "Pistachio-lime UI fills intentionally mirror the chartreuse tennis ball and neon court shoes, echoing the art-derived accent strategy in vixen-ui-039."
+    ],
+    "caveat": "Inference from static Dribbble/Pinterest fitness dashboard concept."
+  },
+  "concept_work": {
+    "essence": "Extracting pistachio-lime and court-teal directly from sunlit tennis photography produces an energetic, cohesive athletic bento—though faint grey calorie figures on white/lime cards and template copy bugs hold it back from production readiness.",
+    "what_makes_it_work": [
+      "Color harmony between photography (tennis ball, neon shoes, blue-green court) and UI fills (pine-teal, pistachio-lime) makes the entire grid feel curated by one art director.",
+      "Strong compositional variety across rows: dark teal anchor top-left, data chart center, radial gauge bottom-left, stacked timer bars bottom-center, vertical shoe photo bottom-right.",
+      "Avatar count math is accurate ('28 users' = 3 shown avatars + '+25' chip), and 'Start Plan' sits cleanly in a high-contrast white pill."
+    ],
+    "gaps_to_make_it_work": [
+      "Low-contrast secondary metrics: pale grey '- 3,890 Kcal' on white ('Workout') and muted grey '+1,750 Kcal' on pistachio-lime ('Meals') drop below WCAG AA.",
+      "Chart x-axis copy-paste bug: header says 'SEP 12 - SEP 17 / 24' (6 days) while all 7 day ticks read '12' ('Mon 12, TUE 12, WED 12, THU 12, FRI 12, SAT 12, SUN 12').",
+      "Grammar and casing slips: 'You must to burn 4,780 Kcal next week.' and 'Do your Plan Every day before 12 pm'.",
+      "White 'Daily Tennis / 2,780 Kcal' and 'Highpo' sit directly over sunlit photography without dark scrims, creating fragile text contrast."
+    ]
+  },
+  "components": [
+    {
+      "name": "Daily Challenge banner card",
+      "role": "deep teal social accountability header with avatar stack",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Daily Tennis plan card"
+      ]
+    },
+    {
+      "name": "Brand photography tile",
+      "role": "editorial tennis identity anchor ('Highpo')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Daily Tennis plan card",
+      "role": "photo-led workout launcher with 'Start Plan' CTA",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Daily Challenge banner card"
+      ]
+    },
+    {
+      "name": "Calorie Overview chart card",
+      "role": "Weekly/Monthly diverging burned-vs-taken bar chart",
+      "states_shown": [
+        "Weekly active",
+        "Monthly inactive"
+      ],
+      "connects_to": [
+        "Workout & Meals KPI tiles"
+      ]
+    },
+    {
+      "name": "Workout & Meals KPI tiles",
+      "role": "stacked calorie expenditure and intake summaries",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Calorie Overview chart card"
+      ]
+    },
+    {
+      "name": "Semicircular calorie gauge",
+      "role": "overall net-burn radial meter ('+2,425 Kcal')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Calorie Overview chart card"
+      ]
+    },
+    {
+      "name": "Stacked activity timer bars",
+      "role": "logged session durations and 'Next: Side-Kick Squat' play trigger",
+      "states_shown": [
+        "active/highlighted (lime)",
+        "next-up with play",
+        "default"
+      ],
+      "connects_to": [
+        "Daily Tennis plan card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "light neutral grey frame",
+      "deep pine-teal primary brand/burned token",
+      "pistachio-lime energy/taken token derived from tennis ball & shoes",
+      "uniform ~18px card radius and tight gutter"
+    ],
+    "links": [
+      "Pine-teal and pistachio-lime carry consistent chart semantics across both the diverging bar chart and the radial semicircular gauge (Burned = dark teal, Taken = lime).",
+      "Two photography tiles at opposite corners (top-right racket, bottom-right shoes) plus mid-left tennis ball create a clean diagonal photographic triangle."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Row-based CSS Grid tracks (or 12-column grid with explicit column spans) to preserve distinct split ratios per row",
+      "SVG diverging bar chart and segmented arc gauge driven by shared burned/taken series tokens",
+      "Add subtle top-down dark gradient scrims over photo cards ('Daily Tennis', 'Highpo') to guarantee white-text legibility"
+    ],
+    "risks": [
+      "Three different column splits across three rows require careful responsive breakpoints on tablet/mobile",
+      "Grey metrics on white and lime cards fail readability checks in bright outdoor/gym lighting",
+      "Unverified chart date labels and grammar errors undermine trust in a health/calorie tracker"
+    ]
+  },
+  "pattern": {
+    "name": "Photo-derived palette fitness bento dashboard",
+    "use_when": [
+      "Consumer sports, wellness, or coaching apps blending editorial photography with daily activity metrics and quick-start workouts"
+    ],
+    "avoid_when": [
+      "Clinical or high-density sports-science telemetry where photography steals space from multi-series analytics"
+    ],
+    "must_preserve": [
+      "Consistent semantic color mapping between Burned (dark) and Taken (light accent) across every chart",
+      "High-contrast ink on pastel-lime cards (dark pine-teal or charcoal, never light grey)",
+      "Protective scrims under text overlaid on bright sports photography"
+    ],
+    "free_to_vary": [
+      "sport imagery and derived hue pair",
+      "gauge geometry (radial vs linear)",
+      "number of stacked timer strips"
+    ],
+    "adaptation_examples": [
+      "Running club dashboard: terracotta track photography paired with deep burgundy and coral UI tiles.",
+      "Swimming tracker: pool-blue photography paired with deep navy and aqua accent cards."
+    ],
+    "failure_modes": [
+      "Placing pale grey stat values on pastel green or white surfaces",
+      "Leaving duplicated day numbers ('Mon 12, TUE 12, WED 12') on chart axes",
+      "Overlaying white headlines on bright tennis-court photos without a scrim"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Immediately readable as a tennis-oriented daily fitness and calorie tracking overview with clear workout start actions."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Cohesive photo-to-UI color harmony, balanced 3-row visual weight, and clean geometric charts; light-grey calorie figures look washed out."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Good Weekly/Monthly toggle and semantic Burned/Taken color consistency, weakened by repeated '12' axis ticks ('Mon 12, TUE 12...'), 6-day header vs 7 bars, and 'You must to burn' grammar error."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear primary CTAs ('Start Plan', play button on next exercise) and active Weekly tab state; hover/empty states and card menu targets are unshown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform gutters, radii, icon stroke weight, and teal/lime semantic tokens across charts and widgets."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Diagonal photographic triangle anchoring a lime-and-teal athletic palette gives a familiar fitness bento crisp editorial character."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 7.9:1; secondary text min 1.72:1; icon min 8.04:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 74,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 74,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-039",
+      "relation": "art-led bento deriving UI accent color directly from featured imagery"
+    },
+    {
+      "id": "vixen-ui-108",
+      "relation": "lime-accented modular bento dashboard mixing KPI cards and charts"
+    },
+    {
+      "id": "vixen-ui-104",
+      "relation": "brand + metrics + photography bento composition"
+    }
+  ],
+  "lessons": [
+    "Pulling UI accent colors directly from editorial photography (tennis ball and neon shoes -> pistachio-lime) unifies photo tiles and data charts effortlessly.",
+    "Always pair pastel accent cards (like pistachio-lime 'Meals') with dark primary/secondary ink—medium grey collapses contrast on light colored fills.",
+    "Verify chart x-axis tick labels ('Mon 12, TUE 12...' vs 'SEP 12 - SEP 17') and grammar in dashboard mockups before review."
+  ],
+  "tags": [
+    "bento",
+    "fitness",
+    "tennis",
+    "dashboard",
+    "teal",
+    "lime",
+    "charts",
+    "photography"
+  ],
+  "open_questions": [
+    "Creator confirmation and whether 'Highpo' is a real brand or conceptual fitness app?"
+  ]
+}

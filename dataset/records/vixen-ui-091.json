@@ -1,0 +1,371 @@
+{
+  "id": "vixen-ui-091",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Three-tier SaaS pricing table with elevated periwinkle Pro breakout card",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-47"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/919297342752188120/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1920x1317",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F8F8FB",
+        "surface/tone (~86.3%, lum 0.938)"
+      ],
+      [
+        "#6B84E5",
+        "surface/tone (~9.8%, lum 0.253)"
+      ],
+      [
+        "#556ED1",
+        "surface/tone (~0.5%, lum 0.178)"
+      ],
+      [
+        "#CED5F1",
+        "surface/tone (~1%, lum 0.669)"
+      ],
+      [
+        "#221C4F",
+        "surface/tone (~0.2%, lum 0.018)"
+      ],
+      [
+        "#0A043B",
+        "surface/tone (~0.1%, lum 0.005)"
+      ],
+      [
+        "#728AEC",
+        "saturated accent (~8.2%, sat 0.52)"
+      ],
+      [
+        "#5972D5",
+        "saturated accent (~2.4%, sat 0.58)"
+      ],
+      [
+        "#231D4F",
+        "saturated accent (~0.5%, sat 0.63)"
+      ]
+    ],
+    "color_roles": "Pale cool-lavender canvas framing a unified white container for Base and Enterprise; a solid periwinkle-indigo breakout card elevates Pro in the center with a diffused blue drop shadow and an inverted white CTA pill.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Section headline 'Simple, transparent pricing'",
+        "role": "primary",
+        "bg": "#F6F6FA",
+        "fg": "#050035",
+        "ratio": 18.35,
+        "ratio_low": 17.64,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active toggle 'MONTHLY' (white on blue)",
+        "role": "primary",
+        "bg": "#566FD1",
+        "fg": "#FFFFFF",
+        "ratio": 4.58,
+        "ratio_low": 4.58,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Pro feature 'Own analytics platform' (white on periwinkle)",
+        "role": "primary",
+        "bg": "#6881E2",
+        "fg": "#FFFFFF",
+        "ratio": 3.62,
+        "ratio_low": 3.62,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Pro badge 'MOST POPULAR' (white on translucent blue)",
+        "role": "primary",
+        "bg": "#6E87E9",
+        "fg": "#FFFFFF",
+        "ratio": 3.33,
+        "ratio_low": 3.33,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Pro CTA 'Upgrade' (blue on white pill)",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#3F5CCB",
+        "ratio": 5.82,
+        "ratio_low": 5.27,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Base description 'For most businesses...' (grey on white)",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#64607E",
+        "ratio": 5.98,
+        "ratio_low": 5.37,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Wide desktop pricing section on a very pale cool-lavender-white canvas. Top stack: deep-navy headline 'Simple, transparent pricing', grey subtitle 'No contracts. No surprise fees.', and a compact two-option pill toggle ('MONTHLY' active in periwinkle-blue with white label | 'YEARLY' on white with grey label; no annual discount callout). Below sits one wide rounded white card containing 'Base' ($80/month, left) and 'Enterprise' ($260/month, right), bisected by a taller elevated solid periwinkle-blue 'Pro' card ($120/month) breaking out above and below the white container with a deep blue diffused shadow and a translucent pill badge 'MOST POPULAR' top-right. Bottom pill CTAs read 'Downgrade' (pale blue-grey on Base), 'Upgrade' (white pill on Pro), and 'Upgrade' (pale blue-grey on Enterprise). Crucially, all three tiers contain literally identical descriptions with the exact same typo ('For most businesses that want to otpimize web queries') and literally identical 5-item feature lists ('All limited links', 'Own analytics platform', 'Chat support', 'Optimize hashtags', 'Unlimited users').",
+    "hierarchy": "Centered headline, pill toggle, elevated periwinkle Pro breakout card, then Base and Enterprise flanking columns.",
+    "typography": "Clean geometric sans-serif with bold dark-navy numerals and headings, medium body copy, and uppercase micro-labels on the toggle and 'MOST POPULAR' pill. Repeated typo 'otpimize' appears on all three cards. Typeface unconfirmed.",
+    "iconography": "Small soft-tinted circular checkmark badges beside every feature line (light lavender circle on white cards; translucent white-blue circle on the Pro card).",
+    "materials": "Unified white outer container paired with a raised solid periwinkle card casting a colored ambient drop shadow.",
+    "background": "Very pale lavender-tinted white."
+  },
+  "interpretation": {
+    "aesthetic": "Classic crisp SaaS marketing pricing table using a dramatic vertical breakout card and colored ambient glow to anchor the mid-tier plan.",
+    "implementation_notes": [
+      "Breaking the middle card above and below a shared white backdrop card creates stronger figure-ground drama than three separate equal-gap cards.",
+      "Colored ambient shadow (matching the periwinkle card hue at low opacity) avoids muddy grey shadows on pale blue-white canvases."
+    ],
+    "caveat": "Inference from static concept shot; yearly pricing and responsive stacking are not shown."
+  },
+  "concept_work": {
+    "essence": "Unified-container pricing grid broken vertically by an elevated full-bleed periwinkle Pro card.",
+    "what_makes_it_work": [
+      "Single white backdrop card uniting Base and Enterprise makes the taller, blue-inverted Pro card pop immediately.",
+      "Crisp white CTA pill on the blue Pro card provides unmistakable visual contrast against the muted pale-grey flanking buttons.",
+      "Colored ambient shadow reinforces depth cleanly on a light lavender canvas."
+    ],
+    "gaps_to_make_it_work": [
+      "All three plans ($80, $120, $260/month) list the exact same 5 features and exact same description verbatim—including the typo 'otpimize'—giving users zero reason to pay more than $80/month.",
+      "CTA labels show 'Downgrade' on Base and 'Upgrade' on both Pro and Enterprise without indicating any current plan, creating an impossible subscription state.",
+      "White text on mid-light periwinkle (#6B7FE8-range) and especially the translucent 'MOST POPULAR' pill risks falling below WCAG contrast thresholds.",
+      "Yearly toggle omits any discount incentive ('Save X%')."
+    ]
+  },
+  "components": [
+    {
+      "name": "Billing pill toggle",
+      "role": "switch monthly/yearly cadence",
+      "states_shown": [
+        "MONTHLY active"
+      ],
+      "connects_to": [
+        "Unified pricing container"
+      ]
+    },
+    {
+      "name": "Unified flanking container",
+      "role": "shared white card for Base and Enterprise",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Pro breakout card",
+        "Secondary tier CTA"
+      ]
+    },
+    {
+      "name": "Pro breakout card",
+      "role": "elevated focal tier ($120/month)",
+      "states_shown": [
+        "highlighted with MOST POPULAR pill"
+      ],
+      "connects_to": [
+        "Primary inverted CTA"
+      ]
+    },
+    {
+      "name": "Tier action buttons",
+      "role": "plan change triggers",
+      "states_shown": [
+        "Downgrade (Base)",
+        "Upgrade white pill (Pro)",
+        "Upgrade tinted (Enterprise)"
+      ],
+      "connects_to": [
+        "Unified flanking container",
+        "Pro breakout card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "periwinkle-indigo primary brand fill + pale lavender secondary tint",
+      "colored ambient drop shadow on elevated Pro card",
+      "20px–24px card radii + full-pill buttons",
+      "circular checkmark list badges"
+    ],
+    "links": [
+      "Flanking tiers share one uninterrupted white surface so the center Pro card reads as a deliberate vertical interruption.",
+      "Pro inverts the exact color relationship of the flanking tiers (blue fill / white CTA vs. white fill / tinted CTA)."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Outer rounded white container with 3-column grid where the center column applies negative vertical margin (e.g., -28px) and colored box-shadow.",
+      "Darken the periwinkle card surface to #4F46E5 or deeper so white body copy and the 'MOST POPULAR' badge pass >=4.5:1 contrast."
+    ],
+    "risks": [
+      "Medium periwinkle backgrounds (#6C80EA) routinely fail 4.5:1 contrast with white body text and drop below 3:1 on lighter translucent badges.",
+      "Copying template bullets across tiers without real plan differentiation invalidates the entire pricing table."
+    ]
+  },
+  "pattern": {
+    "name": "Shared-sheet pricing table with vertical center breakout",
+    "use_when": [
+      "Highlighting a single recommended tier dramatically inside a 3-tier SaaS pricing section",
+      "Reducing visual noise between non-featured tiers by uniting them on one clean white backdrop"
+    ],
+    "avoid_when": [
+      "All tiers need equal neutrality (e.g., usage-based calculators or regulated plans)",
+      "Brand accent color is too light to hold accessible white body text"
+    ],
+    "must_preserve": [
+      "Distinct, genuinely escalating feature lists across every price tier",
+      "Accessible (>=4.5:1) surface contrast on the inverted center card",
+      "Consistent subscription state (if showing Downgrade/Upgrade, explicitly mark the Current Plan)"
+    ],
+    "free_to_vary": [
+      "Breakout vertical offset amount",
+      "Brand hue of the elevated card",
+      "Yearly savings badge inside the billing toggle"
+    ],
+    "adaptation_examples": [
+      "Darkening the Pro card to deep indigo (#4338CA) and writing distinct quotas (50 links / 500 links / Unlimited) across Base, Pro, and Enterprise.",
+      "Marking Base as 'Current Plan' (disabled button) if designing an in-app upgrade modal."
+    ],
+    "failure_modes": [
+      "Duplicating identical feature lists and typos across different price tiers",
+      "Showing 'Downgrade' and 'Upgrade' CTAs with no 'Current Plan' anchor",
+      "Using mid-light periwinkle backgrounds that fail white-text contrast"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Immediately readable as a three-tier SaaS pricing layout, but identical features across $80, $120, and $260 plans undermine its actual decision-making purpose."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong architectural figure-ground separation via the elevated periwinkle Pro breakout card over a unified white container, with clean typography and colored ambient shadow."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 1,
+        "weight": 20,
+        "points": 4,
+        "evidence": [
+          "Violates core pricing-table rules: all three tiers ($80, $120, $260/mo) list identical features verbatim with the repeated typo 'otpimize', and 'Downgrade' / 'Upgrade' / 'Upgrade' CTAs imply an existing subscriber without marking any current plan."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Toggle state and featured-plan focus are clear, but identical feature sets, missing current-plan state, and no annual discount cue hinder plan selection."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Type scale, circular check badges, pill radii, and color tokens are cleanly harmonized across the shared container and breakout card."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar centered-breakout SaaS pricing pattern executed with clean surface polish."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.33:1; secondary text min 5.37:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 56,
+    "critical_failures": [
+      {
+        "code": "CF3",
+        "description": "Core pricing tier differentiation is contradicted by identical features and impossible plan-change states",
+        "detail": [
+          "Base ($80/mo), Pro ($120/mo), and Enterprise ($260/mo) display verbatim identical descriptions (including typo 'otpimize') and identical 5-item feature lists.",
+          "Buttons show 'Downgrade' on Base and 'Upgrade' on both Pro and Enterprise without identifying any current tier."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 56,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-086",
+      "relation": "three-tier periwinkle-lavender SaaS pricing section"
+    },
+    {
+      "id": "vixen-ui-094",
+      "relation": "elevated inverted center card in 3-tier pricing"
+    },
+    {
+      "id": "vixen-ui-090",
+      "relation": "placeholder/corrupted copy triggering CF3"
+    }
+  ],
+  "lessons": [
+    "Always author genuinely differentiated quotas and perks across tiers—copy-pasting bullets across $80/$120/$260 plans turns a pricing table into decorative filler.",
+    "If using in-app 'Downgrade' and 'Upgrade' button labels, always designate one tier as 'Current Plan' so the state transition makes sense.",
+    "Mid-light periwinkle cards (#667EEA-range) need darkening to indigo (#4F46E5 or darker) for accessible white text and translucent pills."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "saas",
+    "three-tier",
+    "breakout-card",
+    "periwinkle",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was this intended as a public marketing page or an authenticated billing upgrade screen?"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "total_records": 113,
+  "schema_v21_count": 104,
+  "schema_v20_count": 0,
+  "schema_v10_count": 9,
+  "scored_count": 104,
+  "mean_final_score": 68.8,
+  "category_means": {
+    "purpose": 3.79,
+    "visual": 3.91,
+    "discipline": 3.08,
+    "usability": 3.23,
+    "consistency": 3.82,
+    "originality": 3.29,
+    "accessibility": 2.83
+  },
+  "accessibility_distribution": {
+    "1": 23,
+    "2": 20,
+    "3": 30,
+    "4": 14,
+    "5": 17
+  },
+  "under_3_conservative_count": 59,
+  "under_3_conservative_pct": 56.7,
+  "critical_failure_count": 28,
+  "critical_failure_pct": 26.9,
+  "readiness_distribution": {
+    "A": 11,
+    "B": 78,
+    "C": 15
+  },
+  "readiness_a_ids": [
+    "vixen-ui-016",
+    "vixen-ui-028",
+    "vixen-ui-059",
+    "vixen-ui-069",
+    "vixen-ui-087",
+    "vixen-ui-089",
+    "vixen-ui-093",
+    "vixen-ui-101",
+    "vixen-ui-105",
+    "vixen-ui-106",
+    "vixen-ui-112"
+  ],
+  "readiness_c_ids": [
+    "vixen-ui-036",
+    "vixen-ui-043",
+    "vixen-ui-045",
+    "vixen-ui-047",
+    "vixen-ui-060",
+    "vixen-ui-062",
+    "vixen-ui-063",
+    "vixen-ui-075",
+    "vixen-ui-077",
+    "vixen-ui-078",
+    "vixen-ui-082",
+    "vixen-ui-090",
+    "vixen-ui-091",
+    "vixen-ui-092",
+    "vixen-ui-107"
+  ],
+  "effort_distribution": {
+    "Low": 41,
+    "Medium": 49,
+    "High": 14
+  },
+  "top_categories": [
+    [
+      "dashboard",
+      13
+    ],
+    [
+      "navigation",
+      12
+    ],
+    [
+      "card",
+      10
+    ],
+    [
+      "mobile fintech",
+      10
+    ],
+    [
+      "ai-interface",
+      10
+    ],
+    [
+      "bento grid",
+      10
+    ],
+    [
+      "web ui",
+      9
+    ],
+    [
+      "landing page",
+      7
+    ],
+    [
+      "form",
+      3
+    ],
+    [
+      "web onboarding",
+      3
+    ],
+    [
+      "website",
+      2
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "authentication",
+      2
+    ],
+    [
+      "onboarding",
+      2
+    ],
+    [
+      "explainer",
+      1
+    ],
+    [
+      "ui kit",
+      1
+    ],
+    [
+      "portfolio",
+      1
+    ],
+    [
+      "mobile e-commerce",
+      1
+    ],
+    [
+      "product page",
+      1
+    ],
+    [
+      "portfolio website",
+      1
+    ],
+    [
+      "mobile onboarding",
+      1
+    ],
+    [
+      "mobile game ui",
+      1
+    ],
+    [
+      "mobile ui",
+      1
+    ]
+  ]
+}

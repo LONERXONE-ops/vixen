@@ -1,0 +1,368 @@
+{
+  "id": "vixen-ui-069",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Mobile fintech bottom navigation bar with traveling floating-medallion notch across all five tab states",
+  "category": "navigation / tab bar",
+  "source_files": [
+    "batch-05/img-23"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/634655772534178167/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2000x3735",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#4523E9",
+        "surface/tone (~57.4%, lum 0.084)"
+      ],
+      [
+        "#FFFFFF",
+        "surface/tone (~37.7%, lum 0.998)"
+      ],
+      [
+        "#65676B",
+        "surface/tone (~1.3%, lum 0.135)"
+      ],
+      [
+        "#D1BCFF",
+        "surface/tone (~0.9%, lum 0.569)"
+      ],
+      [
+        "#B5A7F8",
+        "surface/tone (~0.3%, lum 0.442)"
+      ],
+      [
+        "#452AC9",
+        "surface/tone (~0.3%, lum 0.071)"
+      ],
+      [
+        "#4523E9",
+        "saturated accent (~58.2%, sat 0.85)"
+      ],
+      [
+        "#7360CC",
+        "saturated accent (~0.3%, sat 0.53)"
+      ]
+    ],
+    "color_roles": "Pure white rounded tab bar over vibrant electric-indigo canvas (which doubles as the cutout ring around the active medallion); deep near-black for bold active labels; medium neutral grey for inactive icons and labels; indigo outline with lavender duotone fill for active medallion icons.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Home active label (state 1)",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#131313",
+        "ratio": 18.5,
+        "ratio_low": 17.85,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Cards inactive label (state 1)",
+        "role": "primary",
+        "bg": "#FEFFFF",
+        "fg": "#5D5E61",
+        "ratio": 6.46,
+        "ratio_low": 6.03,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Add Funds active label (state 3)",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#121212",
+        "ratio": 18.61,
+        "ratio_low": 17.97,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction inactive label (state 2)",
+        "role": "primary",
+        "bg": "#FEFFFF",
+        "fg": "#5E5F61",
+        "ratio": 6.41,
+        "ratio_low": 6,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Profile active label (state 5)",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#131313",
+        "ratio": 18.55,
+        "ratio_low": 17.9,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Cards inactive icon (state 1)",
+        "role": "icon",
+        "bg": "#FFFFFF",
+        "fg": "#5E6063",
+        "ratio": 6.31,
+        "ratio_low": 6,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Vertical presentation sheet on a bright electric-indigo background titled 'MOBILE / NAVIGATION BAR' in large white type. Below are five stacked white rounded-rectangle bottom bars demonstrating every active state in order: Home, Cards, Add Funds, Transaction, and Profile. Each bar includes a centered dark-grey iOS home indicator at the bottom. Whichever tab is active elevates into a large white circular medallion above the bar's top edge, seated inside a smooth concave U-shaped bezier cutout that reveals a clean indigo gap around the circle. On outer tabs (Home, Profile), the concave curve blends smoothly into the bar's outer rounded corner. Active icons enlarge and adopt indigo/lavender duotone styling; active labels shift to bold black while inactive icons and labels remain regular-weight medium grey.",
+    "hierarchy": "Raised floating circular medallion immediately pulls the eye to the current destination, reinforced by larger duotone iconography and bold black label typography.",
+    "typography": "Clean geometric sans-serif; bold near-black for the active tab label, regular medium-grey for inactive labels, all sharing a single horizontal baseline. Typeface unconfirmed.",
+    "iconography": "Consistent thin-stroke outline icons (house, credit card, wallet with plus, bidirectional arrows, circular user) that scale up and gain indigo/lavender duotone fill when promoted into the floating medallion.",
+    "materials": "Flat crisp vector white surfaces with zero drop shadow, relying entirely on negative-space cutout geometry against the saturated indigo background.",
+    "background": "Solid electric violet-indigo (#4223F6-range) presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Playful, crisp consumer fintech mobile UI highlighting smooth traveling-notch geometry across all five slot positions.",
+    "implementation_notes": [
+      "The traveling concave notch can be rendered with an animated SVG path or CSS clip-path translating horizontally to the active tab's X-center.",
+      "Because the colored gap around the floating circle relies on the page background showing through, real screens with light/white content need either a subtle border/drop-shadow on the medallion and bar or an opaque tinted ring.",
+      "Bottom padding explicitly clears the iOS home indicator bar across all five states."
+    ],
+    "caveat": "Inference from a static state matrix; transition easing and real-screen scroll behavior over white content are not shown."
+  },
+  "concept_work": {
+    "essence": "Demonstrate complete five-tab state coverage for a traveling concave-notch bottom bar, including the tricky first- and last-tab outer-edge curve transitions.",
+    "what_makes_it_work": [
+      "Shows all five active states—explicitly proving clean concave-to-corner geometry on edge tabs ('Home' and 'Profile').",
+      "Redundant multi-channel active cue: vertical elevation, concave notch cutout, icon scale + duotone fill, and bold black text.",
+      "Persistent text labels on every tab and built-in iOS home indicator clearance make it far more practical than icon-only notch bars."
+    ],
+    "gaps_to_make_it_work": [
+      "The notch cutout relies on the solid dark-indigo presentation backdrop for edge separation; over a typical white fintech screen, both the white bar and white medallion would lose contrast without shadows or borders.",
+      "In the 'Transaction' active state, the lower arrow uses very pale lavender against white, reducing stroke clarity compared to the other four duotone icons.",
+      "Label copy uses singular 'Transaction' beside plural 'Cards', and 'Transaction' sits tightly spaced next to 'Add Funds' and 'Profile'."
+    ]
+  },
+  "components": [
+    {
+      "name": "Notched bottom tab bar shell",
+      "role": "Floating white rounded bottom bar with dynamic U-shaped top cutout",
+      "states_shown": [
+        "notch at slot 1",
+        "slot 2",
+        "slot 3",
+        "slot 4",
+        "slot 5"
+      ],
+      "connects_to": [
+        "Floating active medallion",
+        "Inactive tab slots",
+        "iOS home indicator"
+      ]
+    },
+    {
+      "name": "Floating active medallion",
+      "role": "Elevated white circle housing the enlarged duotone active icon",
+      "states_shown": [
+        "Home",
+        "Cards",
+        "Add Funds",
+        "Transaction",
+        "Profile"
+      ],
+      "connects_to": [
+        "Notched bottom tab bar shell"
+      ]
+    },
+    {
+      "name": "Tab items (icon + persistent label)",
+      "role": "Five equal-width mobile fintech destinations",
+      "states_shown": [
+        "active (bold black label + elevated medallion)",
+        "inactive (grey outline + regular label)"
+      ],
+      "connects_to": [
+        "Notched bottom tab bar shell",
+        "Floating active medallion"
+      ]
+    },
+    {
+      "name": "iOS home indicator",
+      "role": "Safe-area bottom gesture bar confirming clearance below labels",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Notched bottom tab bar shell"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "white bar and medallion surface (#FFFFFF)",
+      "electric indigo-violet accent outline + lavender duotone fill",
+      "near-black bold active label vs medium-grey inactive label/icons",
+      "uniform U-notch clearance radius around active medallion",
+      "fixed label baseline above iOS home indicator"
+    ],
+    "links": [
+      "Every state keeps all five labels anchored on the same horizontal baseline while only the active icon elevates into the floating medallion.",
+      "First and fifth states adapt the outer bezier shoulder directly into the bar's corner radius so edge tabs never break the silhouette."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Dynamic SVG background path with cubic-bezier U-notch interpolated along the active tab's horizontal center",
+      "Add subtle elevation shadow (e.g., 0 4px 16px rgba(0,0,0,0.08)) and 1px border so white bar + medallion remain crisp over light app screens",
+      "Respect env(safe-area-inset-bottom) for native home-indicator clearance"
+    ],
+    "risks": [
+      "White bar + white medallion dissolve against real light-mode scrollable screens without explicit shadow/stroke elevation",
+      "Longer localized tab labels ('Transaction', 'Add Funds') can crowd adjacent slots on 360px phones",
+      "Pale secondary stroke in the 'Transaction' active icon lowers internal icon contrast"
+    ]
+  },
+  "pattern": {
+    "name": "Traveling floating-medallion notched bottom bar",
+    "use_when": [
+      "Consumer mobile apps with 4-5 peer destinations where playful spatial feedback strengthens navigation orientation",
+      "Interfaces that want high-visibility active state without sacrificing persistent text labels"
+    ],
+    "avoid_when": [
+      "Apps with a fixed center transactional FAB (use a fixed center-notch pattern instead)",
+      "Text-heavy or localized apps where 5 labels regularly wrap on narrow screens"
+    ],
+    "must_preserve": [
+      "Smooth edge-tab notch geometry for the first and last slots",
+      "Persistent horizontal label baseline across active and inactive tabs",
+      "Explicit surface separation (shadow or border) over real scrolling content"
+    ],
+    "free_to_vary": [
+      "Medallion fill (white vs solid brand accent)",
+      "Duotone accent hue",
+      "Bar corner radius (full-width docked vs floating card)"
+    ],
+    "adaptation_examples": [
+      "Light-mode production banking app: add a soft ambient drop shadow and fill the active medallion with brand indigo + white icon so it separates cleanly from white lists.",
+      "Dark-mode counterpart: dark charcoal bar with glowing accent ring around the elevated active circle."
+    ],
+    "failure_modes": [
+      "Broken corner geometry on first and last tabs",
+      "White medallion vanishing over white scrollable content",
+      "Horizontal label collision on narrow screens"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear five-tab consumer fintech navigation ('Home', 'Cards', 'Add Funds', 'Transaction', 'Profile') presented as a complete state specification."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp vector geometry, smooth bezier edge-tab curves, strong electric-indigo contrast framing, and clean duotone active iconography."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Persistent icons and labels on all tabs, redundant active location cues, and explicit iOS home-indicator clearance; slight caveat that cutout separation depends on the colored backdrop rather than self-contained shadows."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Full five-state matrix validates edge and center tab behavior clearly; omits notification badges, pressed states, and real-content backdrop testing."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Consistent stroke weight, typography baseline, and notch geometry across all five states; minor slip in singular 'Transaction' vs plural 'Cards' and a very pale second arrow inside the active Transaction icon."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Well-crafted traveling-medallion notch pattern—familiar across mobile UI kits, elevated primarily by thoughtful first/last edge-tab curve handling."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 6:1; secondary text min n/a:1; icon min 6:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 80,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 80,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-010",
+      "relation": "sibling notched bottom tab bar where the notch is fixed on a center action rather than traveling with active location"
+    },
+    {
+      "id": "vixen-ui-012",
+      "relation": "sibling mobile bottom bar with curved top bump in light and dark themes"
+    },
+    {
+      "id": "vixen-ui-074",
+      "relation": "sibling full-state mobile bottom bar showcase using an expanding horizontal pill instead of a vertical notch"
+    }
+  ],
+  "lessons": [
+    "Always design and verify first-tab and last-tab states for notched bottom bars—edge-corner transitions are where traveling cutouts usually break.",
+    "Never rely solely on a colorful presentation canvas to define a white floating bar's cutout; test it over real white scrolling content with explicit elevation tokens."
+  ],
+  "tags": [
+    "tab-bar",
+    "mobile",
+    "notched",
+    "floating-medallion",
+    "state-matrix",
+    "fintech",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How are the white bar and medallion separated when scrolling over a white content feed?"
+  ]
+}

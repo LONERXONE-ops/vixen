@@ -1,0 +1,405 @@
+{
+  "id": "vixen-ui-090",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Full-length wireless headphones e-commerce product detail page (AEROFLOW MAX)",
+  "category": "web UI / e-commerce product detail page",
+  "source_files": [
+    "batch-05/img-46"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1107322627164536791/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "AEROFLOW",
+  "contains_third_party_content": "Over-ear headphones silhouette closely resembles Apple AirPods Max; Mastercard mark appears in footer.",
+  "measured": {
+    "image_dimensions": "1536x2752",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FCFCFC",
+        "surface/tone (~70.9%, lum 0.974)"
+      ],
+      [
+        "#E5E6EB",
+        "surface/tone (~18.1%, lum 0.793)"
+      ],
+      [
+        "#373739",
+        "surface/tone (~4.2%, lum 0.038)"
+      ],
+      [
+        "#040404",
+        "surface/tone (~1.3%, lum 0.001)"
+      ],
+      [
+        "#181819",
+        "surface/tone (~0.6%, lum 0.009)"
+      ],
+      [
+        "#F67B2A",
+        "surface/tone (~0.6%, lum 0.34)"
+      ],
+      [
+        "#F67B2A",
+        "saturated accent (~0.8%, sat 0.83)"
+      ]
+    ],
+    "color_roles": "Crisp white storefront sheet with soft light-grey image tiles and trust box; saturated orange highlights the discounted price and primary 'ADD TO CART' CTA, paired with a dark charcoal 'BUY NOW' button and a pale mint 'Save $100' badge.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Product title 'AEROFLOW MAX'",
+        "role": "primary",
+        "bg": "#FDFDFD",
+        "fg": "#000000",
+        "ratio": 20.63,
+        "ratio_low": 20.63,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Sale price '$299.00' (orange on white)",
+        "role": "primary",
+        "bg": "#FEFDFB",
+        "fg": "#CD7236",
+        "ratio": 3.4,
+        "ratio_low": 3.26,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Primary CTA 'ADD TO CART' (white on orange)",
+        "role": "primary",
+        "bg": "#F67B2A",
+        "fg": "#FFFFFF",
+        "ratio": 2.69,
+        "ratio_low": 2.69,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Secondary CTA 'BUY NOW' (white on dark charcoal)",
+        "role": "primary",
+        "bg": "#3A3C41",
+        "fg": "#FEFFFF",
+        "ratio": 11.02,
+        "ratio_low": 10.92,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Savings badge 'Save $100' (green on mint)",
+        "role": "secondary",
+        "bg": "#DAF9E3",
+        "fg": "#1F5C3C",
+        "ratio": 7.03,
+        "ratio_low": 5.86,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Strikethrough original price '$399'",
+        "role": "secondary",
+        "bg": "#FDFDFD",
+        "fg": "#737373",
+        "ratio": 4.63,
+        "ratio_low": 4.23,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full-length single-column desktop e-commerce Product Detail Page (PDP) framed on a cool grey canvas. Top header bar: headphone icon + 'AEROFLOW', four uppercase nav links ('SHOP', 'FEATURES', 'SUPPORT', 'BLOG'), profile icon, and cart icon with circular badge '1'. Above-the-fold 2-column buy box: left side features a large square matte-black headphones hero photo on pale grey above four thumbnails ('Main view' outlined in black, 'Humb view' [garbled label], 'Charging case' showing an earbuds case instead of a headphone case, and an unlabeled 4th closeup). Right side stacks 'AEROFLOW MAX', 'Active Noise Canceling Headphones', 5 gold stars with '4.8 | 1,450 Reviews', grey strikethrough '$399', bold orange '$299.00' + pale mint 'Save $100' badge, 3-line description, full-width orange pill CTA 'ADD TO CART', full-width dark charcoal pill CTA 'BUY NOW', 'Free 2-Day Shipping', and a light-grey 2x2 trust-assurance box ('Secure Checkout', 'Fast Shipping', '30-Day Money Back', '2-Year Warranty'). Below the fold follow four sections: (1) 'WHY AEROFLOW MAX?' 3-column feature icons with severe AI-garbled descriptions ('Premium sound and toetries and quite headphones', 'Advanced ant noise cancelling and urable comfort.', 'Lightweight design, to darmate and non-cansation'); (2) 'CUSTOMER REVIEWS' 3 bordered cards with avatars, 5 stars '5', and short quotes; (3) 'FREQUENTLY ASKED QUESTIONS' 3 collapsed accordion rows; (4) 'RELATED PRODUCTS' 3 cards ('Earbuds', 'Charger', 'Case') where every accessory is identically priced at '$299.00 $399'. Compact footer with dropdown triggers and payment icons.",
+    "hierarchy": "Product hero photo and 'AEROFLOW MAX' buy box (orange price + orange/dark dual CTAs), then Why section, social proof reviews, FAQ accordion, and related-products cross-sell strip.",
+    "typography": "Clean geometric sans-serif with heavy all-caps section headings and bold orange price display. Below-the-fold feature descriptions contain severe AI-generated gibberish and typos. Typeface unconfirmed.",
+    "iconography": "Thin-line icons inside soft grey circles for features, compact monochrome icons inside the 2x2 trust box, filled gold rating stars, and downward chevrons on FAQ rows.",
+    "materials": "Flat white e-commerce page sheet with light grey studio-backdrop product tiles, crisp 1px card borders on reviews, and solid pill CTA buttons.",
+    "background": "Pure white storefront sheet framed on cool light grey."
+  },
+  "interpretation": {
+    "aesthetic": "Standard high-conversion DTC consumer-electronics Shopify storefront mockup—likely AI-generated or AI-assisted given the garbled feature text, nonsensical 'Humb view' label, and duplicated '$299.00' accessory pricing.",
+    "implementation_notes": [
+      "Classic 2-column buy-box layout places visual verification (gallery) left and conversion stack (title, reviews, price anchor, dual checkout CTAs, trust guarantees) right.",
+      "Stacked orange 'ADD TO CART' over dark 'BUY NOW' mirrors Shopify Accelerated Checkout patterns."
+    ],
+    "caveat": "Inference from static full-page mockup; cart drawer, expanded FAQ panels, variant selection, and mobile sticky buy bar are not shown."
+  },
+  "concept_work": {
+    "essence": "Complete end-to-end DTC consumer-electronics product detail page blueprint covering buy box, trust assurances, feature strip, reviews, FAQ, and cross-sell.",
+    "what_makes_it_work": [
+      "Strong conversion-tested vertical page narrative: gallery + buy box -> value props -> social proof -> objection-handling FAQ -> cross-sell.",
+      "Price anchoring ('$399' strikethrough -> '$299.00' + 'Save $100') and 2x2 trust guarantees sit immediately beside the checkout buttons.",
+      "Selected thumbnail border ('Main view') and header cart badge ('1') show active state clarity."
+    ],
+    "gaps_to_make_it_work": [
+      "Severe AI-garbled copy in 'WHY AEROFLOW MAX?' ('toetries', 'ant noise cancelling and urable comfort', 'to darmate and non-cansation') and 'Humb view' thumbnail breaks core product credibility.",
+      "Related products price a wall Charger and a Case identically at '$299.00 $399', and thumbnail 3 shows an earbuds charging case for over-ear headphones.",
+      "Orange '#F07D26'-range fill with white 'ADD TO CART' text and orange '$299.00' on white both sit near or below 3:1 contrast.",
+      "Missing color/finish swatches, quantity selector, and an expanded FAQ sample state."
+    ]
+  },
+  "components": [
+    {
+      "name": "Storefront header bar",
+      "role": "brand nav + account + cart badge",
+      "states_shown": [
+        "cart count '1'"
+      ],
+      "connects_to": [
+        "Product buy box"
+      ]
+    },
+    {
+      "name": "Product media gallery",
+      "role": "hero image + 4 thumbnail selector",
+      "states_shown": [
+        "Main view active"
+      ],
+      "connects_to": [
+        "Product buy box"
+      ]
+    },
+    {
+      "name": "Product buy box",
+      "role": "rating, price anchor, dual CTAs, shipping note",
+      "states_shown": [
+        "discounted ($299 from $399)"
+      ],
+      "connects_to": [
+        "Trust assurance grid",
+        "Product media gallery"
+      ]
+    },
+    {
+      "name": "Trust assurance grid",
+      "role": "2x2 purchase risk reducers",
+      "states_shown": [
+        "4 icon+label assurances"
+      ],
+      "connects_to": [
+        "Product buy box"
+      ]
+    },
+    {
+      "name": "Feature highlight strip",
+      "role": "3-column value propositions",
+      "states_shown": [
+        "default (garbled copy)"
+      ],
+      "connects_to": [
+        "Customer reviews"
+      ]
+    },
+    {
+      "name": "Customer reviews row",
+      "role": "3-card social proof",
+      "states_shown": [
+        "5-star cards"
+      ],
+      "connects_to": [
+        "FAQ accordion"
+      ]
+    },
+    {
+      "name": "FAQ accordion",
+      "role": "objection handling",
+      "states_shown": [
+        "all 3 collapsed"
+      ],
+      "connects_to": [
+        "Related products carousel"
+      ]
+    },
+    {
+      "name": "Related products carousel",
+      "role": "3-item accessory cross-sell",
+      "states_shown": [
+        "default with prev/next arrows"
+      ],
+      "connects_to": [
+        "Storefront footer"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "orange primary action & sale-price accent",
+      "light-grey studio tile backgrounds for all product imagery",
+      "full-pill dual checkout CTAs",
+      "bold uppercase section headings"
+    ],
+    "links": [
+      "Orange ties the discounted price directly to the 'ADD TO CART' button.",
+      "Studio-grey product tiles unify the hero gallery, thumbnails, and related-product cards."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Responsive 2-column buy-box grid collapsing to single column on mobile, backed by a thumbnail state switcher.",
+      "Accessible `<details>` or ARIA accordion component for FAQ items (with first item optionally open).",
+      "Data-driven related-products strip pulling distinct SKUs and verified prices from storefront catalog."
+    ],
+    "risks": [
+      "Bright orange primary buttons with white text and orange price text on white routinely fail WCAG 4.5:1 / 3:1 contrast unless darkened (e.g., burnt orange #C2410C).",
+      "Unedited AI-generated copy or mismatched SKU imagery/prices destroys shopper trust instantly."
+    ]
+  },
+  "pattern": {
+    "name": "Full-funnel DTC e-commerce product detail page (PDP)",
+    "use_when": [
+      "Selling flagship physical hardware products where trust guarantees, reviews, and FAQs overcome high price hesitation",
+      "Building Shopify/DTC storefronts needing a clear above-the-fold buy box plus below-the-fold persuasion stack"
+    ],
+    "avoid_when": [
+      "High-SKU configurable B2B catalogs requiring dense spec tables and bulk order grids",
+      "Digital SaaS subscriptions better served by tier cards"
+    ],
+    "must_preserve": [
+      "Above-the-fold pairing of high-res gallery, rating summary, price anchor, dual CTAs, and trust badges",
+      "Accurate per-SKU photography, labels, and pricing across thumbnails and cross-sell items",
+      "Darkened accent hues (>=4.5:1) when using orange/warm CTAs with white text"
+    ],
+    "free_to_vary": [
+      "Accent button color",
+      "Number of review cards and FAQ items",
+      "Inclusion of color/edition swatches and quantity pickers"
+    ],
+    "adaptation_examples": [
+      "Adding color swatches (Midnight, Silver, Sand) and darkening the orange CTA to #C44D0B for WCAG AA compliance.",
+      "Expanding the first FAQ row by default to demonstrate open accordion state and answer battery-life questions immediately."
+    ],
+    "failure_modes": [
+      "White text on bright orange buttons failing 3:1/4.5:1 contrast",
+      "Shipping AI-garbled feature descriptions or mismatched accessory images/prices",
+      "Omitting variant/quantity controls on a physical-goods buy box"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Complete DTC e-commerce PDP structure covering gallery, price anchoring, dual checkout CTAs, trust assurances, feature strip, reviews, FAQ, and cross-sell."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean retail grid, clear vertical rhythm, crisp studio product framing, and tidy separation between buy box and below-the-fold sections."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Follows standard DTC PDP anatomy, but omits color/quantity selectors, displays an earbuds case thumbnail for over-ear headphones, fills all three 'WHY' specs with garbled AI gibberish ('toetries', 'darmate', 'non-cansation'), and prices a wall Charger and Case at '$299.00'."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Gallery selection state, cart counter, and buy-box scan path are clear, but unreadable feature copy, missing variant/quantity controls, and all-collapsed FAQs reduce purchase confidence."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Visual grid and tile framing are coherent, but the 4th thumbnail lacks a label ('Main view'/'Humb view'/'Charging case'/none) and copy quality collapses sharply below the fold."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Conventional DTC Shopify headphone template closely mirroring generic AirPods Max storefronts."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 1,
+        "weight": 10,
+        "points": 2,
+        "evidence": [
+          "Scored on conservative values: primary text min 2.69:1; secondary text min 4.23:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 57,
+    "critical_failures": [
+      {
+        "code": "CF1",
+        "description": "A primary text/label measures below 3:1 contrast (best estimate)",
+        "borderline": true,
+        "detail": [
+          "Primary CTA 'ADD TO CART' (white on orange): 2.69-2.69:1"
+        ]
+      },
+      {
+        "code": "CF3",
+        "description": "Core product content is contradicted or corrupted across multiple sections",
+        "detail": [
+          "All three 'WHY AEROFLOW MAX?' feature descriptions are garbled AI text ('toetries', 'ant noise cancelling and urable comfort', 'to darmate and non-cansation').",
+          "Gallery shows 'Humb view' and an earbuds charging case thumbnail for over-ear headphones.",
+          "Related products price a wall Charger and a Case identically at '$299.00 $399' (same as the flagship headphones)."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 57,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-086",
+      "relation": "copy integrity mismatch undermining strong structural layout"
+    },
+    {
+      "id": "vixen-ui-091",
+      "relation": "duplicated placeholder copy causing CF3 failure"
+    }
+  ],
+  "lessons": [
+    "Always replace bright orange (#EE7D2C-range) with a deeper burnt orange (#C2410C or darker) when pairing with white CTA text or white page backgrounds to avoid contrast failures.",
+    "Never leave AI-generated placeholder text, mismatched thumbnails, or copy-pasted SKU prices in e-commerce mockups—they break buyer trust immediately."
+  ],
+  "tags": [
+    "web",
+    "ecommerce",
+    "pdp",
+    "product-page",
+    "shopify",
+    "buy-box",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was this PDP generated with an AI UI tool without human copy/SKU cleanup?"
+  ]
+}

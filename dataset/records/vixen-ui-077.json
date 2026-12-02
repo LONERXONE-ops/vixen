@@ -1,0 +1,373 @@
+{
+  "id": "vixen-ui-077",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Proxima AI dark mobile chat: dual-screen ambient gradient home and active thread",
+  "category": "ai-interface / mobile chat",
+  "source_files": [
+    "batch-05/img-33"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/951948440015104267/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Social handle '@uiux.ansh' in top-left pill; app name 'Proxima A*' / 'Proxima'; user persona 'Ansh'.",
+  "contains_third_party_content": "User photographic avatar portrait; presentation social chrome ('Save for later', 'Swipe') and halftone backdrop.",
+  "measured": {
+    "image_dimensions": "1620x2025",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#0C0C0C",
+        "surface/tone (~29.3%, lum 0.004)"
+      ],
+      [
+        "#232323",
+        "surface/tone (~12.3%, lum 0.017)"
+      ],
+      [
+        "#888888",
+        "surface/tone (~19.6%, lum 0.247)"
+      ],
+      [
+        "#686868",
+        "surface/tone (~3.4%, lum 0.138)"
+      ],
+      [
+        "#373838",
+        "surface/tone (~3.4%, lum 0.039)"
+      ],
+      [
+        "#A6A6A6",
+        "surface/tone (~3.3%, lum 0.382)"
+      ],
+      [
+        "#2F54B5",
+        "saturated accent (~5%, sat 0.74)"
+      ],
+      [
+        "#7139B6",
+        "saturated accent (~4.8%, sat 0.68)"
+      ],
+      [
+        "#18274F",
+        "saturated accent (~0.7%, sat 0.7)"
+      ],
+      [
+        "#572D8D",
+        "saturated accent (~0.6%, sat 0.68)"
+      ]
+    ],
+    "color_roles": "Pure black lower mobile canvas under deep saturated top ambient gradients (violet on home screen, cobalt blue on chat screen), dark charcoal cards and composer fills, crisp white primary typography, lavender highlight on user name, and muted grey placeholder text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Greeting 'Hello'",
+        "role": "primary",
+        "bg": "#7C43BE",
+        "fg": "#FFFFFF",
+        "ratio": 6.17,
+        "ratio_low": 6.17,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Greeting name 'Ansh'",
+        "role": "primary",
+        "bg": "#733CB8",
+        "fg": "#E69EFF",
+        "ratio": 3.49,
+        "ratio_low": 3.49,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Brand label 'Proxima A*'",
+        "role": "primary",
+        "bg": "#0E0E0E",
+        "fg": "#FFFFFF",
+        "ratio": 19.34,
+        "ratio_low": 19.34,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Suggestion text 'Suggest beautiful'",
+        "role": "primary",
+        "bg": "#222222",
+        "fg": "#EEEEEE",
+        "ratio": 13.77,
+        "ratio_low": 13.22,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Placeholder 'Enter a prompt here'",
+        "role": "secondary",
+        "bg": "#212121",
+        "fg": "#9FA4B1",
+        "ratio": 6.4,
+        "ratio_low": 6.19,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "AI answer '(a+b)^2 = a^2+2ab+b^2'",
+        "role": "primary",
+        "bg": "#0E0E0E",
+        "fg": "#FDFDFD",
+        "ratio": 19.09,
+        "ratio_low": 18.59,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two black-bezeled iPhone mockups side-by-side on a metallic halftone presentation backdrop with social UI overlays ('@uiux.ansh', 'Save for later', 'Swipe'). Left phone (home zero-state): iOS Dynamic Island frame with Android-style status icons (10:56, WhatsApp, LinkedIn), top bar with hamburger menu and circular user photo, purple top gradient behind 'Hello Ansh / May I help you?', white cube icon + 'Proxima A*', an asymmetric 2-column suggestion grid (tall left card 'Suggest beautiful places to see on an upcoming road trip' with duplicate-pages icon; top-right card 'Nearest Petrol Pump' with map-pin icon; bottom-right small dark pill holding upload, camera, and mic icons), and a large empty dark rounded rectangle below reading 'Enter a prompt here'. Right phone (active chat): cobalt-blue top gradient covering ~55% empty upper screen, bottom-anchored 1-turn dialogue (user avatar + 'You' + '(a+b)^2=?', cube icon + 'Proxima' + '(a+b)^2 = a^2+2ab+b^2', row of 4 white icons: thumbs up, thumbs down, edit pencil, vertical ellipsis), and a single-line pill composer 'Enter a prompt here' with upload, camera, and mic icons inline on the right.",
+    "hierarchy": "On the home screen, the large 'Hello Ansh / May I help you?' greeting leads into the suggestion bento and prompt box; on the chat screen, a massive empty blue-to-black gradient void outweighs the compact math exchange pinned near the bottom.",
+    "typography": "Neutral grotesque/sans-serif with medium display weight for the greeting and compact regular body text for cards and chat output. Typeface unconfirmed.",
+    "iconography": "Simple white outline icons (hamburger, upload, camera, mic, thumbs up/down, edit pencil, ellipsis) and a solid white isometric cube brand mark.",
+    "materials": "Pure-black OLED base with smooth top radial/linear color washes and flat dark-charcoal (`#1D1D1F`-like) matte rounded cards.",
+    "background": "Noisy silver-to-charcoal halftone presentation backdrop outside the phone frames."
+  },
+  "interpretation": {
+    "aesthetic": "Minimalist OLED dark-mode mobile AI concept inspired by Gemini/ChatGPT.",
+    "implementation_notes": [
+      "Top ambient wash implemented as a full-bleed linear/radial gradient fading to #000000 behind transparent header chrome.",
+      "Bottom-anchored chat layout likely intended to sit inside an inverted scroll container."
+    ],
+    "caveat": "Inference from static dual-screen showcase."
+  },
+  "concept_work": {
+    "essence": "A minimal OLED dark-mode mobile AI chat pairing an ambient colored top wash with a compact zero-state bento and clean turn-based chat log.",
+    "what_makes_it_work": [
+      "Pure-black base with matte dark-charcoal cards keeps primary white text highly legible without neon glare.",
+      "Showing both zero-state (left) and active-thread (right) clarifies the basic entry-to-dialogue journey.",
+      "Clean flat sender attribution (avatar + 'You' vs cube mark + 'Proxima') avoids bulky chat-bubble clutter."
+    ],
+    "gaps_to_make_it_work": [
+      "Neither composer screen includes a Send/Submit button—only upload, camera, and microphone icons appear.",
+      "Composer structure breaks consistency between screens: on the left, upload/camera/mic are oddly detached into a bento tile next to suggestions while the text box sits empty below; on the right, they collapse into a single pill.",
+      "Over 55% of the active chat screen is wasted empty blue-black gradient with no conversation title, model switcher, or thread context.",
+      "The lavender highlight 'Ansh' in 'Hello Ansh' measures 3.49:1 on the violet gradient (below 4.5:1 AA), and small discipline slips accumulate: brand name shifts from 'Proxima A*' to 'Proxima', the AI response toolbar shows an Edit pencil instead of a Copy icon, the road-trip card uses a copy/layers icon, and Android status-bar icons (WhatsApp/LinkedIn) sit inside an iPhone Dynamic Island bezel."
+    ]
+  },
+  "components": [
+    {
+      "name": "Top navigation bar",
+      "role": "drawer trigger and account avatar",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Home greeting",
+        "Chat feed"
+      ]
+    },
+    {
+      "name": "Ambient gradient greeting",
+      "role": "personalized zero-state welcome",
+      "states_shown": [
+        "purple zero-state"
+      ],
+      "connects_to": [
+        "Suggestion bento"
+      ]
+    },
+    {
+      "name": "Suggestion bento & detached media bar",
+      "role": "prompt starters plus oddly detached attachment icons",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Home prompt box"
+      ]
+    },
+    {
+      "name": "Turn-based chat feed & feedback row",
+      "role": "user/AI dialogue and response actions",
+      "states_shown": [
+        "single completed turn"
+      ],
+      "connects_to": [
+        "Inline pill composer"
+      ]
+    },
+    {
+      "name": "Inline pill composer",
+      "role": "chat text and media input",
+      "states_shown": [
+        "empty placeholder"
+      ],
+      "connects_to": [
+        "Turn-based chat feed & feedback row"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "pure black OLED base",
+      "matte charcoal card fill",
+      "top-bleed ambient hue gradient",
+      "white outline icons",
+      "16-24px rounded surfaces"
+    ],
+    "links": [
+      "The isometric cube mark ties the brand header on the home screen to the AI speaker identity in the chat log.",
+      "Composer geometry fails to stay linked across screens, detaching its media icons on screen 1 and merging them on screen 2."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Unified sticky bottom composer component shared across both zero-state and active-chat routes (fixing the detached toolbar).",
+      "Standard scrollable FlatList/flex-column message feed starting below the header rather than leaving an empty top void."
+    ],
+    "risks": [
+      "Unexplained hue jump from purple (home) to blue (chat) can confuse users about whether a mode changed.",
+      "Missing Send button and missing Copy action on AI answers break basic mobile chat expectations."
+    ]
+  },
+  "pattern": {
+    "name": "OLED ambient-wash mobile AI chat",
+    "use_when": [
+      "Lightweight consumer mobile AI apps wanting low-glare dark-mode readability with a soft brand color accent at the top edge"
+    ],
+    "avoid_when": [
+      "Multi-modal power tools needing visible model selectors, thread titles, and rich toolbars"
+    ],
+    "must_preserve": [
+      "Identical composer anatomy across zero-state and active-chat screens",
+      "High-contrast white text over matte dark cards",
+      "Explicit Send button and Copy action on AI outputs"
+    ],
+    "free_to_vary": [
+      "Top ambient wash hue",
+      "Suggestion card grid shape",
+      "Bubbleless vs bubbled turn styling"
+    ],
+    "adaptation_examples": [
+      "Voice-first commute assistant using matte dark cards for night-driving legibility.",
+      "Minimal study helper app with persistent thread title and copy/LaTeX-render actions on math answers."
+    ],
+    "failure_modes": [
+      "Detaching composer media controls into the suggestion grid on the home screen",
+      "Omitting the Send button and Copy-response icon",
+      "Leaving half the active chat viewport empty while showing only a 1-line exchange"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Recognizable two-screen mobile AI assistant concept, though trivial 1-line math output and massive empty screen space limit depth."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean OLED dark surfaces and smooth top color washes, but over half of the active chat screen is empty void and the halftone frame adds clutter."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Missing Send button on both screens, composer media icons detached into the suggestion grid on home, Edit icon placed on AI answer instead of Copy, and inconsistent brand naming ('Proxima A*' vs 'Proxima')."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "No clear text-submit affordance, inconsistent composer layout across states, no thread title in active chat, and no loading/streaming state."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Composer component mutates completely between screens, theme hue shifts unexplained from purple to blue, and Android notification icons sit inside an iPhone Dynamic Island frame."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Derivative dark mobile AI pattern whose one structural twist (detaching media icons into a bento tile) harms functional clarity."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.49:1; secondary text min 6.19:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 47,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 47,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-082",
+      "relation": "dark-mode mobile AI assistant with top ambient glow"
+    },
+    {
+      "id": "vixen-ui-084",
+      "relation": "dark-mode mobile AI chat leaving excessive upper screen space during active thread"
+    },
+    {
+      "id": "vixen-ui-081",
+      "relation": "multi-screen mobile AI chat showing complete zero-state to dialogue transition"
+    }
+  ],
+  "lessons": [
+    "Keep the prompt composer's control anatomy identical between the zero-state home screen and active chat so muscle memory never breaks.",
+    "Always include a Copy action on AI responses (especially for formulas/code) and an explicit Send affordance in the composer.",
+    "Do not leave over half of an active chat screen as empty decorative gradient; populate realistic multi-turn context and thread titles."
+  ],
+  "tags": [
+    "ai-interface",
+    "dark-mode",
+    "mobile",
+    "chat-ui",
+    "oled",
+    "ambient-gradient",
+    "bento"
+  ],
+  "open_questions": [
+    "Confirm whether '@uiux.ansh' is the original creator and verify original source link.",
+    "Why does the ambient wash switch from purple on home to blue in chat—does color encode model or mode?",
+    "Where is the submit button when typing text?"
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "id": "vixen-ui-051",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Invoice management SaaS dashboard with instant payout tiles and dark notched master-detail dock (FINNOVA)",
+  "category": "dashboard / billing & invoicing saas",
+  "source_files": [
+    "batch-05/img-05"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1125337025667428184/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'FINNOVA / Smart Finances, Better Business' top-left; no designer handle visible.",
+  "contains_third_party_content": "Payment network names (Visa, Stripe, PayPal), stock desk photo in Overdue card, and stock avatars.",
+  "measured": {
+    "image_dimensions": "3488x2684",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F8F8FD",
+        "surface/tone (~54%, lum 0.942)"
+      ],
+      [
+        "#1E2132",
+        "surface/tone (~15.4%, lum 0.016)"
+      ],
+      [
+        "#5C5BB8",
+        "surface/tone (~12.8%, lum 0.133)"
+      ],
+      [
+        "#7C7AC7",
+        "surface/tone (~3.3%, lum 0.222)"
+      ],
+      [
+        "#DCDBE9",
+        "surface/tone (~4.5%, lum 0.719)"
+      ],
+      [
+        "#5547F1",
+        "surface/tone (~0.4%, lum 0.128)"
+      ],
+      [
+        "#5C5BB7",
+        "saturated accent (~12%, sat 0.5)"
+      ],
+      [
+        "#7673C7",
+        "saturated accent (~5.1%, sat 0.42)"
+      ],
+      [
+        "#26283D",
+        "saturated accent (~1.9%, sat 0.38)"
+      ],
+      [
+        "#5447EF",
+        "saturated accent (~0.7%, sat 0.71)"
+      ]
+    ],
+    "color_roles": "Airy cool-white upper workspace with vibrant royal-indigo/purple primary accent, contrasted against a deep midnight-navy bottom master-detail dock with a soft indigo-purple detail panel.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Page heading 'Invoices'",
+        "role": "primary",
+        "bg": "#F9F9FD",
+        "fg": "#060817",
+        "ratio": 18.98,
+        "ratio_low": 18.28,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Page subtitle 'Manage and track all your invoices'",
+        "role": "secondary",
+        "bg": "#F9F9FD",
+        "fg": "#7D7D8A",
+        "ratio": 3.87,
+        "ratio_low": 3.43,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active nav pill 'Invoices' on purple",
+        "role": "primary",
+        "bg": "#5446F2",
+        "fg": "#FFFFFF",
+        "ratio": 5.96,
+        "ratio_low": 5.96,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Primary CTA '+ Create an invoice' on purple",
+        "role": "primary",
+        "bg": "#5446F2",
+        "fg": "#FFFFFF",
+        "ratio": 5.96,
+        "ratio_low": 5.96,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "KPI figure '$ 24,850.00'",
+        "role": "primary",
+        "bg": "#F7F7FB",
+        "fg": "#070918",
+        "ratio": 18.52,
+        "ratio_low": 17.75,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Selected invoice '# INV-1003' on indigo card",
+        "role": "primary",
+        "bg": "#6968C2",
+        "fg": "#FFFFFF",
+        "ratio": 4.82,
+        "ratio_low": 4.82,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Selected detail label 'Invoice details' on indigo card",
+        "role": "secondary",
+        "bg": "#6A68C3",
+        "fg": "#FFFFFF",
+        "ratio": 4.78,
+        "ratio_low": 4.78,
+        "fg_assumed": "white",
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full-width rounded SaaS workspace on a soft lavender-tinted white backdrop. Top bar holds 'FINNOVA / Smart Finances, Better Business', an unexplained circular '80' badge, a dark-navy pill nav bar ('+ Overview', 'Estimates', '+ Invoices' active in purple, 'Payments', 'Recurring', 'Checkouts'), five unlabeled circular utility icons, a red-dotted notification bell, settings gear, and user avatar. Header row features a circular back arrow, 'Invoices' title + subtitle, filter-sliders icon, and purple '+ Create an invoice' CTA. Four equal KPI cards span the upper body: (1) 'Overdue $ 24,850.00' (+12.5% red) filled below with a stock desk/plant/laptop photograph; (2) 'Due within next month $ 142,560.00' (+8.2% purple) with a 7-bar purple chart labeled 'Jul, Aug, Sep, Sep, Oct, Nov, Dec' (duplicate 'Sep'); (3) 'Average time to get paid 16 days' ('↓ 2 days from last month' teal) paired with a steeply upward-sloping line chart; (4) 'Available for Instant Payout $ 186,540.00' with an 'Expects' pill, selectable payout rails ('•••• 4242 Visa', active purple '•••• 6789 Stripe', '•••• 1234 PayPal'), and dark 'Payout now' button. A horizontal filter bar shows 'Active filters (2)', 'All customers', 'All statuses', 'November 2023', 'December 2023', and 'Enter invoice #' search. Bottom half is a dark-navy rounded dock with a curved light notch housing tabs ('All Invoices | Draft 3 | Unpaid 5' with Unpaid active in purple): left lists 5 'Unpaid Invoices' (# INV-1001 to # INV-1005) with # INV-1003 ($47,980.00, Unsent) highlighted in vibrant purple; right shows an indigo detail panel for # INV-1003 (BrightWave / James Carter), three translucent line-item cards ($15,990.00 UI/UX Design + $21,250.00 Development + $10,740.00 QA & Testing = $47,980.00 exact total), a dashed '+ Add item' slot, totals row, attachment/calendar buttons, and a white 'Payout now' CTA.",
+    "hierarchy": "Bold 'Invoices' header and purple '+ Create an invoice' CTA lead into the four KPI metrics, then drop cleanly through the filter strip into the high-contrast dark bottom invoice inspector.",
+    "typography": "Clean geometric sans-serif with large bold currency figures and airy tracking; typeface unconfirmed. Notable copy slips: 'Expects' badge, duplicate 'Sep' axis label, and 'Payout now' on an unsent invoice.",
+    "iconography": "Thin circular-framed outline icons across top bar, KPI corners, and action buttons; diagonal arrow links on line items; dashed plus button for adding items.",
+    "materials": "Flat off-white upper cards with subtle borders, stock photo fill in card 1, deep matte navy lower dock, and translucent frosted line-item tiles on a soft purple gradient detail panel.",
+    "background": "Bright cool off-white (#F8F8FC approx) upper workspace contrasted with a deep navy (#1B1D2E approx) lower dock."
+  },
+  "interpretation": {
+    "aesthetic": "Modern SaaS billing aesthetic using an editorial light-top / dark-dock polarity split and signature royal-indigo accents.",
+    "implementation_notes": [
+      "Notched tab cutout at top-center of the dark dock can be implemented with an SVG inverse-fillet mask or pseudo-element curves.",
+      "Master-detail invoice state synchronizes selected list row (# INV-1003) with line-item editor and real-time subtotal calculation.",
+      "Four-card KPI strip uses CSS Grid with responsive 2x2 fallback on medium viewports."
+    ],
+    "caveat": "Inferred from a single static frame; modal invoice creation, filter chip clearing, and multi-invoice scroll behavior are not shown."
+  },
+  "concept_work": {
+    "essence": "Pairing receivables KPIs and instant-payout triggers on top with a dark, focused master-detail invoice workbench anchored at the bottom.",
+    "what_makes_it_work": [
+      "Dark bottom dock with a notched tab bridge cleanly separates summary analytics from active invoice editing.",
+      "Line-item math actually reconciles ($15,990 + $21,250 + $10,740 = $47,980.00), boosting real-world credibility.",
+      "Rich interactive states are visible at once: active nav, active filter count, active payout tile (Stripe), selected invoice row, and dashed '+ Add item' affordance."
+    ],
+    "gaps_to_make_it_work": [
+      "Replace the irrelevant lifestyle desk photo in the 'Overdue' card with aging buckets or an overdue sparkline.",
+      "Fix chart/copy contradictions: remove duplicate 'Sep' on the bar chart, align the 'Average time to get paid' line slope with '↓ 2 days' (downward, not upward), replace 'Expects' with meaningful copy, and change the Unsent invoice CTA from 'Payout now' to 'Send invoice'.",
+      "Clarify or label the mysterious '80' pill and five unlabeled circular icons in the top utility bar.",
+      "Verify contrast on muted lavender labels ('Invoice details', 'Company', 'Customer') over the indigo detail surface."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark-pill top navigation + utility cluster",
+      "role": "Global billing section switcher and quick utilities",
+      "states_shown": [
+        "active purple pill",
+        "unread bell dot",
+        "default"
+      ],
+      "connects_to": [
+        "Invoices page header"
+      ]
+    },
+    {
+      "name": "4-card receivables & payout KPI row",
+      "role": "Overdue, upcoming, pay-speed, and instant-payout actions",
+      "states_shown": [
+        "Stripe payout selected",
+        "delta trend indicators"
+      ],
+      "connects_to": [
+        "Invoice filter bar"
+      ]
+    },
+    {
+      "name": "Horizontal filter & search bar",
+      "role": "Customer, status, date-range, and invoice-number filtering",
+      "states_shown": [
+        "Active filters (2)",
+        "date ranges populated"
+      ],
+      "connects_to": [
+        "Dark notched master-detail invoice dock"
+      ]
+    },
+    {
+      "name": "Notched status tab switcher",
+      "role": "Switches bottom dock between All Invoices, Draft (3), and Unpaid (5)",
+      "states_shown": [
+        "Unpaid active with count badge",
+        "default"
+      ],
+      "connects_to": [
+        "Unpaid Invoices list"
+      ]
+    },
+    {
+      "name": "Unpaid Invoices master list",
+      "role": "Scrollable invoice selector with due offset, status pill, and total",
+      "states_shown": [
+        "selected purple row (# INV-1003)",
+        "Unsent",
+        "Viewed"
+      ],
+      "connects_to": [
+        "Indigo invoice detail inspector"
+      ]
+    },
+    {
+      "name": "Indigo invoice detail inspector",
+      "role": "Displays client, line items, inline '+ Add item', totals, and primary action",
+      "states_shown": [
+        "populated line items",
+        "dashed add slot"
+      ],
+      "connects_to": [
+        "Unpaid Invoices master list"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Royal indigo-purple primary accent (#5A4FF3 approx)",
+      "Deep midnight-navy container polarity (#1B1D2E approx)",
+      "Full pill buttons and tabs",
+      "Translucent glass line-item cards on purple gradient"
+    ],
+    "links": [
+      "Royal purple highlights every active selection across layers: top nav ('Invoices'), payout method ('Stripe'), docked tab ('Unpaid 5'), and selected row ('# INV-1003').",
+      "Notched top cutout physically joins the light filter bar to the dark invoice workbench."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Build top KPI grid + sticky filter bar above a split-pane master-detail invoice panel.",
+      "Implement the inverse-rounded tab notch with SVG path clipping or CSS radial-gradient masks.",
+      "Keep invoice line-item totals reactive and bind the primary detail button dynamically to invoice status ('Send invoice' for Unsent vs 'Record payment' for Sent)."
+    ],
+    "risks": [
+      "Notched cutout masks require careful responsive testing when tab counts or labels widen on smaller viewports.",
+      "Translucent white-on-indigo labels can dip below 4.5:1 if background gradients lighten."
+    ]
+  },
+  "pattern": {
+    "name": "Light-KPI header over dark notched master-detail dock",
+    "use_when": [
+      "Billing, invoicing, or order-ops apps need high-level financial KPIs above an always-open list-plus-inspector workflow."
+    ],
+    "avoid_when": [
+      "Invoices contain 20+ line items that require full-page vertical editing space rather than a compact horizontal dock."
+    ],
+    "must_preserve": [
+      "One consistent active-selection accent across tabs, list rows, and inline selectors.",
+      "Contextual primary button labeling driven by the selected record's status."
+    ],
+    "free_to_vary": [
+      "Dock polarity (dark navy vs warm charcoal)",
+      "Notch geometry (curved cutout vs standard tabs)",
+      "KPI visualizations"
+    ],
+    "adaptation_examples": [
+      "Purchase-order approval console with spend KPIs above a dark vendor PO list and line-item inspector.",
+      "Freelance contract manager pairing monthly billables with an inline proposal preview dock."
+    ],
+    "failure_modes": [
+      "Stuffing decorative stock photos into financial KPI cards.",
+      "Reusing the wrong CTA copy ('Payout now') across unrelated statuses ('Unsent' invoice).",
+      "Plotting a rising trendline beside a 'downward' delta label."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Cohesive invoice management workspace combining receivables KPIs, instant payout rails, filtering, and an inline master-detail inspector."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong light-to-dark hierarchy with a distinctive notched tab bridge and crisp indigo accents, slightly marred by the stock desk photo in the Overdue card."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Line-item math adds up cleanly ($47,980.00), but duplicate 'Sep' axis tick, rising chart beside '↓ 2 days', 'Expects' copy slip, and 'Payout now' on an Unsent invoice weaken domain rigor."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Rich set of clear interactive states (active filters count, notched status tabs, Stripe rail selection, purple selected invoice row, dashed '+ Add item' box)."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Unified purple active state and pill geometry, though top bar mixes an unexplained '80' badge with five unlabeled icons and Overdue breaks the chart-card pattern with photography."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Notched tab bridge merging a light analytics header into a dark master-detail invoice dock is distinctive and purposeful."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 4.82:1; secondary text min 3.43:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 74,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 74,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-048",
+      "relation": "Light-mode fintech SaaS workspace with payout and activity table"
+    },
+    {
+      "id": "vixen-ui-050",
+      "relation": "Master-detail list and live inspector split"
+    }
+  ],
+  "lessons": [
+    "A dark-polarity bottom master-detail dock creates instant visual separation between overview KPIs and record-level editing.",
+    "Every chart trendline must agree directionally with its accompanying delta label ('↓ 2 days' should trend downward, not upward).",
+    "Context-sensitive primary actions must match the selected object's state—an Unsent invoice needs 'Send invoice', not 'Payout now'."
+  ],
+  "tags": [
+    "dashboard",
+    "saas",
+    "invoicing",
+    "fintech",
+    "hybrid-polarity",
+    "master-detail",
+    "notched-tabs",
+    "purple-accent"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What does the circular '80' badge beside the FINNOVA logo represent?"
+  ]
+}

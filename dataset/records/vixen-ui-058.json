@@ -1,0 +1,383 @@
+{
+  "id": "vixen-ui-058",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Dark neo-bank home & analytics: lime/lavender dual-accent cards with white transaction sheet",
+  "category": "mobile fintech / banking & analytics",
+  "source_files": [
+    "batch-05/img-12"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/827325394089399534/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "'@redliodesigns' pill centered at bottom of canvas.",
+  "contains_third_party_content": "Netflix and PayPal brand logos.",
+  "measured": {
+    "image_dimensions": "1000x1500",
+    "polarity": "mixed",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#7F8674",
+        "surface/tone (~48.2%, lum 0.228)"
+      ],
+      [
+        "#0A0A0C",
+        "surface/tone (~30.1%, lum 0.003)"
+      ],
+      [
+        "#FEFEFE",
+        "surface/tone (~7.6%, lum 0.993)"
+      ],
+      [
+        "#262825",
+        "surface/tone (~1.3%, lum 0.021)"
+      ],
+      [
+        "#AEED5A",
+        "surface/tone (~1.2%, lum 0.705)"
+      ],
+      [
+        "#B7B9FB",
+        "surface/tone (~1.1%, lum 0.518)"
+      ],
+      [
+        "#AFEE5A",
+        "saturated accent (~3.5%, sat 0.62)"
+      ],
+      [
+        "#9ECA69",
+        "saturated accent (~0.4%, sat 0.48)"
+      ],
+      [
+        "#9C9FFC",
+        "saturated accent (~0.7%, sat 0.38)"
+      ]
+    ],
+    "color_roles": "Near-black dark canvas paired with electric lime-green (primary card, active filter pill, scan FAB, chart highlight) and soft periwinkle-lavender (secondary card, secondary chart curve, insight banner), contrasted against a pure white lower transaction sheet on Home.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Home total balance '$367,289.00'",
+        "role": "primary",
+        "bg": "#0A0A0C",
+        "fg": "#FFFFFF",
+        "ratio": 19.75,
+        "ratio_low": 19.75,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Pill button 'Transfer'",
+        "role": "primary",
+        "bg": "#19191B",
+        "fg": "#FFFFFF",
+        "ratio": 17.49,
+        "ratio_low": 16.92,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card balance '$218,000.00' on lime card",
+        "role": "primary",
+        "bg": "#A5D766",
+        "fg": "#000000",
+        "ratio": 12.5,
+        "ratio_low": 12.5,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction title 'Netflix'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#000000",
+        "ratio": 20.83,
+        "ratio_low": 20.83,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transaction subtitle 'Entertainment • Jun 23'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#6F6F6F",
+        "ratio": 5.02,
+        "ratio_low": 4.4,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "KPI label 'Total Income' on dark card",
+        "role": "secondary",
+        "bg": "#19191B",
+        "fg": "#AFAFB1",
+        "ratio": 8,
+        "ratio_low": 7.14,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Olive-sage backdrop with two dark-bezeled iPhone mockups and '@redliodesigns' pill below. Left screen (Home): near-black upper half with 'Good Morning, Jhonny Cantona', notification bell with red '9+' badge, 'Total balance $367,289.00' (cents dimmed), pill actions 'Transfer', 'Request', and 4-dot button; 'My Cards' + '+ Add' above a horizontal card carousel (lime gradient card ending '3281', '$218,000.00', 'Valid Thru 06/27', black placeholder bar top-left; cropped periwinkle card peeking right). Overlapping white rounded sheet at bottom with grab handle, 'Latest Transactions' + 'See all', rows for 'Netflix' ('Entertainment • Jun 23', '- $42.00') and 'PayPal Transfer' ('Income • Jun 22', '+ $2,500.00' in green), anchored by a white 4-label bottom bar ('Home' active, 'Transaction', 'Deposito', 'Profile') with a centered floating lime QR-scan button. Right screen (Analytics): full near-black canvas with back button, 'Analytics', overflow menu; filter pills ('All' active lime, 'Income', 'Outcome', 'Savings'); 'Total balance $367,289.00'; dual-line smooth spline chart (lime and lavender) with glowing column highlight at 'Jun' and lime '$1,250' tooltip pill; two dark KPI cards ('$524,000.00 Total Income', '$409,380.00 Total Outcome'); periwinkle insight banner '+12.5% ↑ Expense was up than last month >'; and a faded 'Transactions History' ('Today v') peek showing 'Netflix - $42.00'.",
+    "hierarchy": "Total balance leads both screens, followed on Home by the bright lime card and white transaction sheet, and on Analytics by the glowing chart callout, paired KPI cards, and lavender insight banner.",
+    "typography": "Clean geometric sans-serif; tabular numerals with dimmed '.00' decimal suffix on major totals. Typeface unconfirmed.",
+    "iconography": "Thin-stroke outline icons inside circular/pill badges, merchant brand marks, and a prominent lime QR scanner glyph.",
+    "materials": "Deep matte charcoal surfaces, subtle diagonal linear gradients on cards and insight banner, vertical gradient spotlight under the active chart point, and crisp white elevated bottom sheet.",
+    "background": "Flat muted olive-sage presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Contemporary neo-bank dark mode energized by high-visibility lime and periwinkle accent pairing.",
+    "implementation_notes": [
+      "Dimmed decimal formatting splits integer and fractional currency spans in typography styling.",
+      "Dual-spline chart uses SVG cubic Beziers with a linear-gradient vertical glow column tied to the active month index."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "Pairs a dark-canvas balance and card showcase with a bright white transaction drawer and a dual-accent income/outflow analytics view.",
+    "what_makes_it_work": [
+      "Dimming '.00' decimals makes six-figure balances faster to scan.",
+      "Lime and periwinkle act as a coherent two-channel color pair across cards, chart lines, and KPI icons.",
+      "Labeled bottom navigation plus a distinct floating scan FAB keeps core tasks accessible on Home."
+    ],
+    "gaps_to_make_it_work": [
+      "Copy and terminology flaws: 'Outcome' instead of Expenses/Outflow, 'Deposito' (non-English) inside an English nav bar, 'Jhonny' typo, and awkward 'Expense was up than last month'.",
+      "The dual-line chart lacks a y-axis scale and legend confirming which curve represents Income vs Outcome, and '$1,250' sits at the intersection of both curves.",
+      "The lime card displays a solid black rectangle placeholder where a bank or network logo belongs.",
+      "Abrupt polarity switch between Home's bright white bottom sheet and Analytics' all-dark bottom section reduces systemic cohesion."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dimmed-decimal balance header",
+      "role": "displays total liquid balance",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Quick action pills",
+        "Card carousel"
+      ]
+    },
+    {
+      "name": "Horizontal card carousel",
+      "role": "switches between payment cards",
+      "states_shown": [
+        "lime card focused",
+        "periwinkle card peeking"
+      ],
+      "connects_to": [
+        "+ Add trigger"
+      ]
+    },
+    {
+      "name": "White transactions bottom sheet",
+      "role": "scannable recent activity feed",
+      "states_shown": [
+        "collapsed with drag handle"
+      ],
+      "connects_to": [
+        "Bottom tab bar with scan FAB"
+      ]
+    },
+    {
+      "name": "Segmented analytics filter",
+      "role": "filters balance/chart by cashflow type",
+      "states_shown": [
+        "All active (lime pill)",
+        "Income/Outcome/Savings inactive"
+      ],
+      "connects_to": [
+        "Dual-spline chart"
+      ]
+    },
+    {
+      "name": "Dual-spline trend chart with spotlight",
+      "role": "compares monthly cashflows",
+      "states_shown": [
+        "Jun selected with '$1,250' tooltip and vertical glow"
+      ],
+      "connects_to": [
+        "Income/Outcome KPI cards"
+      ]
+    },
+    {
+      "name": "Expense delta insight banner",
+      "role": "highlights month-over-month expense change",
+      "states_shown": [
+        "+12.5% increase link"
+      ],
+      "connects_to": [
+        "Transactions History"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "near-black canvas",
+      "electric lime accent",
+      "periwinkle-lavender secondary accent",
+      "dimmed decimal typography",
+      "full pill buttons and filter chips"
+    ],
+    "links": [
+      "Lime and lavender link the two cards on Home to the two chart series and two KPI badges on Analytics.",
+      "Total balance ('$367,289.00') anchors both screens identically."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Design tokens for dark canvas, lime/lavender accents, and high-contrast ink pairs",
+      "Draggable bottom sheet component on Home with safe-area padding above tab bar",
+      "Interactive SVG/canvas chart library with vertical active-month scrubber and explicit series legend"
+    ],
+    "risks": [
+      "Chart without legend or y-axis invites misinterpretation of dual series",
+      "Mixed light/dark sheet contrast can create jarring glare in night-time use",
+      "Untranslated nav labels ('Deposito') and non-idiomatic financial copy erode trust"
+    ]
+  },
+  "pattern": {
+    "name": "Dark balance hero with contrasting light ledger sheet",
+    "use_when": [
+      "A consumer banking app wants a moody, premium card showcase above a bright, receipt-like transaction list"
+    ],
+    "avoid_when": [
+      "Users rely on true full dark mode at night without sudden white glare",
+      "Sibling screens do not share the same light-sheet convention"
+    ],
+    "must_preserve": [
+      "Clear separation between total balance, individual cards, and transaction feed",
+      "Visible +/- signs and semantic color cues on credits vs debits",
+      "Labeled bottom tabs alongside any center scan FAB"
+    ],
+    "free_to_vary": [
+      "Accent color pair (lime/lavender, teal/amber, etc.)",
+      "Whether the bottom sheet stays dark or flips light",
+      "Chart type (dual spline vs grouped bar)"
+    ],
+    "adaptation_examples": [
+      "Multi-currency travel card app pairing dark wallet cards with a crisp white expense ledger.",
+      "Corporate spend card app with card selector above categorized receipts."
+    ],
+    "failure_modes": [
+      "Unlabeled dual-series charts with ambiguous intersection tooltips",
+      "Placeholder black boxes on virtual cards",
+      "Non-standard financial copy ('Outcome', mixed languages)"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Personal banking home and cashflow analytics are immediately legible and well-scoped."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Cohesive lime-and-periwinkle dark palette, strong balance hierarchy with dimmed cents, and smooth glowing chart highlight; slight clash from the stark white bottom sheet."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Standard banking anatomy is present, but 'Outcome', 'Deposito', 'Expense was up than last month', a black logo placeholder on the card, and an unlabeled dual-line chart weaken correctness."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Labeled bottom nav with active Home state, prominent scan FAB, clear active 'All' filter pill, and explicit 'Jun' tooltip affordance; minor gap from missing chart legend and heavily faded bottom transaction peek."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Shared lime/lavender color pairing works well, but Home uses a bright white bottom sheet while Analytics stays all-dark and mixes English with 'Deposito'."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Well-executed lime-and-lavender dark neo-bank styling over a familiar card-and-sheet layout."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 12.5:1; secondary text min 4.4:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 5; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 72,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 72,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-057",
+      "relation": "split-polarity home sheet"
+    },
+    {
+      "id": "vixen-ui-064",
+      "relation": "dark virtual card wallet home"
+    },
+    {
+      "id": "vixen-ui-059",
+      "relation": "personal banking home & analytics suite"
+    }
+  ],
+  "lessons": [
+    "Always pair dual-series financial charts with an explicit legend and y-axis context.",
+    "Dimming fractional cents ('.00') sharpens scan speed on large monetary totals.",
+    "Audit financial copy across screens to avoid non-idiomatic labels ('Outcome') and mixed-language tabs ('Deposito')."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "banking",
+    "dark-mode",
+    "analytics",
+    "cards",
+    "lime-accent"
+  ],
+  "open_questions": [
+    "Confirm whether '@redliodesigns' is the original creator.",
+    "Does the Analytics bottom list scroll smoothly into view or represent an intentional fade mask?"
+  ]
+}

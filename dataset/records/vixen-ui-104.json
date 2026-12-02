@@ -1,0 +1,399 @@
+{
+  "id": "vixen-ui-104",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Nue SaaS revenue bento: violet-and-lavender 4-column asymmetric showcase",
+  "category": "bento grid / marketing showcase",
+  "source_files": [
+    "batch-05/img-61"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/393713192443120670/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'nue' (and 'Nue' app icon), 'Avail' circular badge",
+  "contains_third_party_content": "Apple and Android platform icons, iOS home screen icons (Calendar, Photos, Wallet, Health), 3D Memoji-style avatars, smiling portrait photo.",
+  "measured": {
+    "image_dimensions": "1600x1200",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E9E4FA",
+        "surface/tone (~29.4%, lum 0.797)"
+      ],
+      [
+        "#312E3F",
+        "surface/tone (~26.4%, lum 0.03)"
+      ],
+      [
+        "#5029CF",
+        "surface/tone (~17.1%, lum 0.078)"
+      ],
+      [
+        "#FEFDFF",
+        "surface/tone (~3.6%, lum 0.986)"
+      ],
+      [
+        "#AB80F5",
+        "surface/tone (~2.1%, lum 0.307)"
+      ],
+      [
+        "#866ADE",
+        "surface/tone (~1.4%, lum 0.207)"
+      ],
+      [
+        "#522BD0",
+        "saturated accent (~19.3%, sat 0.79)"
+      ],
+      [
+        "#6F4ADA",
+        "saturated accent (~3.4%, sat 0.66)"
+      ],
+      [
+        "#AB81F4",
+        "saturated accent (~2.2%, sat 0.47)"
+      ],
+      [
+        "#866ADE",
+        "saturated accent (~1.5%, sat 0.52)"
+      ]
+    ],
+    "color_roles": "Deep charcoal-plum outer canvas frames an alternating two-surface bento system: soft lavender-white tiles carry dark plum typography and photography, while royal violet gradient tiles act as visual anchors at top-left, bottom-left, and bottom-right with crisp white figures and pastel-lilac data graphics.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Brand wordmark 'nue'",
+        "role": "primary",
+        "bg": "#512ACF",
+        "fg": "#FFFFFF",
+        "ratio": 8.16,
+        "ratio_low": 8.16,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Metric value '78K'",
+        "role": "primary",
+        "bg": "#E9E4FA",
+        "fg": "#251852",
+        "ratio": 12.73,
+        "ratio_low": 11.77,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Growth delta '+10%'",
+        "role": "secondary",
+        "bg": "#E9E4FA",
+        "fg": "#0FBD3A",
+        "ratio": 2.03,
+        "ratio_low": 2,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Headline 'Manage your revenue lifecycle'",
+        "role": "primary",
+        "bg": "#E9E4FA",
+        "fg": "#241751",
+        "ratio": 12.87,
+        "ratio_low": 12.1,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Metric value '$230,545'",
+        "role": "primary",
+        "bg": "#6B43DC",
+        "fg": "#FFFFFF",
+        "ratio": 6.06,
+        "ratio_low": 6.06,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Arrow icon in rating card",
+        "role": "icon",
+        "bg": "#DFD8F7",
+        "fg": "#261952",
+        "ratio": 11.39,
+        "ratio_low": 5.66,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Four-column asymmetric bento grid on a dark charcoal-plum canvas with uniform gutters and consistent rounded corners. Row 1 contains a 1x1 violet brand square ('nue'), a 2x1 wide lavender 'App icon' card with Apple/Android icon pills and an angled iPhone home screen mockup, and a tall right-column portrait card spanning ~1.6 rows with a woman inside an organic purple blob and a white circular 'Avail' badge overlapping bottom-right. Below left, two 1x1 lavender cards ('New users 78K +10%' and '4.9' with an up-right arrow button and 3 circular avatars) sit above a 2x1 violet gradient wave-area chart ('Basic', 'Enterprise', 'MRR $24,414'). Column 3 spans rows 2-3 as a tall 1x2 lavender pillar ('Manage your revenue lifecycle' above a 3D glossy purple asterisk). Bottom-right holds a violet gradient donut-arc tile ('+23%' white pill, 'Revenue $230,545').",
+    "hierarchy": "Diagonal violet anchor cells (brand mark top-left, MRR wave bottom-left, Revenue donut bottom-right) balance the lavender editorial cards; oversized numerals ('78K', '4.9', '$24,414', '$230,545') dominate scanning ahead of small labels.",
+    "typography": "Clean geometric sans-serif throughout. Heavy bold for 'nue' and metric values, regular medium for 'Manage your revenue lifecycle' and 'App icon', small regular for labels ('New users', 'MRR', 'Revenue', 'Basic', 'Enterprise'). Typeface unconfirmed.",
+    "iconography": "Apple and Android silhouettes in subtle outlined circles, thin diagonal arrow inside a tinted circle, small cyan/periwinkle legend dots, glossy 3D purple asterisk object.",
+    "materials": "Flat lavender matte tiles contrasted with diagonal violet-to-indigo gradients, translucent layered wave fills, and one crisp 3D glossy render.",
+    "background": "Solid dark charcoal-plum matte frame."
+  },
+  "interpretation": {
+    "aesthetic": "Modern B2B SaaS brand bento blending product telemetry snippets with identity artifacts.",
+    "implementation_notes": [
+      "CSS Grid with 4 columns and sub-row tracks (e.g., 6 or 12 row units) to accommodate column 4's non-aligned horizontal split (~55/45) against columns 1-3's three-row rhythm.",
+      "Shared border-radius (~24px) and gutter token (~16-20px) lock heterogeneous content (phone mockup, photo cutout, 3D render, charts) into a single modular system."
+    ],
+    "caveat": "Inference from static marketing shot; actual web responsiveness and live interactivity cannot be confirmed."
+  },
+  "concept_work": {
+    "essence": "Diagonal color-blocking (saturated violet anchors against soft lavender neutral tiles) creates effortless visual equilibrium across eight heterogeneous SaaS proof points.",
+    "what_makes_it_work": [
+      "Strict two-surface polarity (violet vs lavender) inside a dark frame prevents the eight-card grid from feeling fragmented.",
+      "Column 3's tall 1x2 editorial pillar breaks horizontal monotony and separates left-side product metrics from the right-side portrait and revenue cards.",
+      "Consistent large corner radii and crisp gutters tie photography, device mockups, 3D art, and charts together."
+    ],
+    "gaps_to_make_it_work": [
+      "Green '+10%' on pale lavender is visually light and risks failing WCAG AA contrast for supporting text.",
+      "No timeframe labels accompany 'New users 78K', 'MRR $24,414', or 'Revenue $230,545', and '4.9' lacks a review source or sample count.",
+      "Wave chart legend ('Basic' and 'Enterprise') uses two near-identical cyan/periwinkle dots that do not clearly map to the five stacked lavender wave bands.",
+      "The 'Avail' badge over the smiling woman crossing her fingers has no explanatory caption linking it to Nue's revenue lifecycle product."
+    ]
+  },
+  "components": [
+    {
+      "name": "Brand identity tile",
+      "role": "logo anchor ('nue')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "App icon showcase tile"
+      ]
+    },
+    {
+      "name": "App icon showcase tile",
+      "role": "mobile platform availability and icon preview",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Brand identity tile"
+      ]
+    },
+    {
+      "name": "KPI metric tile",
+      "role": "single-stat summary ('New users 78K +10%')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "MRR area chart tile"
+      ]
+    },
+    {
+      "name": "Rating social-proof tile",
+      "role": "score display ('4.9') with avatar cluster and link arrow",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Value-proposition pillar",
+      "role": "vertical tagline and 3D brand motif",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Revenue donut tile"
+      ]
+    },
+    {
+      "name": "MRR wave chart tile",
+      "role": "tiered recurring revenue visualization",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Revenue donut tile"
+      ]
+    },
+    {
+      "name": "Revenue donut tile",
+      "role": "headline revenue metric with growth pill ('+23%')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "MRR wave chart tile"
+      ]
+    },
+    {
+      "name": "Customer portrait tile",
+      "role": "humanized social proof with 'Avail' badge",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "dark charcoal-plum canvas",
+      "two-tone card polarity (royal violet gradient vs pale lavender)",
+      "uniform large card radius (~24px)",
+      "tight uniform grid gutter",
+      "single geometric sans family"
+    ],
+    "links": [
+      "Diagonal violet tiles anchor opposite corners so lavender tiles never clump into a single heavy mass.",
+      "The purple dot in 'nue' echoes the lavender tint used across light cards and chart overlays."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "12-row CSS Grid (or nested flex/grid columns) to preserve column 4's independent vertical split",
+      "SVG area-wave and radial arc charts with shared violet alpha ramp",
+      "Responsive collapse to 2-column tablet and 1-column mobile stack"
+    ],
+    "risks": [
+      "Asymmetric column-4 split breaks alignment cleanly only at fixed desktop aspect ratios",
+      "Overlapping 'Avail' badge and clipped iPhone mockup require careful responsive crop rules",
+      "Decorative wave bands could mislead users if mistaken for live interactive analytics"
+    ]
+  },
+  "pattern": {
+    "name": "Two-polarity SaaS brand & proof-point bento",
+    "use_when": [
+      "Marketing landing sections summarizing brand identity, traction numbers, and app presence in one glanceable frame"
+    ],
+    "avoid_when": [
+      "Building an operational dashboard where users must read exact chart values, axes, and time windows"
+    ],
+    "must_preserve": [
+      "Diagonal distribution of dark-accent anchor tiles against light neutral tiles",
+      "Uniform gutter and corner radius across every span size",
+      "Concise text density (max 3-5 words per tile)"
+    ],
+    "free_to_vary": [
+      "brand hue pair",
+      "number of KPI vs identity tiles",
+      "3D motif style"
+    ],
+    "adaptation_examples": [
+      "Developer API landing page: swap portrait for latency benchmark and MRR for requests/sec.",
+      "Mobile banking launch grid: swap asterisk pillar for card-tier artwork while keeping 2-polarity checkerboard balance."
+    ],
+    "failure_modes": [
+      "Unlabeled chart legends that do not match plotted series",
+      "Orphaned customer logos ('Avail') without testimonial context",
+      "Low-contrast green growth percentages on tinted light cards"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear SaaS brand and traction showcase for Nue; the unexplained 'Avail' customer tile slightly blurs focus."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp gutter/radius discipline, strong diagonal violet-vs-lavender weight balance, and refined mockups."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Bento proportions work well, but KPI cards lack timeframes, '4.9' lacks review source, and chart legend dots do not map to wave layers."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Scannable hierarchy for a marketing section, though only one subtle arrow icon hints at interactivity and no primary CTA is present."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform corner radius, gutters, type scale, and color polarity hold diverse media together cleanly."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Polished execution of the popular SaaS identity-plus-metrics bento trope without a novel functional twist."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 6.06:1; secondary text min 2:1; icon min 5.66:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 69,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-039",
+      "relation": "dark-framed asymmetric bento balancing anchor imagery with compact tiles"
+    },
+    {
+      "id": "vixen-ui-107",
+      "relation": "4-column dark-framed agency/brand bento with 3D asterisk and KPI cards"
+    },
+    {
+      "id": "vixen-ui-111",
+      "relation": "two-polarity brand+metrics bento mixing stats, charts, and portrait photography"
+    }
+  ],
+  "lessons": [
+    "Distributing saturated accent tiles diagonally across a bento grid locks visual balance without heavy borders.",
+    "Marketing KPI tiles still need timeframes and matched chart legends—otherwise telemetry widgets feel like placeholder decoration.",
+    "Always verify bright semantic greens ('+10%') against pastel-tinted card backgrounds, where contrast drops faster than on pure white."
+  ],
+  "tags": [
+    "bento",
+    "saas",
+    "marketing",
+    "violet",
+    "kpi",
+    "asymmetric-grid",
+    "dark-frame",
+    "widgets"
+  ],
+  "open_questions": [
+    "Creator confirmation and whether 'Avail' represents a customer case study or placeholder logo?"
+  ]
+}

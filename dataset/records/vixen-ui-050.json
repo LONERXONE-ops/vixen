@@ -1,0 +1,398 @@
+{
+  "id": "vixen-ui-050",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Dark neon-lime clinical triage queue and active patient chart dashboard (Saasify)",
+  "category": "dashboard / healthcare saas",
+  "source_files": [
+    "batch-05/img-04"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1108167052095545699/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'Saasify' top-left; no designer handle visible.",
+  "contains_third_party_content": "Stock clinical and patient portrait avatars.",
+  "measured": {
+    "image_dimensions": "2000x3000",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#030303",
+        "surface/tone (~54.2%, lum 0.001)"
+      ],
+      [
+        "#3C3C3C",
+        "surface/tone (~19%, lum 0.044)"
+      ],
+      [
+        "#1C1C1C",
+        "surface/tone (~18.1%, lum 0.011)"
+      ],
+      [
+        "#FDFEFC",
+        "surface/tone (~1.9%, lum 0.986)"
+      ],
+      [
+        "#C9FE06",
+        "surface/tone (~0.4%, lum 0.835)"
+      ],
+      [
+        "#E9FE98",
+        "surface/tone (~0.3%, lum 0.905)"
+      ],
+      [
+        "#CBFE0D",
+        "saturated accent (~1.1%, sat 0.95)"
+      ],
+      [
+        "#D8FD50",
+        "saturated accent (~0.8%, sat 0.68)"
+      ],
+      [
+        "#E8FE92",
+        "saturated accent (~0.7%, sat 0.43)"
+      ]
+    ],
+    "color_roles": "Pure black sidebar and obsidian canvas with charcoal (#1C1C1E) cards, high-voltage acid/neon lime accent for urgency badges and clinical snapshot hero, pure white active pills/headlines, and mid-grey metadata.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Active sidebar item 'Overview' on white pill",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#070707",
+        "ratio": 20.09,
+        "ratio_low": 19.18,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Inactive sidebar item 'Patients' on black",
+        "role": "secondary",
+        "bg": "#010101",
+        "fg": "#9F9F9F",
+        "ratio": 7.93,
+        "ratio_low": 7.34,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Queue headline '4 patients' on dark card",
+        "role": "primary",
+        "bg": "#333333",
+        "fg": "#FFFFFF",
+        "ratio": 12.7,
+        "ratio_low": 12.7,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Status badge '1 urgent' on neon lime",
+        "role": "primary",
+        "bg": "#C8FE03",
+        "fg": "#000000",
+        "ratio": 17.68,
+        "ratio_low": 17.68,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Queue patient name 'Elena Vos'",
+        "role": "primary",
+        "bg": "#1C1C1C",
+        "fg": "#FFFFFF",
+        "ratio": 17.08,
+        "ratio_low": 16.61,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Queue complaint 'Chest discomfort'",
+        "role": "secondary",
+        "bg": "#1C1C1C",
+        "fg": "#898989",
+        "ratio": 4.86,
+        "ratio_low": 4.51,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Hero snapshot title 'Clinical' on neon lime",
+        "role": "primary",
+        "bg": "#DBFE5B",
+        "fg": "#000000",
+        "ratio": 18.38,
+        "ratio_low": 18.38,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Queue badge 'Routine' on dark pill",
+        "role": "secondary",
+        "bg": "#323232",
+        "fg": "#959595",
+        "ratio": 4.26,
+        "ratio_low": 3.97,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Portrait-cropped view of a dark-mode 3-column clinical ward dashboard (roughly the rightmost 20-25% of column 3 is cropped off). Left pure-black sidebar (~30% of visible image) displays a neon-lime lightning-bolt 'Saasify' logo, seven nav items ('Overview' active in a glowing white pill with black text; Board, Patients, Schedule, Labs, Imaging, Messages in muted grey), and a bottom clinician card ('Dr. Diana Grand / Attending'). Center column (~42%) stacks: (1) a dark 'Morning board' summary card ('4 patients in queue', 'Avg wait 12 min · Ward A', neon-lime pill '1 urgent'); (2) 'Today's queue' with an 'AM | PM' toggle (AM active white pill) and four patient rows (Elena Vos / Chest discomfort / 09:20 / Urgent; Marcus Hale / Follow-up · CAD / 09:45 / Routine; Priya Nair / Lab review / 10:10 / Routine; Jonah Beck / Post-op check / 10:35 / Watch)—all four status pills share identical dark-grey styling and Elena Vos has no selected-row highlight; (3) 'Care team' listing Attending Dr. Diana Grand (12), Resident Dr. Frenk Meten (6), and Nurse Mary Shelton (4) with green online dots and unlabeled numeric badges. Right column (cropped) shows 'Active chart / Elena Vos / Chest discomfort · arrived...', a bright neon-lime-to-yellow gradient 'Clinical snapshot' card ('No acute distress · awa...', grey pills 'Stable' and 'Monitored'), 'Live vitals' ('Heart rate 78 bpm' with lime waveform), and 'Schedule' rows ('Echo consult', 'MRI brief', 'Meds reconcilia...').",
+    "hierarchy": "Pure-white 'Overview' pill, large '4 patients in queue' headline, and the glowing neon-lime 'Clinical snapshot' card anchor attention across the three columns.",
+    "typography": "Clean geometric sans-serif with crisp weight contrast between white patient names/headlines and grey secondary descriptors; typeface unconfirmed.",
+    "iconography": "Thin-stroke neutral icons in navigation and schedule tiles; heart icons on Clinical Snapshot and Live Vitals; small green availability dots on Care Team tiles.",
+    "materials": "Matte black and charcoal rounded cards with subtle surface elevation, luminous lime-yellow gradient fill on the Clinical Snapshot card, and soft outer glow beneath the active white nav pill.",
+    "background": "Pure black sidebar adjacent to a near-black (#0B0B0C approx) workspace canvas, framed in a dark-grey outer border."
+  },
+  "interpretation": {
+    "aesthetic": "Consumer-fintech dark neon-lime styling applied to a hospital clinical triage and patient-monitoring workflow.",
+    "implementation_notes": [
+      "Three-column CSS Grid (sidebar + queue/team master column + active patient chart detail pane).",
+      "Live vitals sparkline rendered via SVG path or lightweight canvas stream.",
+      "Urgency badges and selected queue state should be tokenized by clinical acuity level (critical/urgent/watch/routine)."
+    ],
+    "caveat": "Right quarter of the layout is cropped off by the presentation frame; unobserved controls (chart actions, second vitals card, full timestamps) are not scored."
+  },
+  "concept_work": {
+    "essence": "A master-detail clinical ward overview pairing a shift patient queue and care-team roster with a live active-patient chart.",
+    "what_makes_it_work": [
+      "High-contrast typography on dark surfaces keeps the queue count ('4 patients in queue'), patient names, and heart rate ('78 bpm') instantly legible.",
+      "Queue-to-Active-Chart split supports clinician handoff without leaving the ward overview.",
+      "AM/PM toggle cleanly scopes shift queues."
+    ],
+    "gaps_to_make_it_work": [
+      "Differentiate 'Urgent', 'Watch', and 'Routine' pills visually (color + icon/border) so the urgent chest-discomfort patient stands out immediately.",
+      "Highlight the active patient row ('Elena Vos') in 'Today's queue' so clinicians can verify which patient's chart is open on the right.",
+      "Resolve the clinical status mismatch: an 'Urgent / Chest discomfort' patient opens to a celebratory neon-lime card reading 'Stable / No acute distress'.",
+      "Label the Care Team numbers (12, 6, 4) with units (e.g., '12 pts') and replace generic 'Saasify' lightning-bolt branding with a healthcare-appropriate identity.",
+      "Show the full uncropped right column so schedule times and clinical actions are visible."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark sidebar navigation",
+      "role": "Clinical module switching and active clinician profile",
+      "states_shown": [
+        "active (white glowing pill)",
+        "default"
+      ],
+      "connects_to": [
+        "Morning board queue summary"
+      ]
+    },
+    {
+      "name": "Morning board queue KPI card",
+      "role": "Ward queue count, average wait time, and urgent alert pill",
+      "states_shown": [
+        "1 urgent highlighted"
+      ],
+      "connects_to": [
+        "Today's queue list"
+      ]
+    },
+    {
+      "name": "Today's queue patient list",
+      "role": "Shift patient triage list with AM/PM segmented switch",
+      "states_shown": [
+        "AM active",
+        "Urgent/Routine/Watch pills (visually identical)"
+      ],
+      "connects_to": [
+        "Active patient chart column"
+      ]
+    },
+    {
+      "name": "Care team roster",
+      "role": "On-duty clinicians with online presence dots and load counts",
+      "states_shown": [
+        "online dot active"
+      ],
+      "connects_to": [
+        "Schedule list"
+      ]
+    },
+    {
+      "name": "Clinical snapshot hero card",
+      "role": "High-visibility status summary for the selected patient",
+      "states_shown": [
+        "neon-lime gradient + Stable/Monitored chips"
+      ],
+      "connects_to": [
+        "Today's queue patient list",
+        "Live vitals card"
+      ]
+    },
+    {
+      "name": "Live vitals & Schedule cards",
+      "role": "Real-time heart rate waveform and upcoming consults",
+      "states_shown": [
+        "live ECG curve (partially cropped)"
+      ],
+      "connects_to": [
+        "Clinical snapshot hero card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Pure black / charcoal surface elevation ladder",
+      "Acid neon-lime highlight with dark ink",
+      "Pure-white inverted active pills (Overview, AM)",
+      "20-24px generous card corner radius"
+    ],
+    "links": [
+      "White inverted pill treatment unites active nav ('Overview') and active shift toggle ('AM').",
+      "Neon lime links the '1 urgent' pill, 'Clinical snapshot' card, live heart-rate waveform, and care-team presence dots."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Implement 3-column master-detail workspace with keyboard-navigable patient queue and live WebSocket vitals stream.",
+      "Establish a medically safe acuity token scale (red/amber/blue/neutral + distinct icons) instead of reusing neon lime for both 'Urgent' and 'Stable'.",
+      "Add clear selected-row styling and ARIA live regions for urgent queue changes."
+    ],
+    "risks": [
+      "Using the same neon-lime accent for '1 urgent', online dots, and a 'Stable' clinical snapshot risks dangerous clinical misinterpretation.",
+      "Uniform dark-grey badges for Urgent/Routine/Watch hide high-acuity patients during rapid ward scanning."
+    ]
+  },
+  "pattern": {
+    "name": "Dark master-detail triage queue with live detail rail",
+    "use_when": [
+      "High-focus shift operators (clinical triage, dispatch, support queues) monitor an ordered incoming queue alongside one live selected record."
+    ],
+    "avoid_when": [
+      "Clinical environments with bright hospital lighting where pure-black screens create glare, or when acuity levels must follow strict healthcare color standards."
+    ],
+    "must_preserve": [
+      "Side-by-side queue list and active detail panel so context is never lost while switching items.",
+      "Prominent queue count and wait-time summary above the list."
+    ],
+    "free_to_vary": [
+      "Dark vs light polarity",
+      "Accent palette (must align with domain safety semantics)",
+      "Right-column vital/schedule modules"
+    ],
+    "adaptation_examples": [
+      "IT incident response desk pairing an active incident queue with a live service telemetry pane.",
+      "Veterinary or dental clinic shift board with arrival queue and active patient chart."
+    ],
+    "failure_modes": [
+      "Failing to visually select the queue row that corresponds to the open detail chart.",
+      "Styling Urgent, Watch, and Routine badges identically.",
+      "Applying trendy neon accents indiscriminately across contradictory states ('Urgent' vs 'Stable')."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Master-detail clinical queue and patient chart purpose is clear, though the generic 'Saasify' lightning-bolt branding clashes with medical care."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp dark surface hierarchy, clean spacing, and strong white/lime typographic pop, though the presentation crops roughly a quarter of the right pane."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Clinical triage conventions fail: Urgent/Routine/Watch pills look identical, Elena Vos is not highlighted in the queue while open as Active Chart, 'Urgent / Chest discomfort' clashes with 'Stable / No acute distress', and Care Team counts 12/6/4 lack units."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Queue-to-chart split and AM/PM toggle are intuitive, but missing active-row indicator and cropped right column obscure actions and schedule details."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Cohesive dark card geometry, uniform icon stroke weight, and disciplined black/white/lime token set."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "High-contrast neon-lime-on-black styling gives a medical panel a bold modern look, though aesthetic novelty undermines clinical urgency cues."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 12.7:1; secondary text min 3.97:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 64,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 64,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-055",
+      "relation": "Dark-mode SaaS dashboard using inverted white active highlights"
+    },
+    {
+      "id": "vixen-ui-051",
+      "relation": "Master-detail list-to-inspector split workspace"
+    }
+  ],
+  "lessons": [
+    "In master-detail workspaces, always highlight the currently selected row in the left list so users know which item drives the right pane.",
+    "Never give Urgent, Watch, and Routine statuses identical neutral badge styling—visual hierarchy must mirror domain risk.",
+    "Avoid reusing a single brand accent (neon lime) for both an 'Urgent' alert and a 'Stable' snapshot."
+  ],
+  "tags": [
+    "dashboard",
+    "healthcare",
+    "clinical",
+    "saas",
+    "dark-mode",
+    "neon-lime",
+    "master-detail",
+    "triage-queue"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What controls and second vital sign live in the cropped rightmost ~25% of the screen?"
+  ]
+}

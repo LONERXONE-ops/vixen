@@ -1,0 +1,378 @@
+{
+  "id": "vixen-ui-092",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Mobile app subscription paywall with three plan cards and Free-vs-Basic matrix",
+  "category": "mobile UI / subscription paywall",
+  "source_files": [
+    "batch-05/img-48"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1080160291892713169/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2400x1800",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E1E4EA",
+        "surface/tone (~52.6%, lum 0.775)"
+      ],
+      [
+        "#FFFFFD",
+        "surface/tone (~42.7%, lum 0.996)"
+      ],
+      [
+        "#FEECA8",
+        "surface/tone (~1.4%, lum 0.84)"
+      ],
+      [
+        "#CACFD8",
+        "surface/tone (~0.7%, lum 0.621)"
+      ],
+      [
+        "#0E121B",
+        "surface/tone (~0.4%, lum 0.006)"
+      ],
+      [
+        "#525966",
+        "surface/tone (~0.4%, lum 0.099)"
+      ],
+      [
+        "#FDE998",
+        "saturated accent (~0.8%, sat 0.4)"
+      ],
+      [
+        "#F04F3C",
+        "saturated accent (~0.2%, sat 0.75)"
+      ]
+    ],
+    "color_roles": "Warm cream-tinted top wash transitioning to white inside an iOS frame on cool grey; warm gold fill, amber border, and coral-red 'Popular' tab highlight the selected Plus option; emerald checkmarks mark paid benefits.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Paywall title 'Get Premium!'",
+        "role": "primary",
+        "bg": "#FFFEF9",
+        "fg": "#0E121B",
+        "ratio": 18.54,
+        "ratio_low": 18.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Selected price '$6.99' (Plus on warm gold fill)",
+        "role": "primary",
+        "bg": "#FEECA8",
+        "fg": "#000000",
+        "ratio": 17.81,
+        "ratio_low": 17.81,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Badge 'Popular' (white on coral-red tab)",
+        "role": "primary",
+        "bg": "#F1573C",
+        "fg": "#FFFFFF",
+        "ratio": 3.4,
+        "ratio_low": 3.4,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Benefit row title 'Unlimited Credits'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#525966",
+        "ratio": 7.04,
+        "ratio_low": 7.04,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Price cadence 'per month' (Plus secondary on gold)",
+        "role": "secondary",
+        "bg": "#FEECA4",
+        "fg": "#7F754D",
+        "ratio": 3.88,
+        "ratio_low": 3.88,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Benefit description 'Generate without limits'",
+        "role": "secondary",
+        "bg": "#FFFFFF",
+        "fg": "#525966",
+        "ratio": 7.04,
+        "ratio_low": 7.04,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Green checkmark icon (Unlimited Credits row)",
+        "role": "icon",
+        "bg": "#FFFFFF",
+        "fg": "#10B97B",
+        "ratio": 2.55,
+        "ratio_low": 2.55,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Cropped upper ~75% of an iOS mobile screen centered on a soft cool-grey presentation backdrop. Inside the device frame: standard iOS status bar ('10:29', signal, Wi-Fi, battery), dismiss '×' top-right, faceted orange diamond icon centered above bold 'Get Premium!' and subtitle 'Supercharge your productivity.' Below sits a three-column row of compact rounded plan cards: 'Basic' ($3.99 per week, white outlined card), 'Plus' ($6.99 per month, selected with warm pastel yellow-gold gradient fill, amber border, subtle gold crown watermark top-right, and a coral-red 'Popular' pill tab overlapping the top-left corner), and 'Pro' ($36.99 per year, white outlined card). Below a horizontal hairline sits a comparison table with column headers 'Benefits | Free | Basic' and four icon-led rows ('Unlimited Credits / Generate without limits', 'All Genres & Styles / Explore all available types', 'Audio Stories / Listen with quality audio', 'Extended Stories / Long-form story support'), each displaying a grey dash under 'Free' and a green checkmark under 'Basic'. No primary checkout CTA ('Continue' / 'Subscribe') or App Store legal/restore footer is visible in the frame.",
+    "hierarchy": "Orange gem icon and 'Get Premium!' headline, warm gold highlighted 'Plus' card with coral 'Popular' tab, then the 'Benefits | Free | Basic' comparison matrix.",
+    "typography": "Clean rounded geometric sans-serif with bold numerals and clear title/caption contrast inside benefit rows. Typeface unconfirmed.",
+    "iconography": "Faceted orange diamond hero mark, subtle crown watermark inside the selected card, uniform dark-slate line icons for the four story benefits, green checkmarks, and grey dashes.",
+    "materials": "Soft cream radial header glow, flat white mobile sheet, warm yellow-gold selected card with crisp amber border and overlapping coral tab.",
+    "background": "Cool light-grey presentation canvas framing a white/cream iOS mockup."
+  },
+  "interpretation": {
+    "aesthetic": "Friendly, tactile consumer iOS app paywall blending warm gamified reward cues (gem, gold card, crown) with a clean Free-vs-paid comparison checklist.",
+    "implementation_notes": [
+      "Compact 3-up horizontal selector fits weekly/monthly/annual options above the fold on 375–390px mobile viewports without horizontal scrolling.",
+      "A sticky bottom CTA footer ('Continue — $6.99/mo' + 'Restore Purchases / Terms') is expected below the cropped viewport edge."
+    ],
+    "caveat": "Inference from static cropped mockup; bottom purchase button, scroll behavior, and billing-period switching effects on the table are not shown."
+  },
+  "concept_work": {
+    "essence": "Consumer mobile paywall pairing a three-card horizontal cadence selector with an icon-led Free-vs-Paid benefits matrix.",
+    "what_makes_it_work": [
+      "Selected 'Plus' card achieves unmistakable visual priority via four coordinated cues: gold fill, amber stroke, crown emblem, and overlapping coral 'Popular' tab.",
+      "Compact 3-up card row keeps all three price points immediately visible above the fold on a phone screen.",
+      "Icon-led benefit rows with concise two-line explanations scan rapidly on mobile."
+    ],
+    "gaps_to_make_it_work": [
+      "No primary CTA button ('Continue' / 'Subscribe') is visible anywhere in the presented frame (likely cut off below the fold, leaving the screen without an actionable path as presented).",
+      "Major structural contradiction: 'Plus' is selected among 'Basic / Plus / Pro' cards, yet the comparison table below only compares 'Free' vs. 'Basic'—never explaining whether Basic/Plus/Pro differ in features or are purely weekly/monthly/yearly billing periods.",
+      "Header subtitle says 'Supercharge your productivity.' while all four benefits describe a fiction story generator ('All Genres & Styles', 'Audio Stories', 'Extended Stories').",
+      "Annual 'Pro' plan ($36.99/yr = $3.08/mo) saves 56% vs. monthly and 82% vs. weekly, yet shows no savings badge or per-month equivalent."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dismiss close button",
+      "role": "exit paywall",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Paywall header"
+      ]
+    },
+    {
+      "name": "Paywall hero header",
+      "role": "gem emblem + headline + value subtitle",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Plan selector row"
+      ]
+    },
+    {
+      "name": "Plan selector row",
+      "role": "3-up horizontal subscription picker",
+      "states_shown": [
+        "Basic unselected",
+        "Plus selected + Popular",
+        "Pro unselected"
+      ],
+      "connects_to": [
+        "Benefits comparison matrix"
+      ]
+    },
+    {
+      "name": "Benefits comparison matrix",
+      "role": "Free vs. paid capability checklist",
+      "states_shown": [
+        "4 icon rows comparing Free vs. Basic"
+      ],
+      "connects_to": [
+        "Plan selector row"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "warm amber-gold + coral-red premium reward palette",
+      "uniform 16px card corner radius",
+      "2px-stroke slate outline benefit icons",
+      "emerald checkmark vs. muted dash matrix indicators"
+    ],
+    "links": [
+      "Faceted orange diamond connects chromatically to the warm gold selected card and coral 'Popular' tab.",
+      "Selection state on the 3-up row should dynamically update the right-hand comparison column (currently mismatched as 'Basic' while 'Plus' is active)."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "3-column equal-width radio-card group with overlapping pill badge using negative top positioning.",
+      "Sticky bottom action bar pinned to safe-area-inset-bottom holding the dynamic primary CTA ('Start Plus — $6.99/mo') and StoreKit restore/terms links.",
+      "Either rename cards to durations ('Weekly', 'Monthly', 'Yearly') paired with 'Free | Premium' columns, or bind the table column header dynamically to the selected tier."
+    ],
+    "risks": [
+      "Cropping or pushing the subscribe CTA below the fold severely hurts mobile paywall conversion.",
+      "Mixing tier names ('Basic/Plus/Pro') with cadence durations ('week/month/year') confuses buyers about whether they are unlocking different features."
+    ]
+  },
+  "pattern": {
+    "name": "Mobile 3-up cadence selector + Free-vs-Pro comparison paywall",
+    "use_when": [
+      "Converting freemium mobile users across 3 subscription durations (weekly, monthly, annual) with a single Premium feature tier",
+      "Explaining the concrete gap between Free and Paid inside a single mobile screen"
+    ],
+    "avoid_when": [
+      "Multiple genuinely distinct feature tiers require side-by-side matrix columns on a 375px phone screen",
+      "Legal disclosure and primary CTA cannot fit comfortably with the benefit list"
+    ],
+    "must_preserve": [
+      "Always-visible sticky primary CTA button above the bottom safe area",
+      "Exact terminology alignment between card labels and comparison table headers (e.g., Weekly/Monthly/Yearly cards -> 'Free | Premium' table)",
+      "Per-month equivalent or 'Save X%' cue on annual options"
+    ],
+    "free_to_vary": [
+      "Hero illustration/emblem style",
+      "Highlight color for the recommended card",
+      "Number of visible benefit rows before scrolling"
+    ],
+    "adaptation_examples": [
+      "Renaming cards to 'Weekly', 'Monthly', 'Annual (Save 56%)' and renaming the table column from 'Basic' to 'Premium', plus pinning a dark/coral 'Continue' button at the bottom.",
+      "Adding a '3-day free trial' toggle above the CTA for App Store onboarding conversion."
+    ],
+    "failure_modes": [
+      "Omitting or cropping out the primary subscribe CTA button",
+      "Selecting 'Plus' while the matrix underneath still says 'Free | Basic'",
+      "Generic 'productivity' subtitle mismatched with creative story-app features"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clearly structured as a mobile subscription paywall, but the missing bottom checkout CTA and 'productivity' vs. 'story generator' copy mismatch weaken focus."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Warm cream-to-white palette, crisp iOS typography, tactile gold-and-coral selected card treatment, and clean icon-led benefit rows."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Good mobile paywall visual rhythm, but violates subscription-UI conventions: no CTA button is visible, billing cadences are mislabeled as tiers ('Basic/Plus/Pro'), the matrix compares 'Free | Basic' while 'Plus' is selected, and annual savings are unstated."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 2,
+        "weight": 15,
+        "points": 6,
+        "evidence": [
+          "Selected plan card ('Plus') is unmistakable, but there is no visible Subscribe/Continue action in the frame and the 'Free | Basic' table fails to explain what 'Plus' or 'Pro' adds."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Visual spacing, icon weight, and type scale are cohesive, but card tier names ('Plus') contradict the table column ('Basic') and the header ('productivity') contradicts the story features."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar iOS freemium paywall pattern executed with inviting warm gem-and-gold styling."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.4:1; secondary text min 3.88:1; icon min 2.55:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 55,
+    "critical_failures": [
+      {
+        "code": "CF2",
+        "description": "Primary purchase action (CTA button) is absent from the presented paywall view",
+        "detail": [
+          "No 'Continue', 'Subscribe', or 'Start Free Trial' button appears anywhere inside the cropped phone screen."
+        ]
+      },
+      {
+        "code": "CF3",
+        "description": "Selected tier and product copy contradict the comparison table",
+        "detail": [
+          "Card 'Plus' ($6.99/month) is selected, yet the matrix directly below compares 'Free' vs. 'Basic' without referencing Plus or Pro.",
+          "Subtitle promises 'Supercharge your productivity.' while all four benefits describe a fiction story generator ('All Genres & Styles', 'Audio Stories', 'Extended Stories')."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 55,
+    "cap_applied": false,
+    "readiness": "C",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-091",
+      "relation": "tier differentiation contradiction in pricing UI"
+    },
+    {
+      "id": "vixen-ui-086",
+      "relation": "hero subtitle mismatching tier feature domain"
+    }
+  ],
+  "lessons": [
+    "Never name pure billing cadences (week/month/year) as 'Basic / Plus / Pro' unless their feature entitlements actually differ—otherwise the comparison matrix contradicts the cards.",
+    "Mobile paywalls must keep the primary Subscribe CTA visible (pinned sticky at the bottom) so users can act without scrolling past the feature table."
+  ],
+  "tags": [
+    "mobile",
+    "ios",
+    "paywall",
+    "subscription",
+    "pricing",
+    "comparison-table",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Was the sticky bottom CTA cropped out intentionally for the Dribbble/Pinterest shot, or omitted in the source frame?"
+  ]
+}

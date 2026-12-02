@@ -6,13 +6,14 @@
 
 Pick patterns by need. Adapt, don't copy. Measure the result.
 
-![status](https://img.shields.io/badge/status-pre--release-orange)
-![records](https://img.shields.io/badge/dataset-46%20records-blue)
+![status](https://img.shields.io/badge/status-active%20development-blue)
+![records](https://img.shields.io/badge/dataset-113%20records-brightgreen)
+![schema](https://img.shields.io/badge/schema%202.1-104%20scored-informational)
+![families](https://img.shields.io/badge/families-9%20synthesized-purple)
 ![rubric](https://img.shields.io/badge/rubric-v1.1-informational)
-![schema](https://img.shields.io/badge/schema-2.1-informational)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-[What it is](#what-it-is) · [Install](#install) · [How it works](#how-it-works) · [The dataset](#the-dataset) · [Tools](#tools) · [Layout](#repository-layout) · [Roadmap](#roadmap)
+[What it is](#what-it-is) · [Empirical findings](#what-104-measured-concepts-reveal) · [Install](#install) · [How it works](#how-it-works) · [The dataset](#the-dataset) · [Automated pipeline](#automated-dataset-pipeline) · [Layout](#repository-layout) · [Roadmap](#roadmap)
 
 </div>
 
@@ -20,40 +21,63 @@ Pick patterns by need. Adapt, don't copy. Measure the result.
 
 ## What it is
 
-VIXEN helps an AI agent understand *why* designs work, so the result fits the project instead of one generic style.
+VIXEN gives AI agents an **evidence-backed design brain**: why great interfaces look the way they look structurally, how their components connect into one token system, what fails under real pixel contrast measurement, and how to adapt patterns to a new product without generating generic AI slop.
 
-It is **not** a UI kit, a prompt pack or a screenshot gallery. It has three parts:
+It is **not** a UI kit, a prompt pack, or a screenshot gallery. It has five integrated layers:
 
-| Part | What it does |
-|---|---|
-| **Dataset** | Analyzed concept designs, each with measured contrast, scores, components, build effort and failure modes |
-| **Method** | An agent protocol: classify, retrieve by need, compare, adapt, build from shared tokens, self-evaluate |
-| **Skill** | `SKILL.md`, the entry point that teaches an agent the method and points it at the dataset |
+| Layer | Location | What it does |
+|---|---|---|
+| **Dataset** | `dataset/records/`, `dataset/families/` | **113 analyzed UI concepts** (104 pixel-measured at schema v2.1) organized into **9 component families** with measured contrast, rubric scores, component graphs, shared tokens, build effort, and failure modes |
+| **Core** | `core/` | Tightened design philosophy (`philosophy.md`), need-first reasoning protocol (`reasoning.md`), and surface-vs-skeleton adaptation engine (`adaptation.md`) |
+| **Knowledge** | `knowledge/` | Empirical craft specs synthesized directly from the 104 scored records: color & contrast, composition & layout, typography & data integrity, surfaces & state matrices, and the top 12 anti-patterns |
+| **Workflows & Tools** | `workflows/`, `tools/` | End-to-end UI design/build protocol plus a zero-Python **Node.js (`sharp`) automated Pinterest-to-VIXEN pipeline** (manifest download, pixel profiling, contact sheets, box contrast measurement, schema v2.1 compilation, validation, and auto-index generation) |
+| **Skill** | `SKILL.md` | Token-efficient agent entry point that routes an AI agent to the exact family, knowledge spec, and pre-ship gate it needs on demand |
 
-> **Status: pre-release.** The dataset is the focus. `SKILL.md` is a first version and has not been tested in an agent. See [Roadmap](#roadmap).
+---
+
+## What 104 Measured Concepts Reveal
+
+Copying pretty concept designs produces broken interfaces. Measuring **104 curated UI concepts** (`vixen-ui-010` to `vixen-ui-113`) under rubric v1.1 exposes the exact gap between visual polish and production readiness:
+
+| Rubric Category | Weight | Basis | Dataset Mean (0–5) |
+|---|---:|---|---:|
+| Visual quality & composition | 20 | judged | **3.91** |
+| Consistency & coherence | 10 | judged | **3.82** |
+| Purpose & requirements | 15 | judged | **3.79** |
+| Originality & creative direction | 10 | judged | **3.29** |
+| Usability & functionality | 15 | judged | **3.23** |
+| Discipline-specific correctness | 20 | judged | **3.08** |
+| **Accessibility & inclusivity** | 10 | **pixel-measured** | **2.83** |
+
+* **Mean final score:** **68.8 / 100** (**Readiness A:** 11 [10.6%] · **B:** 78 [75.0%] · **C:** 15 [14.4%]).
+* **59 of 104 records (56.7%)** contain primary or secondary text measuring below `3.0:1` conservatively.
+* **28 of 104 records (26.9%)** trigger critical failures (`CF1` contrast `< 3:1`, `CF2` missing/indistinguishable primary CTA, `CF3` contradictory/misleading data, `CF4` unidentifiable navigation state).
+* **Build effort distribution (104 schema v2.1 records):** **Low 41 (39.4%)** · **Medium 49 (47.1%)** · **High 14 (13.5%)**.
+
+Every rule in `core/`, `knowledge/`, and `SKILL.md` is derived directly from this evidence—preserving the structural craft of the **11 Readiness A benchmarks** (`016`, `028`, `059`, `069`, `087`, `089`, `093`, `101`, `105`, `106`, `112`) while mechanically blocking the recurring failure modes that sink the other 89%.
 
 ---
 
 ## Install
 
-```
+```bash
 npx skills add LONERXONE-ops/vixen
 ```
 
 | Step | Result |
 |---|---|
-| Source is found and cloned | Verified |
-| The skill `vixen` is detected and its description is read | Verified |
-| Installing into an agent | Not yet tested |
-| An agent actually using the skill on a real task | Not yet tested |
+| Source is found and cloned | **Verified** |
+| The skill `vixen` is detected and its description is read | **Verified** |
+| Installing into an agent (Antigravity) | **Verified** |
+| End-to-end benchmark across multiple real agent UI builds | In progress |
 
-If the installer fails for you, use the manual route:
+Manual installation:
 
-```
+```bash
 git clone https://github.com/LONERXONE-ops/vixen.git
 ```
 
-Then point your agent at `SKILL.md` and `dataset/dataset-guidelines.md`.
+Point your agent at `SKILL.md` (which routes on demand into `core/`, `knowledge/`, `workflows/`, and `dataset/families/`).
 
 ---
 
@@ -61,152 +85,170 @@ Then point your agent at `SKILL.md` and `dataset/dataset-guidelines.md`.
 
 ```mermaid
 flowchart LR
-    A[Classify the request] --> B[Retrieve records by need]
-    B --> C[Compare candidates]
-    C --> D[Adapt, never copy]
-    D --> E[Build from shared tokens]
-    E --> F[Self-evaluate with the rubric]
-    F --> G[Log what was learned]
+    A[Classify user job & constraints] --> B[Route to family & knowledge]
+    B --> C[Compare A-grade anchors vs flawed peers]
+    C --> D[Adapt skeleton, never copy surface]
+    D --> E[Build one token set + full state matrix]
+    E --> F[Run Pre-Ship Gate & rubric audit]
+    F --> G[Log adaptation lessons]
     F -. critical failure .-> D
 ```
 
-1. **Classify** what is being built, for whom, under which constraints. No style yet.
-2. **Retrieve by need, not by look.** Match the request against each record's `use_when` and `avoid_when`.
-3. **Compare** candidates by score, `failure_modes` and build effort.
-4. **Adapt.** Keep `must_preserve`, change `free_to_vary`. Never reproduce a source design's surface.
-5. **Build from one token set** so all components feel like one product.
-6. **Self-evaluate** with the rubric, including measured contrast. Fix critical failures.
-7. **Log** real adaptations so the owner can promote lessons into the dataset.
-
-The full protocol is in [`dataset/dataset-guidelines.md`](dataset/dataset-guidelines.md).
+1. **Classify** what is being built, for whom, and under which viewport/brand constraints—before picking any visual style.
+2. **Retrieve by need, not by look.** Open only the matching family in `dataset/families/` and relevant specs in `knowledge/`.
+3. **Compare** Readiness A anchors against flawed peers to lock in `must_preserve` invariants and patch known `failure_modes` upfront.
+4. **Adapt, never copy.** Rebuild `free_to_vary` surfaces from one semantic token set with verified contrast (`dark ink on bright accents`; `white only on deep grounds`; `deep tonal inks on pastels`; `scrims on photos`).
+5. **Wire `system.links` and full state matrices** (active, hover, keyboard focus, collapsed/expanded parity, loading/streaming, empty, error, decline/exit).
+6. **Audit against the Pre-Ship Gate** (`evaluation/concept-rubric.md`, `knowledge/anti-patterns.md`). Fix every `CF1`–`CF4` before shipping.
+7. **Log** real adaptations in `dataset/learning/adaptation-log.jsonl` so verified lessons can be promoted into the dataset.
 
 ---
 
 ## The dataset
 
-46 records, `vixen-ui-001` to `vixen-ui-046`, from four batches of concept designs.
+**113 records** (`vixen-ui-001` to `vixen-ui-113`) across five batches, **0 validation errors**:
 
-| Records | Schema | State |
-|---|---|---|
-| `001` to `009` | v1 | No scores or components. Being upgraded. |
-| `010` to `019` | v2.0 | Scored. Being upgraded. |
-| `020` to `046` | v2.1 | Current standard |
+| Records | Batch | Schema | State |
+|---|---|---|---|
+| `001` to `009` | Batch 01 | v1.0 | Legacy visual analyses (pending original images for pixel measurement) |
+| `010` to `019` | Batch 02 | **v2.1** | Upgraded to full schema v2.1 (components, system, build, related) |
+| `020` to `030` | Batch 03 | **v2.1** | Pixel-measured & scored under rubric v1.1 |
+| `031` to `046` | Batch 04 | **v2.1** | Pixel-measured & scored under rubric v1.1 |
+| `047` to `113` | Batch 05 | **v2.1** | **67 concepts** via automated Pinterest ingestion + pixel-measured box contrast |
 
-Concepts so far cover navigation, profile and talent cards, landing and hero pages, dashboards, onboarding, widgets and product pages.
+Full table and live empirical statistics: [`dataset/records/INDEX.md`](dataset/records/INDEX.md) and [`dataset/dataset-stats.json`](dataset/dataset-stats.json).
 
-### What a record holds
+### Component Families (`dataset/families/`)
 
+| Family | File | Records | Readiness A Benchmarks |
+|---|---|---:|---|
+| SaaS Dashboards & Workspaces | `dashboard-saas.md` | 13 | — (top: `053` at 78, `051` at 74) |
+| Navigation (Sidebars, Rails, Tab Bars) | `navigation.md` | 12 (+1 v1) | `vixen-ui-069` (80) |
+| Pricing & E-commerce | `pricing-ecommerce.md` | 12 | `vixen-ui-087` (81), `089` (84), `093` (84) |
+| Bento Grids & Modular Widgets | `bento-widgets.md` | 12 | `vixen-ui-105` (85), `106` (85), `112` (82) |
+| AI Interfaces & Conversational Workspaces | `ai-interface.md` | 11 | — (top: `080` at 72, `081` at 68) |
+| Onboarding, Auth & Settings | `onboarding-settings.md` | 11 | `vixen-ui-101` (80) |
+| Mobile Fintech & Banking | `mobile-fintech.md` | 10 | `vixen-ui-059` (88) |
+| Profile & Talent Cards | `profile-card.md` | 9 | `vixen-ui-028` (80) |
+| Landing & Hero Pages | `landing-hero.md` | 9 | — (top: `032` at 77, `020` at 75) |
+
+### What a schema v2.1 record holds
+
+```text
+measured          image_dimensions, polarity, quantized palette, pixel-sampled contrast_samples
+observed          visible facts only (layout, hierarchy, typography, iconography, materials, background)
+interpretation    inferences & implementation notes, strictly separated from facts
+concept_work      essence, what_makes_it_work[], gaps_to_make_it_work[]
+components[]      parts, roles, states_shown[], connects_to[]
+system            shared_tokens[] and links[] between components
+build             effort (Low / Medium / High), approach[], risks[]
+pattern           use_when[], avoid_when[], must_preserve[], free_to_vary[], adaptation_examples[], failure_modes[]
+evaluation        rubric v1.1 scores, critical failures (CF1-CF4), cf1_watchlist, 69-pt cap, readiness (A/B/C)
+related[]         cross-record links across families
 ```
-measured          palette, contrast ratios sampled from the image
-observed          visible facts only
-interpretation    inferences, kept apart from facts
-concept_work      what makes it work, what is missing
-components        parts and what each connects to
-system            shared tokens and the links between components
-build             effort (Low / Medium / High) and risks
-pattern           use_when, avoid_when, must_preserve, free_to_vary, failure_modes
-evaluation        rubric scores, critical failures, readiness
-```
-
-### Families
-
-Records of the same component are compared in `dataset/families/`:
-
-- `profile-card.md`
-- `landing-hero.md`
-
-Family pages are drafts until reviewed. Treat their guidance as hypotheses.
 
 ### Integrity rules
 
-- Observed facts stay separate from interpretation. Design intent is never invented.
-- `creator`, `source` and `publication_date` are `null`, and `license` is `"unknown"`, until evidence is supplied. Text visible in an image is not proof of authorship.
-- Third-party content (logos, characters, photos, brands) is listed per record.
-- Accessibility is measured from the image, never estimated. Values within 0.4 of a threshold are flagged `near_threshold`.
-- Source images are **not** stored in this repository.
+- Observed facts stay strictly separate from interpretation. Design intent is never invented.
+- `creator` and `publication_date` remain `null` and `license` remains `"unknown"` until verified with evidence. Pinterest pin URLs are stored in `source`; visible marks are recorded in `attribution_visible_in_image`.
+- Third-party content (logos, characters, photos, brands) is documented per record.
+- Accessibility is **measured from actual pixels**, never estimated. Values within `0.4` of `3.0` or `4.5` are flagged `near_threshold`.
+- Raw concept images are **never** committed to git (`raw-designs/` is gitignored).
+
+---
+
+## Automated Dataset Pipeline
+
+VIXEN ships a complete **Node.js (`sharp`) automation toolchain** in [`tools/`](tools/README.md) (with exact rubric v1.1 mathematical parity to the Python scripts in `tools/*.py`):
+
+```bash
+# 1. Install image measurement dependencies once
+cd tools && npm install
+
+# 2. Download curated Pinterest manifest images into gitignored raw-designs/
+node fetch_manifest.mjs ../raw-designs/pinterest-manifest.json ../raw-designs/batch-06
+
+# 3. Profile palettes, polarity, dimensions & generate visual contact sheets
+node measure.mjs profile ../raw-designs/batch-06/download-report.json \
+  --out ../raw-designs/batch-06/profile.json \
+  --sheets ../raw-designs/batch-06/sheet
+
+# 4. Compile full-res pixel-measured schema v2.1 records from batch spec JSON
+node write_batch.mjs <spec.json> ../dataset/records
+
+# 5. Validate all records & regenerate INDEX.md + empirical stats
+npm run validate
+npm run index
+```
+
+Full step-by-step ingestion protocol: [`workflows/dataset-automation.md`](workflows/dataset-automation.md).
 
 ---
 
 ## Evaluation
 
-Every record is scored with [`evaluation/concept-rubric.md`](evaluation/concept-rubric.md) (v1.1).
-
-| Category | Weight | Basis |
-|---|---|---|
-| Purpose and requirements | 15 | judged |
-| Visual quality and composition | 20 | judged |
-| Discipline-specific correctness | 20 | judged |
-| Usability and functionality | 15 | judged |
-| Consistency and coherence | 10 | judged |
-| Originality and creative direction | 10 | judged |
-| Accessibility and inclusivity | 10 | **measured** |
-
-Readiness: **A** is 80 or more, **B** is 60 to 79, **C** is below 60. Any critical failure caps the total at 69. Scores describe a concept as shown in a static image. Behavior and states that are not shown are not scored.
-
----
-
-## Tools
-
-Used to build the dataset. You do not need them to use it.
-
-Requires Python 3 with `numpy` and `Pillow`:
-
-```
-pip install numpy pillow
-```
-
-| Tool | Purpose |
-|---|---|
-| `tools/contrast.py` | Measure contrast from boxes drawn on an image; draws a verification montage |
-| `tools/evaluate.py` | Build the evaluation block |
-| `tools/gen_example.py` | Template for generating records |
-| `tools/validate_records.py` | Check every record for completeness and consistency |
-
-Details: [`tools/README.md`](tools/README.md).
+Every record is scored with [`evaluation/concept-rubric.md`](evaluation/concept-rubric.md) (v1.1). Readiness **A** is `>= 80` with no critical failure, **B** is `60–79`, **C** is `< 60`. Any critical failure (`CF1`–`CF4`) caps the final total at `69.0`. Pending rubric v1.2 discipline-check proposals are tracked in [`evaluation/PROPOSALS.md`](evaluation/PROPOSALS.md).
 
 ---
 
 ## Repository layout
 
-```
-SKILL.md                     agent skill entry point
-README.md
-CHANGELOG.md                 project changes
+```text
+SKILL.md                     agent skill entry point (routed to core, knowledge & families)
+README.md                    project overview, empirical findings & pipeline guide
+CHANGELOG.md                 project release history
+core/
+  philosophy.md              7 Structural Laws of Peak UI & empirical thesis
+  reasoning.md               need-first classification & skeleton selection
+  adaptation.md              adapt-without-copying rules & token system transform
+knowledge/
+  color-and-contrast.md      4 proven color systems & hard-measured contrast laws
+  composition-and-layout.md  visual gravity, spatial topologies & concentric geometry
+  typography-and-hierarchy.md type scale, numerals & zero-slop copy reconciliation
+  surfaces-and-states.md     elevation ladder, 45° hatching & mandatory state matrix
+  anti-patterns.md           top 12 empirically measured failure modes & fixes
+workflows/
+  design-and-build.md        7-step UI build protocol & Pre-Ship Gate
+  dataset-automation.md      automated Pinterest-to-VIXEN ingestion pipeline
 dataset/
-  dataset-guidelines.md      schema, agent protocol, learning loop
-  records/                   one JSON per concept, plus INDEX.md
-  families/                  comparisons of records of one component
-  learning/                  template for logging real adaptations
+  dataset-guidelines.md      schema v2.1 spec, agent protocol & learning loop
+  dataset-stats.json         machine-generated empirical metrics across all records
+  records/                   113 concept JSONs (vixen-ui-001..113) + auto-built INDEX.md
+  families/                  9 component family syntheses
+  learning/                  adaptation log template (adaptation-log.jsonl)
 evaluation/
-  concept-rubric.md          scoring rules
-  CHANGELOG.md               rubric changes
-  PROPOSALS.md               proposals (see file)
-tools/                       measurement, evaluation, validation
+  concept-rubric.md          rubric v1.1 scoring & measurement specification
+  CHANGELOG.md               rubric version history
+  PROPOSALS.md               pending v1.2 discipline-check proposals
+tools/                       Node.js (sharp) automated pipeline + Python parity scripts
 ```
 
 ---
 
 ## Roadmap
 
-- [x] Repository and identity
+- [x] Repository, rubric v1.1, and schema v2.1
 - [x] Dataset batches 1 to 4 (46 records)
-- [x] First `SKILL.md`
-- [ ] Upgrade records `001` to `019` to schema 2.1
-- [ ] Grow the dataset toward 100+ concepts
-- [ ] Derive `knowledge/` from the dataset (color, typography, composition, spacing, accessibility)
-- [ ] Derive `core/` (philosophy, reasoning, adaptation) and `workflows/`
-- [ ] Rewrite `SKILL.md` from `knowledge/` and `core/`
-- [ ] Test the install and the skill in real agents
-- [ ] First public release
+- [x] Automated Node.js (`sharp`) Pinterest-to-VIXEN measurement, validation & index toolchain
+- [x] Upgrade Batch 02 records (`010` to `019`) to schema v2.1
+- [x] Grow dataset past 100 concepts (**113 total records; 104 pixel-measured at schema v2.1**)
+- [x] Synthesize 9 component families in `dataset/families/`
+- [x] Derive `core/` (philosophy, reasoning, adaptation), `knowledge/` (5 craft specs), and `workflows/`
+- [x] Rewrite `SKILL.md` from `core/`, `knowledge/`, and `dataset/families/`
+- [x] Verify `npx skills add LONERXONE-ops/vixen` install in Antigravity
+- [ ] Review & apply rubric v1.2 proposals (`evaluation/PROPOSALS.md`) across all records
+- [ ] Upgrade legacy Batch 01 (`001`–`009`) once original source images are supplied
+- [ ] Benchmark VIXEN skill on real end-to-end UI builds and log adaptations in `dataset/learning/`
+- [ ] Public v1.0 release
 
 ---
 
 ## Contributing
 
-Concepts are reviewed by a person before entering the dataset. A strong candidate shows an idea beyond a stock pattern, shows more than one state or theme, has a known creator and source, and belongs to a component family. Weaker or flawed concepts are welcome too, because the dataset should also teach what fails. Include the creator and source when you know them.
+New concepts enter through the automated pipeline in `workflows/dataset-automation.md` and are visually audited before merging. Strong candidates show a clear structural idea beyond a stock template, show multiple states or themes, and belong to a component family. Flawed concepts are equally welcome because VIXEN teaches both peak craft and measured failure modes.
 
 ---
 
 ## License
 
-Released under the MIT License (see `LICENSE`). Analyzed concept designs remain the property of their creators and are not redistributed here.
+Released under the MIT License (see [`LICENSE`](LICENSE)). Analyzed concept designs remain the property of their creators and are not redistributed here.

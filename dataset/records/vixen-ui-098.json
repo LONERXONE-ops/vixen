@@ -1,0 +1,376 @@
+{
+  "id": "vixen-ui-098",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Six-panel light settings modal suite: blue-pill sidebar menu with profile, security, notifications, export, sessions, and apps",
+  "category": "form / settings",
+  "source_files": [
+    "batch-05/img-55"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/1136314549761701141/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "UI8 / Brainwave (visible in UI copy and authorized apps list)",
+  "contains_third_party_content": "Portrait avatar photo; Chrome, Safari, Midjourney, OpenAI, Discord, Slack, and Duolingo brand icons.",
+  "measured": {
+    "image_dimensions": "2400x3534",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FDFEFE",
+        "surface/tone (~65.9%, lum 0.987)"
+      ],
+      [
+        "#EBEBEB",
+        "surface/tone (~29.9%, lum 0.831)"
+      ],
+      [
+        "#0085FF",
+        "surface/tone (~1.6%, lum 0.24)"
+      ],
+      [
+        "#161819",
+        "surface/tone (~0.2%, lum 0.009)"
+      ],
+      [
+        "#66696A",
+        "surface/tone (~0.1%, lum 0.14)"
+      ],
+      [
+        "#B4E4CA",
+        "surface/tone (~0.1%, lum 0.695)"
+      ],
+      [
+        "#0085FF",
+        "saturated accent (~1.6%, sat 1)"
+      ],
+      [
+        "#3894EC",
+        "saturated accent (~0.2%, sat 0.76)"
+      ]
+    ],
+    "color_roles": "Pure white rounded modal cards on a soft off-white canvas; electric blue marks the active sidebar pill border, toggles, checked boxes, and primary CTAs, while warm vermilion-red isolates 'Delete account' below a divider.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Panel heading 'Edit profile'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#030506",
+        "ratio": 20.25,
+        "ratio_low": 19.69,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active sidebar item 'Edit profile'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#000001",
+        "ratio": 20.74,
+        "ratio_low": 20.18,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Inactive sidebar item 'Notifications'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#5E6164",
+        "ratio": 6.16,
+        "ratio_low": 5.78,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Destructive item 'Delete account'",
+        "role": "primary",
+        "bg": "#FEFEFD",
+        "fg": "#A64A20",
+        "ratio": 5.75,
+        "ratio_low": 5.45,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Placeholder 'Username or email'",
+        "role": "secondary",
+        "bg": "#F3F5F7",
+        "fg": "#A8AAAC",
+        "ratio": 2.13,
+        "ratio_low": 2.02,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary button 'Save changes'",
+        "role": "primary",
+        "bg": "#0185FF",
+        "fg": "#FFFFFF",
+        "ratio": 3.63,
+        "ratio_low": 3.63,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Six light-mode split-column settings modals arranged in two vertical columns (3 per column) on a pale neutral presentation sheet. Each modal pairs a narrow left menu column (Edit profile, Password, Notifications, Chat export, Sessions, Applications, Team, Appearance — though the Edit profile card omits Appearance — plus a hairline divider and orange-red 'X Delete account') with a right-hand content pane. Active nav item is wrapped in a bright-blue outlined pill. The six panes show: (1) Edit profile: round photo avatar, 'Upload new image' button, format helper text, Name field (placeholder 'Username or email'), filled Location ('Sai Gon, Vietnam'), Bio textarea with '880' counter and 'Short bio' placeholder, full-width blue 'Save changes' CTA; (2) Password: Old/New/Confirm password fields with lock icons and 'Minimum 8 characters' hints, blue 'Change password' CTA; (3) Notifications: master blue toggle next to title, three grouped checkbox sections ('UI8 Platform', 'From team', 'From Brainwave app'); (4) Chat export: 'Select chat list to export' with unlabeled toggle, 4 selectable folder rows ('UI8 Production' and 'Favourite' checked with pale-blue tint; 'Archived' and 'Deleted' unchecked), split blue 'Download conversation | PDF v' CTA; (5) Your sessions: 3 browser/device cards all showing IP '222.225.225.222' and 'Signed in Nov 17, 2023' with outlined 'Revoke' buttons plus blue 'Sign out all devices' CTA; (6) Applications: top-right blue 'Add apps' button and 6 authorized third-party app rows with 'Mar 2023' dates, where only Midjourney displays an outlined 'Deauthorize' button.",
+    "hierarchy": "Bold right-column section title and bright-blue active nav pill orient the user immediately; full-width electric-blue bottom buttons dominate action priority in 4 of the 6 panels.",
+    "typography": "Clean geometric sans-serif with bold headings, medium field labels, and light-grey placeholders/timestamps. Exact typeface unconfirmed.",
+    "iconography": "Compact filled/duotone micro-icons beside every sidebar item and inside input fields; crisp blue checkmarks; recognizable third-party app and browser logos.",
+    "materials": "Flat white rounded modals with soft-grey recessed input fills, clean 1px outlines on active/focused or filled inputs (Location) and secondary buttons.",
+    "background": "Solid soft light grey presentation canvas."
+  },
+  "interpretation": {
+    "aesthetic": "Crisp, high-craft SaaS/AI product settings kit (light-mode counterpart to the dark settings modal in vixen-ui-018) balancing dense account controls with generous whitespace.",
+    "implementation_notes": [
+      "Shared two-column modal shell renders a single canonical nav array so every tab shows the exact same 8 items.",
+      "Replace hover-only 'Deauthorize' visibility on Applications rows with persistent subtle buttons or focus-visible disclosure so touch and keyboard users can revoke apps.",
+      "Add a visible top-right close ('X') button and modal backdrop Escape handling."
+    ],
+    "caveat": "Inference from static image."
+  },
+  "concept_work": {
+    "essence": "A cohesive 6-screen account settings system proving how one blue-pill split shell scales across profile, password, notifications, export, sessions, and OAuth apps.",
+    "what_makes_it_work": [
+      "Consistent two-column shell with a distinctive blue-outlined pill makes active section orientation unmistakable across all 6 screens.",
+      "Separates genuinely destructive 'Delete account' below a hairline divider in warning red with an 'X' icon.",
+      "Demonstrates rich real-world control states: filled vs empty fields, master toggle, grouped checkboxes, multi-select export list, per-device Revoke, and row-level Deauthorize.",
+      "Split 'Download conversation | PDF v' CTA cleanly combines format choice with export execution."
+    ],
+    "gaps_to_make_it_work": [
+      "Name input placeholder reads 'Username or email', contradicting its 'Name' label (same bug observed in vixen-ui-018).",
+      "Left menu on the Edit profile card omits 'Appearance' (7 items vs 8 items on the other 5 modals), breaking navigation consistency.",
+      "Light-grey placeholder ('Username or email') measures 2.02-2.13:1 on #F3F5F7, and the electric-blue 'Save changes' button (#FFFFFF on #0185FF) measures 3.63:1 (same AA gap as vixen-ui-018).",
+      "Copy/data issues: 'Someone invite you to new chat' (grammar), 'JPG or PNG and GIF is allowed', repeated invalid IP '222.225.225.222' on all 3 devices, unlabeled toggle in Chat export, hover-only 'Deauthorize' button in Applications, and no modal close ('X') button."
+    ]
+  },
+  "components": [
+    {
+      "name": "Settings sidebar navigation",
+      "role": "vertical 8-item section menu with blue-outlined active pill and divider-separated 'Delete account' action",
+      "states_shown": [
+        "active (6 distinct sections)",
+        "inactive",
+        "destructive exit"
+      ],
+      "connects_to": [
+        "Profile & password forms",
+        "Notification & export lists",
+        "Sessions & applications lists"
+      ]
+    },
+    {
+      "name": "Profile & password forms",
+      "role": "avatar uploader plus externally labeled inputs with character counter and password length hints",
+      "states_shown": [
+        "empty/placeholder",
+        "filled (Location)"
+      ],
+      "connects_to": [
+        "Primary modal CTA"
+      ]
+    },
+    {
+      "name": "Notification & export lists",
+      "role": "master toggle with grouped checkboxes and multi-select chat-list rows with colored category dots",
+      "states_shown": [
+        "toggle on",
+        "toggle off",
+        "checked",
+        "unchecked",
+        "selected row"
+      ],
+      "connects_to": [
+        "Primary modal CTA"
+      ]
+    },
+    {
+      "name": "Sessions & applications lists",
+      "role": "device session cards with per-item Revoke and OAuth app rows with hover-revealed Deauthorize",
+      "states_shown": [
+        "default row",
+        "hover/action-revealed row (Midjourney)"
+      ],
+      "connects_to": [
+        "Primary modal CTA"
+      ]
+    },
+    {
+      "name": "Primary modal CTA",
+      "role": "full-width blue action button (including split PDF dropdown variant) or top-right 'Add apps' button",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Profile & password forms"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "white modal shell with ~20px outer radius and 2-column split",
+      "electric-blue accent for active nav pill border, toggles, checkboxes, and primary CTAs",
+      "soft cool-grey recessed inputs vs white bordered filled/secondary controls",
+      "vermilion-red reserved strictly for 'Delete account'"
+    ],
+    "links": [
+      "Direct light-mode system counterpart to vixen-ui-018, sharing the same split-column layout, accent-outlined active item, and Edit profile field structure.",
+      "Single electric-blue token unifies navigation focus, selection checkboxes, toggles, and commit actions across all 6 panes."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Single shared ModalShell with canonical sidebar route config and nested right-pane views",
+      "Standardize input, toggle, checkbox, and row-action primitives with keyboard focus rings",
+      "Ensure all row actions (Deauthorize, Revoke) remain visible or keyboard-accessible without hover",
+      "Collapse left sidebar to a list-detail stack or horizontal tabs on mobile screens"
+    ],
+    "risks": [
+      "Low contrast on placeholders, password hints, and timestamps fails WCAG secondary-text readability",
+      "Missing close ('X') button makes modal exit non-obvious",
+      "Hover-only Deauthorize action fails on touchscreens and hinders discoverability"
+    ]
+  },
+  "pattern": {
+    "name": "Multi-section split settings modal system",
+    "use_when": [
+      "Full-featured web apps with 6-8 distinct account, security, notification, and integration settings",
+      "Desktop modals where users frequently jump between related account panels without leaving their workspace"
+    ],
+    "avoid_when": [
+      "Simple 1-2 tab profiles (use vixen-ui-096) or very narrow mobile viewports without a stacked navigation flow"
+    ],
+    "must_preserve": [
+      "Identical sidebar item list across every settings pane",
+      "External field labels matching their placeholders",
+      "Destructive account deletion visually separated from regular navigation",
+      "Visible modal close control and persistent or focus-accessible row actions"
+    ],
+    "free_to_vary": [
+      "light vs dark surface polarity (see vixen-ui-018)",
+      "accent hue",
+      "bottom full-width CTA vs inline auto-save"
+    ],
+    "adaptation_examples": [
+      "Dark mode: invert surfaces and add subtle accent glow on active nav pill as in vixen-ui-018.",
+      "Mobile: turn the left column into a root settings list pushing to full-screen detail views."
+    ],
+    "failure_modes": [
+      "Sidebar nav drift between screens (omitting items on one tab)",
+      "Label/placeholder mismatch ('Name' showing 'Username or email')",
+      "Faint grey helper text and hover-only destructive/revoke buttons"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Comprehensive 6-panel account settings showcase clearly covers profile, password, notifications, export, sessions, and connected apps."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp white surfaces, generous padding, clean typographic hierarchy, and restrained electric-blue accent across all six panels."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "External labels, divider-separated Delete account, and security controls are strong, but the Name/placeholder mismatch, missing Appearance nav item on card 1, unlabeled export toggle, and grammar/IP placeholders hurt correctness."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Demonstrates real interactive states across 6 screens (active nav, filled/empty inputs, toggles, checkboxes, multi-select export, hover Deauthorize), though modal close X and validation states are absent."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Shared tokens and 2-column grid hold across most screens, but card 1 omits 'Appearance' from the menu and primary CTA placement shifts between full-width footer buttons and top-right 'Add apps'."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Clean, thorough light-mode execution of a familiar SaaS settings modal kit."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.63:1; secondary text min 2.02:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 68,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 68,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-018",
+      "relation": "dark-mode counterpart sharing identical Edit profile anatomy and the same Name/placeholder mismatch"
+    },
+    {
+      "id": "vixen-ui-096",
+      "relation": "lighter top-tabbed profile modal alternative for fewer sections"
+    }
+  ],
+  "lessons": [
+    "Generate a multi-panel settings sidebar from one canonical data source so items like 'Appearance' never disappear on one tab.",
+    "Do not hide critical revocation actions like 'Deauthorize' behind hover-only states; keep them visible or clearly discoverable for touch and keyboard users.",
+    "Always pair toggles with an explicit text label and audit placeholder copy against field labels before shipping a UI kit."
+  ],
+  "tags": [
+    "settings",
+    "modal",
+    "profile",
+    "security",
+    "notifications",
+    "sessions",
+    "light",
+    "system"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How do users close the modal without a visible 'X' button?"
+  ]
+}

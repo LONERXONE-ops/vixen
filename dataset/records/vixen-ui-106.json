@@ -1,0 +1,371 @@
+{
+  "id": "vixen-ui-106",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Givingli gifting app bento: 6-color pastel feature grid with breakout UI mockups",
+  "category": "bento grid / landing page section",
+  "source_files": [
+    "batch-05/img-63"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/175358979235951091/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand logo and wordmark 'Givingli' (top-left) and 'Givingli Cash' (Wallet tile)",
+  "contains_third_party_content": "Third-party retail brand gift cards (Bath & Body Works, Dunkin', Starbucks, Amazon, Victoria's Secret, Sephora, Nike, Target, DoorDash, Ulta).",
+  "measured": {
+    "image_dimensions": "1600x1200",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FBFBF6",
+        "surface/tone (~60.6%, lum 0.96)"
+      ],
+      [
+        "#C3B2E8",
+        "surface/tone (~4.6%, lum 0.491)"
+      ],
+      [
+        "#F7A375",
+        "surface/tone (~3.7%, lum 0.474)"
+      ],
+      [
+        "#F582A5",
+        "surface/tone (~3.1%, lum 0.38)"
+      ],
+      [
+        "#B7CDDB",
+        "surface/tone (~2%, lum 0.587)"
+      ],
+      [
+        "#C7D78C",
+        "surface/tone (~1.6%, lum 0.629)"
+      ],
+      [
+        "#F6A375",
+        "saturated accent (~4.8%, sat 0.53)"
+      ],
+      [
+        "#F483A5",
+        "saturated accent (~3.5%, sat 0.46)"
+      ],
+      [
+        "#FCDD70",
+        "saturated accent (~2%, sat 0.56)"
+      ],
+      [
+        "#F66905",
+        "saturated accent (~0.7%, sat 0.98)"
+      ]
+    ],
+    "color_roles": "Warm cream page ground frames six uniquely color-coded pastel bento cards (lavender, coral pink, lime sage, butter yellow, apricot peach, powder blue), each paired with a harmonized deep tonal ink for its serif headline and a single charcoal top-right pill CTA ('Start Gifting').",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Top-right CTA 'Start Gifting'",
+        "role": "primary",
+        "bg": "#333333",
+        "fg": "#FEFEFB",
+        "ratio": 12.51,
+        "ratio_low": 12.28,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Brand wordmark 'Givingli'",
+        "role": "primary",
+        "bg": "#FAF9F5",
+        "fg": "#080704",
+        "ratio": 19.14,
+        "ratio_low": 18.24,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card title 'Customization'",
+        "role": "primary",
+        "bg": "#C5B2E9",
+        "fg": "#3A1653",
+        "ratio": 7.68,
+        "ratio_low": 7.19,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card body 'Schedule all your cards...'",
+        "role": "secondary",
+        "bg": "#F583A7",
+        "fg": "#58052E",
+        "ratio": 5.89,
+        "ratio_low": 5.3,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Wallet balance '$132.00'",
+        "role": "primary",
+        "bg": "#343434",
+        "fg": "#FFFFFF",
+        "ratio": 12.51,
+        "ratio_low": 12.3,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Card title 'Reminders'",
+        "role": "primary",
+        "bg": "#B7CDDC",
+        "fg": "#103148",
+        "ratio": 8.19,
+        "ratio_low": 7.69,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Full-viewport web layout on warm cream ground with a minimal header ('Givingli' mark top-left, dark pill CTA 'Start Gifting' top-right) and a centered 6-card 3x3 asymmetric bento grid occupying ~64% of viewport width: Col 1 rows 1-2 (1x2 tall lavender 'Customization') shows tilted greeting cards and a floating white editor toolbar that breaks past the card's left edge; Col 2-3 row 1 (2x1 coral pink 'Scheduling') shows a tilted card and an iOS date/time wheel picker breaking past the top edge; Col 2 row 2 (1x1 sage green 'Wallet') displays a dark 'Givingli Cash $132.00' card stack; Col 3 row 2 (1x1 yellow 'Inbox') crops a message list; Col 1-2 row 3 (2x1 peach 'Send Gifts') displays angled retail gift cards; Col 3 row 3 (1x1 slate blue 'Reminders') shows a cropped iPhone top bezel with a birthday push notification.",
+    "hierarchy": "Centered pastel mosaic immediately captures focus against expansive cream margins; color-coded cards divide the six features distinctly, while the dark charcoal 'Start Gifting' button holds top-right action priority.",
+    "typography": "Warm editorial serif for card titles ('Customization', 'Scheduling', 'Wallet', 'Inbox', 'Send Gifts', 'Reminders') paired with clean geometric sans-serif for descriptions, header logo, CTA, and embedded mobile UI mockups. Typefaces unconfirmed.",
+    "iconography": "Minimal circular 'G' brand mark; colorful miniature icons inside the floating editor toolbar mockup and chat inbox mockup.",
+    "materials": "Flat pastel card fills, crisp elevated white floating UI overlays with soft drop shadows, dark matte virtual wallet card, glossy gift-card collage.",
+    "background": "Warm off-white cream (#FCFBF7-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Playful, friendly consumer-gifting editorial bento combining warm serif typography with tangible digital-card mockups.",
+    "implementation_notes": [
+      "Uses the same 3x3 asymmetric CSS Grid topology as vixen-ui-105 and vixen-ui-113, but deliberately sets `overflow: visible` on the top two tiles so the floating toolbar and date picker escape card bounds.",
+      "Each pastel card defines a local CSS custom property pair (`--card-bg`, `--card-ink`) so headlines sit in deep tonal contrast rather than harsh pure black."
+    ],
+    "caveat": "Inference from static webpage screenshot; interactive states and mobile responsiveness are not shown."
+  },
+  "concept_work": {
+    "essence": "Pairing distinct pastel surfaces with deeper tonal serif headings and playful edge-breaking UI mockups makes six gifting features feel like physical stationery rather than generic SaaS boxes.",
+    "what_makes_it_work": [
+      "Breakout elements (the floating customization toolbar and tilted date-wheel card) add lively Z-axis depth that breaks bento rigidity.",
+      "Color-matched deep tonal inks (plum on lavender, burgundy on pink, forest on sage, navy on slate blue) keep a six-color palette harmonious instead of chaotic.",
+      "Every tile shows an immediately recognizable UI artifact (picker, wallet card, inbox list, gift cards, push notification) proving the feature without paragraphs of text."
+    ],
+    "gaps_to_make_it_work": [
+      "Card-internal text placement jumps unpredictably: 'Customization' splits heading (top) and body (bottom), 'Inbox' and 'Reminders' place both at top, while 'Scheduling', 'Wallet', and 'Send Gifts' place both at bottom.",
+      "Wide empty cream margins (~18% each side) separate the top-right 'Start Gifting' CTA far from the bento grid, leaving no closing CTA below the features.",
+      "Miniature labels inside the floating editor toolbar and inbox list are illegible at normal viewing scale (acceptable only as decorative previews, not interactive controls)."
+    ]
+  },
+  "components": [
+    {
+      "name": "Minimal top bar",
+      "role": "brand mark and primary conversion CTA ('Start Gifting')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Feature bento grid"
+      ]
+    },
+    {
+      "name": "Breakout customization card",
+      "role": "tall 1x2 showcase with overhanging editor toolbar",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Breakout scheduling card",
+      "role": "wide 2x1 showcase with overhanging date-wheel picker",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Wallet balance card",
+      "role": "1x1 tile previewing digital cash balance ('$132.00')",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Inbox & Reminders cards",
+      "role": "1x1 tiles previewing chat feed and iOS notification",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    },
+    {
+      "name": "Gift-card collage card",
+      "role": "wide 2x1 tile demonstrating brand partner breadth",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "warm cream canvas",
+      "six-hue pastel surface palette with paired deep tonal inks",
+      "editorial serif heading + geometric sans body pairing",
+      "uniform ~24px bento card radius and tight gutter",
+      "dark charcoal pill CTA"
+    ],
+    "links": [
+      "Overhanging mockups on top-left and top-right tiles frame the bento's upper silhouette while bottom tiles stay neatly clipped.",
+      "The single dark pill CTA in the top-right echoes the dark virtual 'Givingli Cash' card and 'Set Date' button inside the mockups."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "3x3 CSS Grid centered inside a max-width container with `overflow: visible` on breakout tiles and `overflow: hidden` on clipped tiles ('Inbox', 'Send Gifts', 'Reminders')",
+      "Per-card CSS variables for background pastel and dark tonal heading ink",
+      "SVG/HTML miniature mockups or high-DPI WebP assets with CSS `transform: rotate()` for tilted cards"
+    ],
+    "risks": [
+      "Left-overhanging toolbar on 'Customization' can cause horizontal scroll overflow on narrow mobile screens if not pulled inward at small breakpoints",
+      "Six distinct pastel hues require careful per-tile contrast verification when body copy stays dark neutral"
+    ]
+  },
+  "pattern": {
+    "name": "Color-coded pastel feature bento with Z-axis breakout mockups",
+    "use_when": [
+      "Consumer lifestyle, gifting, or creative apps where warmth, personality, and diverse visual feature previews drive signups"
+    ],
+    "avoid_when": [
+      "Enterprise or data-heavy tools where six bright background colors would conflict with semantic status hues"
+    ],
+    "must_preserve": [
+      "Tonal ink matching (dark shade of each tile's own hue) on headings",
+      "Consistent pastel saturation/lightness across all six tiles so none overpowers the grid",
+      "At least one restrained neutral anchor (cream ground + charcoal CTA) to stabilize the rainbow palette"
+    ],
+    "free_to_vary": [
+      "serif vs rounded sans display face",
+      "which specific tiles use breakout overflow",
+      "number of gift/UI preview elements"
+    ],
+    "adaptation_examples": [
+      "Personal finance / savings app: pastel tiles for Pots, Round-ups, Split Bills, and Card Controls with overhanging card mockups.",
+      "Event-planning app: stationery-toned bento for Invites, RSVPs, Photo Wall, and Polls."
+    ],
+    "failure_modes": [
+      "Using pure white text on bright pastels (butter yellow, peach, lime), collapsing contrast",
+      "Allowing breakout elements to overlap neighboring cards' readable copy",
+      "Inconsistent heading/body anchors making the eye hunt inside every tile"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 5,
+        "weight": 15,
+        "points": 15,
+        "evidence": [
+          "Givingli's gifting workflow (customize, schedule, wallet, inbox, gift cards, reminders) and 'Start Gifting' action are unmistakable in seconds."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Joyful tonal color pairing, crisp breakout mockups, and well-proportioned 3x3 grid; wide outer cream margins leave excess horizontal void."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong consumer product feature showcase with clear primary CTA, slightly weakened by inconsistent heading-vs-body anchor positions across cards."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear single primary action ('Start Gifting') and immediately comprehensible feature previews; per-card interactive states are not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Radii, gutters, serif/sans pairing, and pastel luminance are tight across all six cards, though internal text alignment shifts between top, bottom, and split."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Stationery-like pastel tonal inks plus overhanging UI widgets give a familiar 3x3 bento genuine brand personality."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 7.19:1; secondary text min 5.3:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 85,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 85,
+    "cap_applied": false,
+    "readiness": "A",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-105",
+      "relation": "identical 6-cell 3x3 asymmetric bento topology"
+    },
+    {
+      "id": "vixen-ui-113",
+      "relation": "identical 6-cell 3x3 asymmetric bento topology"
+    },
+    {
+      "id": "vixen-ui-042",
+      "relation": "breakout visual element escaping card bounds for Z-axis depth"
+    }
+  ],
+  "lessons": [
+    "Multi-color pastel bentos stay cohesive when every tile shares similar pastel lightness and pairs with a deep tonal ink from the same hue.",
+    "Letting 1-2 hero mockups break outside card borders adds playful dimensionality, provided they never intrude on adjacent text or mobile viewports.",
+    "Keep card text anchors predictable (e.g., always top-left or bottom-left) rather than splitting title and body across opposite ends of a tall tile."
+  ],
+  "tags": [
+    "bento",
+    "3x3-grid",
+    "pastel",
+    "consumer-app",
+    "gifting",
+    "breakout-ui",
+    "serif-heading",
+    "landing-section"
+  ],
+  "open_questions": [
+    "Creator confirmation and full landing page context above/below this section?"
+  ]
+}

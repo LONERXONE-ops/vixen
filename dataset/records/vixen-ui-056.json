@@ -1,0 +1,384 @@
+{
+  "id": "vixen-ui-056",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Monochrome frosted-glass productivity dashboard with tilted task card and open action popover (iDraft)",
+  "category": "dashboard / personal & team productivity saas",
+  "source_files": [
+    "batch-05/img-10"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/250372060531496035/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand wordmark 'iDraft' top-left; no designer handle visible.",
+  "contains_third_party_content": "Third-party integration names/icons (Slack, Notion) and monochrome stock user avatar.",
+  "measured": {
+    "image_dimensions": "1400x1050",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FCFCFC",
+        "surface/tone (~25.9%, lum 0.97)"
+      ],
+      [
+        "#D8D8D8",
+        "surface/tone (~47.8%, lum 0.69)"
+      ],
+      [
+        "#262626",
+        "surface/tone (~12.6%, lum 0.019)"
+      ],
+      [
+        "#B8B8B8",
+        "surface/tone (~9.5%, lum 0.481)"
+      ],
+      [
+        "#080808",
+        "surface/tone (~0.8%, lum 0.002)"
+      ],
+      [
+        "#777777",
+        "surface/tone (~0.6%, lum 0.184)"
+      ]
+    ],
+    "color_roles": "Strict zero-color monochrome palette: obsidian black (#18181A) hero/project cards and active pills, crisp pure white containers, translucent silvery frosted-glass panels, and cool mid-grey secondary ink.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Greeting heading 'Hi, Dilan!'",
+        "role": "primary",
+        "bg": "#DADADA",
+        "fg": "#040404",
+        "ratio": 14.67,
+        "ratio_low": 14.15,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active sidebar item 'Dashboard' on black pill",
+        "role": "primary",
+        "bg": "#262626",
+        "fg": "#EFEFEF",
+        "ratio": 13.19,
+        "ratio_low": 11.23,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary CTA '+ Create' on black pill",
+        "role": "primary",
+        "bg": "#262626",
+        "fg": "#F0F0F0",
+        "ratio": 13.31,
+        "ratio_low": 11.07,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dark KPI figure '43' on charcoal card",
+        "role": "primary",
+        "bg": "#262626",
+        "fg": "#FFFFFF",
+        "ratio": 15.14,
+        "ratio_low": 15.14,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dark KPI label 'Tasks done' on charcoal card",
+        "role": "secondary",
+        "bg": "#262627",
+        "fg": "#909093",
+        "ratio": 4.75,
+        "ratio_low": 4.07,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Unchecked goal 'Sports every day' on white",
+        "role": "secondary",
+        "bg": "#FBFBFC",
+        "fg": "#9C9D9F",
+        "ratio": 2.61,
+        "ratio_low": 2.37,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Open context menu item 'Pin Note' on dark popover",
+        "role": "primary",
+        "bg": "#262626",
+        "fg": "#DDDDDD",
+        "ratio": 11.12,
+        "ratio_low": 9.04,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Desktop productivity dashboard floated inside a thin translucent glass border over a silvery silk-wave monochrome background. Floating white left sidebar (~16% width) contains the 'iDraft' double-S logo, five nav links ('Dashboard' active in a black pill, Calendar, My Tasks, Statistics, Documents), 'INTEGRATIONS' (Slack, Notion, dashed '+ Add new plugin'), 'TEAMS' (black-dot SEO, grey-dot Marketing), and bottom 'Settings'. Top header displays 'Hi, Dilan!' on the left and black '+ Create' pill, white circular Search and Bell buttons, and a monochrome avatar on the right. Upper 3-column bento row features: (1) solid charcoal 'Overall Information' card ('43 Tasks done for all time' | '2 projects are stopped', above three pale-grey tiles: '28 Projects', '14 In Progress', '11 Completed'); (2) frosted translucent 'Weekly progress' card (Sport/Study dual spline across M-T-W-T-F-S-S with no Y-axis, Saturday 'S' highlighted in a black circle, black '+24%' peak badge); (3) white 'Month progress' card ('+20% compared to last month*', Sport/Study/Project legend, concentric triple-ring gauge showing '120%', circular black share button + outlined 'Download Report ↓' pill). Middle row pairs a white 'Month goals:' card (1/4 progress ring, pencil edit icon, checked bold 'Read 2 books' + three faint unchecked goals including 'Bend down with a parachute') with 'Task In process (2)' ('Open archive >') showing a playfully 5-degree tilted card ('Buy Susan a gift for Bitherday', Today, dark bell corner), a straight card ('Doctor's appointment on Tuesday', 02.09.2023) with an open dark context menu popover ('Pin Note', 'Edit', 'Delete'), and a dashed '+ Add task' dropzone. Bottom 'Last Projects' row ('Sort by v' + grid/list toggle) displays three solid charcoal cards ('New Schedule' 3/6 In progress, 'Prototype animation' 1/1 Completed, 'Ai Project 2 part' 2/8 In progress), slightly cropped at the bottom edge.",
+    "hierarchy": "Bold black-vs-white figure-ground polarity (charcoal Overall Information and Last Projects cards, black active nav and '+ Create' pill) drives strong visual structure without any chromatic color.",
+    "typography": "Clean geometric sans-serif with crisp weight contrast between black headings/metrics and grey supporting labels; typeface unconfirmed. Notable copy/translation errors: 'Bitherday', 'Bend down with a parachute', 'Task In process', and 'Ai Project 2 part'.",
+    "iconography": "Crisp 1.5px monochrome outline icons throughout, circular progress rings (1/4, 3/6, 1/1, 2/8), dashed add triggers, and clear context-menu glyphs (pin, pencil, trash).",
+    "materials": "Alternating matte obsidian, pure white, and translucent frosted-glass cards inside a thin glassmorphic outer window frame over an abstract satin-silver backdrop.",
+    "background": "Abstract monochrome silver-grey satin/wave backdrop visible through translucent outer frame and Weekly Progress card."
+  },
+  "interpretation": {
+    "aesthetic": "Editorial monochrome minimalism with tactile Swiss-poster contrast and playful physical-paper cues (tilted note card).",
+    "implementation_notes": [
+      "Zero-color system proves all hierarchy via surface luminance, weight, rings, icons, and dashed borders—naturally colorblind-safe.",
+      "Open dark popover ('Pin Note / Edit / Delete') demonstrates realistic menu z-indexing over neighboring cards.",
+      "Tilted card uses a subtle CSS `transform: rotate(4deg)` on hover or pinned/urgent reminder state."
+    ],
+    "caveat": "Inferred from a single static frame; bottom edge of Last Projects cards is slightly cropped, and responsive/empty states are not shown."
+  },
+  "concept_work": {
+    "essence": "A zero-color monochrome dashboard proving that strong luminance contrast, typography, rings, and micro-interaction states can carry full SaaS complexity without chromatic accents.",
+    "what_makes_it_work": [
+      "Rich interactive states are shown in situ: active nav pill, open 'Pin Note / Edit / Delete' popover, active chart weekday 'S' with '+24%' badge, checked vs unchecked goals, dashed '+ Add task' slot, and grid/list toggle.",
+      "Monochrome hierarchy is inherently immune to colorblindness because every state uses shape, inversion, borders, or text.",
+      "Tilted task card injects human warmth into an otherwise crisp geometric layout."
+    ],
+    "gaps_to_make_it_work": [
+      "Fix glaring copy/translation errors ('Buy Susan a gift for Bitherday' -> 'Birthday', 'Bend down with a parachute' -> 'Go skydiving', 'Task In process' -> 'Tasks in progress', 'Ai Project 2 part' -> 'AI Project — Part 2').",
+      "Clarify product scope—personal errands/goals ('Sport', 'Doctor's appointment', 'Read 2 books') conflict with B2B team sidebar items ('Slack', 'Notion', 'TEAMS: SEO / Marketing').",
+      "Darken unchecked checklist items ('Sports every day') on white and muted grey captions ('Tasks done for all time') on charcoal to pass WCAG contrast.",
+      "Add Y-axis units to 'Weekly progress', clarify what each concentric ring in '120% Month progress' measures, and reconcile project counts (14 + 11 + 2 = 27 vs 28 Projects)."
+    ]
+  },
+  "components": [
+    {
+      "name": "Floating white sidebar with Integrations & Teams",
+      "role": "Primary navigation, plugin slots, team filters, and settings",
+      "states_shown": [
+        "active black pill (Dashboard)",
+        "dashed '+ Add new plugin'",
+        "default"
+      ],
+      "connects_to": [
+        "Overall Information card",
+        "Last Projects grid"
+      ]
+    },
+    {
+      "name": "Overall Information dark summary card",
+      "role": "Lifetime task count, stopped projects, and 3 inner white/grey project-status tiles",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Last Projects grid"
+      ]
+    },
+    {
+      "name": "Weekly & Month progress chart pair",
+      "role": "Dual-series weekly spline with peak callout and concentric radial monthly goal ring + report download",
+      "states_shown": [
+        "active day 'S' + '+24%' callout",
+        "120% concentric rings"
+      ],
+      "connects_to": [
+        "Month goals checklist"
+      ]
+    },
+    {
+      "name": "Month goals checklist card",
+      "role": "Personal/monthly goal checklist with 1/4 radial counter and edit trigger",
+      "states_shown": [
+        "checked item",
+        "unchecked items",
+        "1/4 ring"
+      ],
+      "connects_to": [
+        "Month progress card"
+      ]
+    },
+    {
+      "name": "Task In process cards + open context popover",
+      "role": "Active reminder notes with tilted emphasis, open Pin/Edit/Delete menu, and dashed '+ Add task' slot",
+      "states_shown": [
+        "tilted card",
+        "open dark popover menu",
+        "dashed add slot"
+      ],
+      "connects_to": [
+        "Month goals checklist"
+      ]
+    },
+    {
+      "name": "Last Projects dark card strip",
+      "role": "Sortable grid/list of recent projects with fraction rings (3/6, 1/1, 2/8)",
+      "states_shown": [
+        "grid view active",
+        "In progress",
+        "Completed"
+      ],
+      "connects_to": [
+        "Overall Information dark summary card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Strict monochrome polarity (obsidian #18181A, pure white, frosted translucent grey)",
+      "Circular progress fraction rings (1/4, 3/6, 1/1, 2/8, concentric 120%)",
+      "Dashed-border creation slots ('+ Add new plugin', '+ Add task')",
+      "Generous 20-24px card corners"
+    ],
+    "links": [
+      "Dashed-border affordance links sidebar plugin discovery ('+ Add new plugin') with task creation ('+ Add task').",
+      "Dark charcoal surfaces anchor structural aggregates (Overall Information, open menu popover, Last Projects) while white/glass holds active day-to-day lists."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Build as a modular monochrome design system using semantic surface tokens (surface-dark, surface-light, surface-glass) rather than raw hex grays.",
+      "Use SVG stroke-dasharray rings for compact fraction indicators and concentric radial goals.",
+      "Keep unchecked checklist text and dark-card captions at >= 4.5:1 contrast even in a muted monochrome aesthetic."
+    ],
+    "risks": [
+      "Over-muting light-grey inactive/unchecked text on white or dark-grey captions on obsidian quickly drops below WCAG AA.",
+      "Permanently tilting a card can cause text anti-aliasing blur and layout collisions on dense viewports."
+    ]
+  },
+  "pattern": {
+    "name": "Monochrome frosted-glass bento with tactile micro-states",
+    "use_when": [
+      "Personal productivity, note-taking, or minimalist creative tools want calm zero-color elegance with rich inline interactions (popovers, checklists, rings)."
+    ],
+    "avoid_when": [
+      "High-alert monitoring, financial trading, or clinical triage dashboards where semantic red/amber/green status coding speeds critical decisions."
+    ],
+    "must_preserve": [
+      "Clear figure-ground inversion between summary dark cards and actionable light lists.",
+      "Non-color state cues (checkmarks, rings, dashed add slots, inverted pills).",
+      "Minimum 4.5:1 contrast on both dark-surface captions and unchecked checklist labels."
+    ],
+    "free_to_vary": [
+      "Frosted backdrop texture",
+      "Tilted card interaction trigger (hover vs pinned)",
+      "Chart type (spline vs bar)"
+    ],
+    "adaptation_examples": [
+      "Minimalist editorial calendar & writing studio (like Notion/Linear hybrid) with monochrome milestone rings.",
+      "Solo founder weekly focus workspace uniting reading/habit checklists with active client projects."
+    ],
+    "failure_modes": [
+      "Dropping unchecked list items and dark-card subtitles to illegible faint grey.",
+      "Mixing personal errands with enterprise team widgets without a coherent persona.",
+      "Unscaled line charts and unexplained >100% concentric rings."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clear personal/team productivity dashboard layout, though sample content awkwardly mixes personal errands ('Doctor's appointment', 'Sport') with B2B team tools ('Slack', 'SEO / Marketing')."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Striking zero-color editorial balance between obsidian cards, white panels, and frosted glass, enlivened by the tilted task card."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Clean widget framing and state variety, but marred by spelling/translation slips ('Bitherday', 'Bend down with a parachute', 'Task In process'), unscaled weekly chart, and unexplained 120% concentric rings."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Demonstrates rich real-world states: active nav, checked vs unchecked goals, open Pin/Edit/Delete context menu, active weekday '+24%' callout, dashed '+ Add task' slot, and grid/list toggle."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Disciplined monochrome tokens, uniform 1.5px line icons, consistent fraction rings, and coherent dark/light surface inversion."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Distinctive zero-color frosted-glass aesthetic with a playful tilted sticky-note card and crisp concentric progress rings."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 9.04:1; secondary text min 2.37:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 71,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 71,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-054",
+      "relation": "Frosted-glass dashboard shell over atmospheric wallpaper"
+    },
+    {
+      "id": "vixen-ui-053",
+      "relation": "Task & project management bento with radial completion indicator"
+    }
+  ],
+  "lessons": [
+    "A strict monochrome palette forces disciplined non-color affordances—inverted pills, dashed dropzones, fraction rings, and popovers carry state cleanly without color.",
+    "Monochrome designs still fail accessibility when designers fade unchecked text or dark-card captions into low-contrast mid-grey.",
+    "Align sample data to one believable user persona (either personal planner or B2B team workspace) and proofread translated copy."
+  ],
+  "tags": [
+    "dashboard",
+    "saas",
+    "productivity",
+    "monochrome",
+    "frosted-glass",
+    "bento",
+    "radial-rings",
+    "context-menu",
+    "checklist"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What individual metrics do the three concentric rings in 'Month progress (120%)' represent?"
+  ]
+}

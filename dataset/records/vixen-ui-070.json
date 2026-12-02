@@ -1,0 +1,374 @@
+{
+  "id": "vixen-ui-070",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Light-mode hierarchical dashboard sidebar with curved elbow tree connectors, elevated white active pill, and pastel count badges",
+  "category": "navigation / sidebar",
+  "source_files": [
+    "batch-05/img-24"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/333829391150815541/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2048x2560",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F4F4F4",
+        "surface/tone (~81.7%, lum 0.903)"
+      ],
+      [
+        "#DBDBDB",
+        "surface/tone (~14.7%, lum 0.708)"
+      ],
+      [
+        "#767676",
+        "surface/tone (~0.9%, lum 0.181)"
+      ],
+      [
+        "#898989",
+        "surface/tone (~0.8%, lum 0.248)"
+      ],
+      [
+        "#585858",
+        "surface/tone (~0.2%, lum 0.098)"
+      ],
+      [
+        "#A7A7A7",
+        "surface/tone (~0.2%, lum 0.386)"
+      ]
+    ],
+    "color_roles": "Soft neutral off-white sidebar canvas (#F4F4F4) framed on cool light grey; elevated pure-white active card (#FFFFFF) with subtle drop shadow; near-black for expanded parent, active child, and badge digits; mid-grey for inactive links and outline icons; soft pastel peach ('3') and mint green ('8') for semantic count badges; delicate light-grey hairpin tree connector line.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Dashboard inactive nav label",
+        "role": "primary",
+        "bg": "#F2F2F2",
+        "fg": "#5D5D5D",
+        "ratio": 5.9,
+        "ratio_low": 5.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Product expanded parent label",
+        "role": "primary",
+        "bg": "#F2F2F2",
+        "fg": "#000000",
+        "ratio": 18.77,
+        "ratio_low": 18.77,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Overview active sub-item label",
+        "role": "primary",
+        "bg": "#FDFDFD",
+        "fg": "#000000",
+        "ratio": 20.63,
+        "ratio_low": 20.63,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Drafts inactive sub-item label",
+        "role": "primary",
+        "bg": "#F2F2F2",
+        "fg": "#7A7A7A",
+        "ratio": 3.84,
+        "ratio_low": 3.66,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Drafts pastel badge 3",
+        "role": "secondary",
+        "bg": "#FFBC99",
+        "fg": "#000000",
+        "ratio": 12.89,
+        "ratio_low": 12.89,
+        "fg_assumed": "black",
+        "near_threshold": false
+      },
+      {
+        "element": "Customers inactive nav label",
+        "role": "primary",
+        "bg": "#F2F2F2",
+        "fg": "#5D5D5D",
+        "ratio": 5.89,
+        "ratio_low": 5.59,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Dashboard inactive icon",
+        "role": "icon",
+        "bg": "#F2F2F2",
+        "fg": "#5D5D5D",
+        "ratio": 5.87,
+        "ratio_low": 5.67,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Cropped close-up of a rounded light-mode SaaS dashboard pairing a left navigation sidebar with a right-hand 'Product overview' content pane (showing an 'Overview' card with '$ 128k' Earning, green '↑ 36.8% vs last year' pill, and 'Product activity' below, fading smoothly toward the right edge). Sidebar starts with a monochrome metallic four-quadrant rounded-octagonal logo mark, followed by six top-level sections: Dashboard, Product (expanded with upward chevron), Customers (collapsed downward chevron), Shop, Income (collapsed downward chevron), and Promote. Beneath 'Product', a thin light-grey vertical connector line curves smoothly with rounded elbows into five nested children: active 'Overview' (elevated pure-white rounded card with crisp dark text), 'Drafts' (peach badge '3'), 'Released', 'Comments', and 'Scheduled' (mint badge '8').",
+    "hierarchy": "Dual-level location clarity: bold dark parent ('Product') + elevated pure-white active child pill ('Overview') directly echoed by the 'Product overview' page heading on the right. Pastel count badges quietly draw attention to actionable queues ('Drafts 3', 'Scheduled 8').",
+    "typography": "Clean geometric grotesk sans-serif; bold dark for active parent, active child, and dashboard headings; medium neutral grey for inactive routes; crisp semibold dark numerals inside compact rounded-square badges. Typeface unconfirmed.",
+    "iconography": "Fine, uniform rounded-stroke outline icons (4-circle grid, product box/bag, user silhouette, wallet/shop bag, trend chart, scalloped promote seal) paired with minimal upward/downward chevrons on expandable groups. Note that the 'Shop' icon closely resembles the 'Overview' metric wallet icon.",
+    "materials": "Subtle off-white matte sidebar surface paired with an elevated pure-white active pill casting a delicate soft shadow and crisp 1px edge; smooth 3D brushed-metal finish reserved solely for the top-left logo mark.",
+    "background": "Soft uniform light neutral grey backdrop framing the rounded app window."
+  },
+  "interpretation": {
+    "aesthetic": "Tactile, ultra-clean neutral SaaS design (reminiscent of modern creator-commerce dashboards) where elevation, hairline tree geometry, and whisper-soft pastel badges replace loud brand colors.",
+    "implementation_notes": [
+      "Curved elbow tree connectors can be built with CSS ::before/::after border-left + border-bottom + border-bottom-left-radius on each nested <li>, avoiding brittle fixed-height SVGs.",
+      "Elevated active sub-item uses #FFFFFF surface + 1px rgba(0,0,0,0.05) border + subtle layered shadow on top of #F4F4F4 sidebar.",
+      "Inactive grey labels should be checked against #F4F4F4 (mid-grey #727272 hovers near the 4.5:1 AA threshold and may need slight darkening to ~#5E5E5E)."
+    ],
+    "caveat": "Inference from a static cropped showcase; collapsed sidebar behavior, bottom utility links, and keyboard focus styling are not shown."
+  },
+  "concept_work": {
+    "essence": "Make multi-level sidebar navigation instantly readable by pairing a whisper-thin curved elbow tree connector with an elevated white active pill and high-contrast pastel status badges.",
+    "what_makes_it_work": [
+      "Curved elbow tree lines unambiguously tie all five sub-routes back to the expanded 'Product' parent without heavy nested boxes.",
+      "Clear visual grammar distinguishes expandable accordions (chevrons on Product, Customers, Income) from direct leaf routes (Dashboard, Shop, Promote).",
+      "Pastel badges ('3' peach, '8' mint) keep dark numerals ultra-legible while signaling queue status without noisy red alerts.",
+      "Showing the adjacent 'Product overview' heading proves immediate navigation-to-content alignment."
+    ],
+    "gaps_to_make_it_work": [
+      "While top-level inactive labels ('Dashboard', 'Customers' at ~5.5-5.9:1) clear AA, nested sub-item labels ('Drafts', 'Released', 'Comments', 'Scheduled' at ~3.66-3.84:1, #7A7A7A on #F2F2F2) drop below 4.5:1.",
+      "No collapsed rail state, collapse button, search bar, or bottom account/settings zone is shown.",
+      "The 'Shop' sidebar icon and the 'Overview' content metric icon share the same rounded-wallet glyph, slightly blurring icon semantics."
+    ]
+  },
+  "components": [
+    {
+      "name": "Sidebar navigation rail",
+      "role": "Primary vertical hierarchical navigation paired with dashboard canvas",
+      "states_shown": [
+        "expanded"
+      ],
+      "connects_to": [
+        "Accordion parent items",
+        "Curved tree sub-list",
+        "Leaf navigation items",
+        "Dashboard content header"
+      ]
+    },
+    {
+      "name": "Accordion parent items (Product, Customers, Income)",
+      "role": "Expandable section groups with state chevrons",
+      "states_shown": [
+        "expanded + active parent (Product, ^)",
+        "collapsed (Customers, Income, v)"
+      ],
+      "connects_to": [
+        "Curved tree sub-list"
+      ]
+    },
+    {
+      "name": "Curved elbow tree sub-list",
+      "role": "Five nested child routes connected visually to their parent via curved hairline branches",
+      "states_shown": [
+        "active elevated white pill (Overview)",
+        "inactive (4 routes)",
+        "badged (Drafts, Scheduled)"
+      ],
+      "connects_to": [
+        "Accordion parent items",
+        "Pastel count badges"
+      ]
+    },
+    {
+      "name": "Pastel count badges (3, 8)",
+      "role": "Compact semantic queue counters with dark numerals",
+      "states_shown": [
+        "peach warning/draft (3)",
+        "mint scheduled/ready (8)"
+      ],
+      "connects_to": [
+        "Curved tree sub-list"
+      ]
+    },
+    {
+      "name": "Context content panel (Product overview)",
+      "role": "Adjacent KPI summary confirming active navigation location",
+      "states_shown": [
+        "populated (cropped right fade)"
+      ],
+      "connects_to": [
+        "Sidebar navigation rail"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "off-white app canvas (#F4F4F4) vs elevated pure-white active card (#FFFFFF)",
+      "hairline rounded-elbow tree stroke (~1.5px light grey)",
+      "near-black active parent/child ink vs mid-grey inactive ink",
+      "pastel badge surfaces (peach, mint) with high-contrast black numerals",
+      "consistent 1.5px rounded monochrome outline icons"
+    ],
+    "links": [
+      "Parent ('Product') and active child ('Overview') combine to directly mirror the adjacent page heading ('Product overview').",
+      "Elevation depth (shadowed white card on off-white rail) carries the active state without requiring a bright accent fill."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Semantic nested <ul role='tree'> or disclosure button + <ul> with aria-expanded and aria-current='page'",
+      "CSS pseudo-elements with border-left, border-bottom, and border-bottom-left-radius for crisp scalable elbow branches",
+      "Darken inactive label token slightly (~#595959) so all inactive links comfortably exceed 4.5:1 on #F4F4F4"
+    ],
+    "risks": [
+      "Mid-grey inactive labels on light-grey sidebar can dip below 4.5:1 AA contrast",
+      "Curved elbow tree connectors do not translate directly to a collapsed icon-only rail (requires flyout popover menu when collapsed)",
+      "Duplicate rounded-bag icon used for both 'Shop' and 'Overview' metric"
+    ]
+  },
+  "pattern": {
+    "name": "Curved-elbow tree accordion sidebar with elevated white active card",
+    "use_when": [
+      "Light-mode SaaS dashboards with two-level information architecture (3-6 parent sections, 3-6 children each)",
+      "Editorial, commerce, or analytics tools needing calm visual hierarchy with queue counters"
+    ],
+    "avoid_when": [
+      "Flat 4-6 item menus where tree nesting adds unnecessary clicks",
+      "Deep 4+ level file trees where curved elbows consume too much horizontal width"
+    ],
+    "must_preserve": [
+      "Explicit parent-active emphasis alongside the active child highlight",
+      "Clear chevron affordance separating accordion groups from leaf routes",
+      "High-contrast numerals inside pastel count badges"
+    ],
+    "free_to_vary": [
+      "Badge pastel hues",
+      "Tree line curve radius and stroke opacity",
+      "Active child elevation vs soft tinted fill"
+    ],
+    "adaptation_examples": [
+      "Dark mode counterpart: charcoal rail (#161618), elevated slate active pill (#26262A), muted dark-grey tree branch, and dimmed semantic badges.",
+      "Collapsible version: render top-level icons in the rail and open the curved-elbow child list inside an adjacent floating popover on click/hover."
+    ],
+    "failure_modes": [
+      "Mid-grey inactive text dropping below 4.5:1 on light-grey surface",
+      "Broken vertical tree line alignment when sub-items wrap to two lines",
+      "No collapsed-rail strategy for nested children"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear creator/commerce SaaS dashboard hierarchy ('Product' -> 'Overview', 'Drafts', 'Released', 'Scheduled', plus 'Customers', 'Shop', 'Income', 'Promote') validated by the adjacent 'Product overview' content view."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Refined neutral restraint, balanced spacing, crisp curved elbow tree connectors, tactile elevated white active card, and clean pastel count badges; minor deduction for soft right-edge presentation fade and muted inactive ink."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Exemplary two-level hierarchy signaling (active parent + up-chevron + curved tree + elevated active child + matching page header); missing a collapsed rail state or collapse toggle."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear expand/collapse chevrons, actionable queue badges ('3', '8'), and unambiguous active location; lacks collapsed state, hover/focus cues, and utility/account controls."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Tight typographic rhythm, uniform icon stroke weight, and disciplined neutral/pastel palette; minor icon overlap where 'Shop' reuses the same rounded-bag glyph shown in the Overview card."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Thoughtful pairing of curved-elbow hairline tree connectors with a pure-white floating active card and black-on-pastel count badges elevates standard SaaS accordion navigation."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.66:1; secondary text min 12.89:1; icon min 5.67:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 76,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 76,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-067",
+      "relation": "sibling light-mode commerce sidebar using a flat dark active pill instead of nested tree accordions"
+    },
+    {
+      "id": "vixen-ui-073",
+      "relation": "sibling SaaS sidebar kit featuring a dark-mode vertical tree accordion variant (Settings -> Payments)"
+    }
+  ],
+  "lessons": [
+    "Curved elbow tree connectors make parent-child sidebar relationships effortless to scan while keeping the left rail light and airy.",
+    "Black numerals on soft pastel badges deliver both color-coded queue semantics and strong readability without screaming red alert dots."
+  ],
+  "tags": [
+    "sidebar",
+    "tree-nav",
+    "accordion",
+    "light-mode",
+    "elevated-pill",
+    "badges",
+    "saas",
+    "dashboard"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How does the nested tree behave when the sidebar collapses on tablet or narrow desktop widths?"
+  ]
+}

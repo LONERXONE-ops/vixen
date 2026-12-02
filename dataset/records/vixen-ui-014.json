@@ -80,7 +80,7 @@
     "Creator and source?"
   ],
   "id": "vixen-ui-014",
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "type": "concept",
   "discipline": "ui-design",
   "creator": null,
@@ -191,7 +191,7 @@
       "purpose": {
         "score": 4,
         "weight": 15,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "Information fits a creator profile and the main action is obvious."
         ],
@@ -200,7 +200,7 @@
       "visual": {
         "score": 4,
         "weight": 20,
-        "points": 16.0,
+        "points": 16,
         "evidence": [
           "Balanced composition; the overlap and aura give depth with restraint."
         ],
@@ -209,7 +209,7 @@
       "discipline": {
         "score": 4,
         "weight": 20,
-        "points": 16.0,
+        "points": 16,
         "evidence": [
           "Profile hierarchy (avatar, name, tags, bio, primary and secondary actions) follows conventions."
         ],
@@ -218,7 +218,7 @@
       "usability": {
         "score": 4,
         "weight": 15,
-        "points": 12.0,
+        "points": 12,
         "evidence": [
           "Primary action is unmistakable; follow state, hover and message/notification meaning are not shown."
         ],
@@ -227,7 +227,7 @@
       "consistency": {
         "score": 4,
         "weight": 10,
-        "points": 8.0,
+        "points": 8,
         "evidence": [
           "Shared radii, outline icon weight and pill shapes throughout."
         ],
@@ -236,7 +236,7 @@
       "originality": {
         "score": 3,
         "weight": 10,
-        "points": 6.0,
+        "points": 6,
         "evidence": [
           "Gradient-header profile cards are common; execution is refined rather than novel."
         ],
@@ -245,20 +245,115 @@
       "accessibility": {
         "score": 4,
         "weight": 10,
-        "points": 8.0,
+        "points": 8,
         "evidence": [
           "Scored on conservative values: primary text min 20.43:1; secondary text min 4.28:1; icon min 11.5:1; non-color state cue: True. Using best-estimate values the score would be 5; the measurement is within error of a threshold."
         ],
         "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
       }
     },
-    "raw_total": 78.0,
+    "raw_total": 78,
     "critical_failures": [],
     "cf1_watchlist": [],
-    "final_total": 78.0,
+    "final_total": 78,
     "cap_applied": false,
     "readiness": "B",
     "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
     "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
-  }
+  },
+  "components": [
+    {
+      "name": "Gradient aura header",
+      "role": "expressive personality backdrop without photography",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Overlapping white content panel",
+        "Avatar"
+      ]
+    },
+    {
+      "name": "Overlapping white content panel",
+      "role": "high-contrast surface for identity, bio, and actions",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Gradient aura header",
+        "Avatar",
+        "Action row"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "role": "creator portrait breaking the panel top-left edge",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Gradient aura header",
+        "Overlapping white content panel"
+      ]
+    },
+    {
+      "name": "Role tags (Writer, Golden User)",
+      "role": "low-saturation tinted pills with dark text",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Overlapping white content panel"
+      ]
+    },
+    {
+      "name": "Action row (Follow pill + message/bell icon buttons)",
+      "role": "one dominant black CTA plus two quiet outline icon buttons",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Overlapping white content panel"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "large rounded-square card and inner panel radii",
+      "single near-black fill for primary action",
+      "low-saturation tinted pills with dark ink",
+      "thin circular outline icons"
+    ],
+    "links": [
+      "White inner panel isolates all text from the colorful gradient aura, keeping contrast stable.",
+      "Avatar bridges the aura header and white body panel visually."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Layered radial gradients for aura header",
+      "Negative margin + white border ring for overlapping avatar",
+      "Flex action row with pill primary CTA"
+    ],
+    "risks": [
+      "Grey bio text straddles 4.5:1 threshold (~4.3-5.0:1)",
+      "Message and bell icon buttons lack labels/tooltips",
+      "Dynamic aura colors could clash with arbitrary avatars"
+    ]
+  },
+  "related": [
+    {
+      "id": "vixen-ui-015",
+      "relation": "profile card family"
+    },
+    {
+      "id": "vixen-ui-022",
+      "relation": "profile card family"
+    },
+    {
+      "id": "vixen-ui-028",
+      "relation": "profile card family"
+    }
+  ]
 }

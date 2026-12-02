@@ -1,0 +1,367 @@
+{
+  "id": "vixen-ui-085",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "A/B pricing card header comparison: flat grey inset vs. coral-violet mesh gradient",
+  "category": "web UI / pricing card comparison",
+  "source_files": [
+    "batch-05/img-41"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/245798092160082136/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1199x896",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#E8E8E8",
+        "surface/tone (~67.6%, lum 0.808)"
+      ],
+      [
+        "#FEFEFE",
+        "surface/tone (~23%, lum 0.993)"
+      ],
+      [
+        "#272527",
+        "surface/tone (~4.1%, lum 0.019)"
+      ],
+      [
+        "#F9C8C8",
+        "surface/tone (~0.9%, lum 0.657)"
+      ],
+      [
+        "#FB9797",
+        "surface/tone (~0.8%, lum 0.449)"
+      ],
+      [
+        "#575657",
+        "surface/tone (~0.2%, lum 0.094)"
+      ],
+      [
+        "#FB9796",
+        "saturated accent (~0.7%, sat 0.4)"
+      ],
+      [
+        "#D593EB",
+        "saturated accent (~0.2%, sat 0.37)"
+      ]
+    ],
+    "color_roles": "Light neutral grey outer canvas with white cards; Card A uses a flat pale grey header inset while Card B swaps in a soft coral-pink-to-violet mesh gradient; dark charcoal pill CTAs anchor both cards.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Tier title 'Legendary' (Card A)",
+        "role": "primary",
+        "bg": "#EBEBEB",
+        "fg": "#030303",
+        "ratio": 17.26,
+        "ratio_low": 16.47,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Price '$399' (Card B on mesh gradient)",
+        "role": "primary",
+        "bg": "#F9E1DF",
+        "fg": "#0B0303",
+        "ratio": 16.36,
+        "ratio_low": 15.96,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "CTA 'Start Free' (Card A dark pill)",
+        "role": "primary",
+        "bg": "#272528",
+        "fg": "#F7F7F9",
+        "ratio": 14.24,
+        "ratio_low": 9.12,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Description 'Best for large multiple teams...' (Card B)",
+        "role": "secondary",
+        "bg": "#F9E1DF",
+        "fg": "#2B1A19",
+        "ratio": 13.3,
+        "ratio_low": 11.77,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Feature item 'Unlimited users' (Card A)",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#232225",
+        "ratio": 15.6,
+        "ratio_low": 13.96,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Checkmark icon (Card A first item)",
+        "role": "icon",
+        "bg": "#FDFDFD",
+        "fg": "#454545",
+        "ratio": 9.46,
+        "ratio_low": 8.16,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two identical vertical pricing cards placed side by side on a pale neutral grey canvas, labeled 'A' (left) and 'B' (right) in large muted sans-serif letters above each card. Each card is a rounded white rectangle divided into an inset tinted header box and a lower white checklist area. Both cards display tier title 'Legendary', large bold '$399' paired with smaller '.99/monthly', description 'Best for large multiple teams that need mazimum capabilities.', full-width dark pill button 'Start Free', and five checklist rows with outlined circle-check icons: 'Unlimited users', 'Unlimited gros Objects', '10TB Storage', '2TB VIdeo / Audio Traffic', and 'AI - TBD'. Card A fills the inset header with flat light grey; Card B fills it with a soft pink, coral, and lavender-violet mesh gradient concentrated toward the top-right and bottom-right edges.",
+    "hierarchy": "A/B labels frame the comparison, followed by '$399', the dark 'Start Free' pill CTA, the tier title and description, and the five-item feature checklist.",
+    "typography": "Clean geometric sans-serif with heavy display weight for '$399', regular weight for tier title, description, and checklist items, and small baseline-aligned '.99/monthly' suffix. Multiple copy typos appear verbatim ('mazimum', 'gros Objects', 'VIdeo', 'AI - TBD'). Typeface unconfirmed.",
+    "iconography": "Thin-stroke circular outline checkmarks left-aligned with each feature bullet.",
+    "materials": "Soft white elevated card shells with subtle drop shadows; flat neutral matte inset on Card A vs. diffused pastel mesh-gradient inset on Card B; dark matte pill buttons.",
+    "background": "Flat pale cool-neutral grey."
+  },
+  "interpretation": {
+    "aesthetic": "Minimalist modern SaaS component study testing whether a soft warm mesh gradient elevates perceived value on a high-ticket tier without sacrificing readability.",
+    "implementation_notes": [
+      "Inset header container uses nested border-radius (inner radius slightly tighter than outer card radius) to preserve concentric corners.",
+      "Card B mesh gradient can be built with layered CSS radial-gradients masked to the inset container while keeping left-aligned dark text over the lightest tint area."
+    ],
+    "caveat": "Inference from static comparison image; actual conversion preference and interactive hover/billing states are not shown."
+  },
+  "concept_work": {
+    "essence": "Controlled single-variable visual A/B test isolating an inset header gradient fill on an enterprise-priced SaaS card.",
+    "what_makes_it_work": [
+      "Exact structural parity between A and B makes the visual delta immediately evaluable.",
+      "Inset header container cleanly separates commercial terms (tier, price, CTA) from functional deliverables (feature list).",
+      "Card B pushes the strongest coral-violet saturation to the right edge so left-aligned dark text stays over a bright pale wash."
+    ],
+    "gaps_to_make_it_work": [
+      "Four visible copy defects undermine credibility: 'mazimum' (maximum), 'Unlimited gros Objects', '2TB VIdeo', and placeholder 'AI - TBD'.",
+      "'$399.99/monthly' paired with 'Start Free' omits trial duration or credit-card terms, creating friction for a high-ticket plan.",
+      "Shown in isolation without sibling tiers or a billing toggle, so relative tier anchoring cannot be evaluated."
+    ]
+  },
+  "components": [
+    {
+      "name": "A/B comparison labels",
+      "role": "variant identifiers",
+      "states_shown": [
+        "A",
+        "B"
+      ],
+      "connects_to": [
+        "Pricing card shell"
+      ]
+    },
+    {
+      "name": "Inset pricing header",
+      "role": "commercial summary container",
+      "states_shown": [
+        "flat grey (A)",
+        "mesh gradient (B)"
+      ],
+      "connects_to": [
+        "Price readout",
+        "Primary CTA pill"
+      ]
+    },
+    {
+      "name": "Price readout",
+      "role": "cost anchor",
+      "states_shown": [
+        "monthly ($399.99/monthly)"
+      ],
+      "connects_to": [
+        "Inset pricing header"
+      ]
+    },
+    {
+      "name": "Primary CTA pill",
+      "role": "conversion action",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Inset pricing header"
+      ]
+    },
+    {
+      "name": "Feature checklist",
+      "role": "included capabilities",
+      "states_shown": [
+        "5 included items"
+      ],
+      "connects_to": [
+        "Pricing card shell"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "concentric outer/inner card border radii",
+      "high-contrast dark pill CTA",
+      "two-zone card split (tinted top header + white checklist)",
+      "outlined circle-check list markers"
+    ],
+    "links": [
+      "Tinted inset header groups price, positioning, and CTA into one scannable decision block.",
+      "Gradient weight on Card B mirrors the tier's 'Legendary' positioning without altering text contrast tokens."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Card grid with inner padded header container using concentric border-radius tokens.",
+      "Layered radial-gradient CSS background token for the featured Card B variant.",
+      "Baseline-aligned flex row pairing large integer price with fractional cents and cadence suffix."
+    ],
+    "risks": [
+      "Mesh gradients can degrade text contrast if text wraps into saturated coral/violet zones on narrow viewports.",
+      "Unproofed placeholder copy ('gros Objects', 'AI - TBD') damages trust in high-ACV pricing."
+    ]
+  },
+  "pattern": {
+    "name": "Inset-header pricing card (A/B surface test)",
+    "use_when": [
+      "Separating the commercial summary (price + CTA) from a longer feature list inside a single pricing card",
+      "Highlighting a flagship tier with a localized header gradient while keeping the checklist neutral and scannable"
+    ],
+    "avoid_when": [
+      "Feature lists require side-by-side matrix alignment across many rows",
+      "Gradient saturation bleeds behind small secondary copy without contrast guardrails"
+    ],
+    "must_preserve": [
+      "Concentric outer-to-inner corner radii",
+      "Light low-saturation zone behind left-aligned dark text on gradient headers",
+      "Clear separation between commercial header and deliverable list"
+    ],
+    "free_to_vary": [
+      "Gradient hue palette",
+      "CTA shape and polarity",
+      "Number of checklist items"
+    ],
+    "adaptation_examples": [
+      "Applying the flat grey inset (A) to standard tiers and the mesh gradient inset (B) to the featured/recommended tier in a 3-column grid.",
+      "Swapping the top gradient hue per product suite in a multi-product SaaS catalog."
+    ],
+    "failure_modes": [
+      "Shipping unedited placeholder/typo copy in pricing cards",
+      "Using 'Start Free' on a $399/mo plan without stating trial length",
+      "Letting dark gradient stops collide with body text on mobile wrapping"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly structured A/B visual comparison testing a neutral vs. mesh-gradient header inset on a high-tier pricing card."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean concentric card geometry, strong price hierarchy, and a restrained pastel gradient on Card B that keeps left-aligned text legible."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Follows controlled A/B comparison framing with one changed variable, but fails pricing-card copy hygiene ('mazimum', 'gros Objects', 'VIdeo', 'AI - TBD') and pairs '$399.99/monthly' with an unexplained 'Start Free' CTA."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Commercial header and feature scan order are immediately clear, though no billing toggle, trial details, or interactive button states are shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Cards A and B match identically in spacing, radii, typography, and icon stroke weight so only the header surface varies."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Familiar inset-header SaaS pricing card with a clean, restrained mesh-gradient variation."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 5,
+        "weight": 10,
+        "points": 10,
+        "evidence": [
+          "Scored on conservative values: primary text min 9.12:1; secondary text min 11.77:1; icon min 8.16:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 69,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 69,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-088",
+      "relation": "inset tinted price header box on white cards"
+    },
+    {
+      "id": "vixen-ui-087",
+      "relation": "pastel iridescent accent surface in pricing UI"
+    },
+    {
+      "id": "vixen-ui-094",
+      "relation": "high-contrast monochrome card structure"
+    }
+  ],
+  "lessons": [
+    "Concentrate mesh-gradient saturation along the right/outer edges of an inset header so left-aligned dark text stays readable.",
+    "Always audit pricing copy and trial framing before visual sign-off: typos like 'gros Objects' and 'AI - TBD' erode trust faster than visual polish builds it."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "comparison",
+    "ab-test",
+    "cards",
+    "mesh-gradient",
+    "saas",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Would Card B's gradient serve as the highlighted tier alongside Card A's neutral styling for standard tiers?"
+  ]
+}

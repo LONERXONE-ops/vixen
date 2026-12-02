@@ -1,0 +1,406 @@
+{
+  "id": "vixen-ui-066",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Finora emerald finance suite: 8-screen onboarding, banking, budget, goals & investing flow",
+  "category": "mobile fintech / personal finance suite",
+  "source_files": [
+    "batch-05/img-20"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/221380137940940258/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "App logo 'Finora' with green leaf mark on Onboarding screen; no creator handle visible.",
+  "contains_third_party_content": "Visa logo; Starbucks, Uber, Walmart, and Netflix merchant icons; balcony sunset illustration, mountain landscape photo, and user portrait photo.",
+  "measured": {
+    "image_dimensions": "1254x1254",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FBFDFD",
+        "surface/tone (~59.3%, lum 0.977)"
+      ],
+      [
+        "#CAEAF8",
+        "surface/tone (~7.2%, lum 0.782)"
+      ],
+      [
+        "#A9D8D8",
+        "surface/tone (~4.9%, lum 0.625)"
+      ],
+      [
+        "#025845",
+        "surface/tone (~2%, lum 0.074)"
+      ],
+      [
+        "#C6EBD8",
+        "surface/tone (~0.8%, lum 0.765)"
+      ],
+      [
+        "#A7D7F6",
+        "surface/tone (~0.8%, lum 0.636)"
+      ],
+      [
+        "#056D4F",
+        "saturated accent (~3.6%, sat 0.96)"
+      ],
+      [
+        "#95CBEE",
+        "saturated accent (~0.9%, sat 0.37)"
+      ],
+      [
+        "#04493B",
+        "saturated accent (~0.7%, sat 0.95)"
+      ],
+      [
+        "#058D6C",
+        "saturated accent (~0.6%, sat 0.96)"
+      ]
+    ],
+    "color_roles": "Crisp white screens unified by deep emerald green for hero cards, primary CTAs, and active tab/filter states, paired with pale mint-green secondary tiles/tips and categorical hues (orange, blue, amber, rose, violet) strictly for spending charts and merchant icons.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Onboarding headline 'Take Control of Your Finances'",
+        "role": "primary",
+        "bg": "#D9F1FC",
+        "fg": "#00031A",
+        "ratio": 17.48,
+        "ratio_low": 17.02,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Onboarding CTA 'Get Started →' (white on emerald)",
+        "role": "primary",
+        "bg": "#028B61",
+        "fg": "#FFFFFF",
+        "ratio": 4.33,
+        "ratio_low": 4.33,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "Home balance '$2,580.75' on dark emerald card",
+        "role": "primary",
+        "bg": "#03453B",
+        "fg": "#FFFFFF",
+        "ratio": 10.89,
+        "ratio_low": 10.89,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Analytics total spending '$1,240.60'",
+        "role": "primary",
+        "bg": "#FBFCFC",
+        "fg": "#00051D",
+        "ratio": 19.6,
+        "ratio_low": 18.99,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Transactions subtitle 'Food & Dining'",
+        "role": "secondary",
+        "bg": "#FCFDFD",
+        "fg": "#8190A9",
+        "ratio": 3.18,
+        "ratio_low": 2.8,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Budget spent caption '$759.40 spent' on emerald card",
+        "role": "secondary",
+        "bg": "#025546",
+        "fg": "#FFFFFF",
+        "ratio": 8.76,
+        "ratio_low": 8.76,
+        "fg_assumed": "white",
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Soft mint-to-sky pastel showcase canvas displaying an 8-screen (4x2) complete consumer finance app. Row 1: (1) Onboarding—'Finora' leaf logo, 'Take Control of Your Finances', subtitle, illustrated balcony sunset scene, emerald 'Get Started →' pill CTA, 'Already have an account? Sign In'; (2) Home—'Good Morning, Ayesha Khan 👋', avatar, dark emerald Visa card ('Total Balance $2,580.75' with eye privacy toggle, '+ $320.50 (12.4%) this month', '•••• 4567 VISA'), 4 mint square actions ('Send', 'Receive', 'Bills', 'More'), 'Recent Transactions' (4 rows), 5-tab labeled bottom bar ('Home' active, 'Analytics', 'Budget', 'Goals', 'Profile'); (3) Spending Analytics—'Week | Month | Year' toggle ('Month' active), 'Total Spending $1,240.60', '↓ 8.2% vs. last month', 6-month green bar chart (Jan-Jun, '$1,240.60' badge over Jun), 'Top Spending Categories' (5 categories with exact dollar and % shares); (4) Transactions—search + menu, 'All | Income | Expenses' filter pills ('All' active), date-grouped ledger ('Today', 'Yesterday', 'Apr 28, 2025') with merchant logos and timestamps. Row 2: (5) Budget—emerald 'Monthly Budget $2,000.00' card ('Edit' pill, progress bar '$759.40 spent' / '$1,240.60 remaining'), multi-color 'Spending Breakdown' donut ('$759.40 spent', 6 categories totaling 100%), mint 'Money Tip' card, 5-tab bar ('Budget' active); (6) Financial Goals—mountain hero banner 'Build Your Future', 'My Goals | Suggested' tabs, 4 goal progress cards (Emergency Fund 40%, Dream Vacation 34%, New Laptop 40%, House Down Payment 25%), 5-tab bar ('Goals' active); (7) Investments—'Total Investment Value $4,320.75', '↓ $420.30 (10.8%) this month', green area chart with '1M | 3M | 6M | 1Y | ALL' pills ('1M' active), 'Your Portfolio' (Stock Market $2,450.60, Mutual Funds $1,230.45, Crypto $639.70—exact sum $4,320.75), emerald 'Explore Investment Options →' CTA; (8) Profile—portrait 'Ayesha Khan / ayesha.khan@gmail.com', emerald 'Your Financial Health' card ('Excellent ↗', '92%' progress ring), 6 settings rows, soft-mint 'Log Out →' pill, 5-tab bar ('Profile' active).",
+    "hierarchy": "Each screen leads with a single high-contrast anchor—emerald balance/budget/health card, total figure, or hero banner—followed by segmented controls, visual breakdowns, and scannable lists.",
+    "typography": "Clean modern sans-serif with strong bold numeric hierarchy; very tiny secondary captions under Analytics categories and Investments holdings show slight rendering garbling. Typeface unconfirmed.",
+    "iconography": "Consistent outline icons across the 5-tab bottom bar and settings list, colored rounded-square badges for spending categories, and familiar merchant logos.",
+    "materials": "Crisp white cards with soft drop shadows, rich emerald gradient hero cards, soft mint callout panels, and photographic/illustrated motivational headers.",
+    "background": "Soft mint-blue diagonal pastel gradient presentation backdrop."
+  },
+  "interpretation": {
+    "aesthetic": "Approachable, wellness-oriented modern consumer banking (Mint/Monzo-adjacent) using calming emerald green and clear progressive gamification (Financial Health 92%, goal progress bars).",
+    "implementation_notes": [
+      "Five-tab bottom navigation anchors core views (Home, Analytics, Budget, Goals, Profile), while pushed detail views (Transactions, Investments) use back-arrow headers.",
+      "Category color tokens are reused across Spending Analytics icons and the Budget donut legend for immediate cross-screen recognition."
+    ],
+    "caveat": "Inference."
+  },
+  "concept_work": {
+    "essence": "A well-structured 8-screen personal finance wellness suite unifying everyday banking, budgeting, goal tracking, and investing under one calm emerald design system.",
+    "what_makes_it_work": [
+      "Strong internal arithmetic across key screens: all 4 Financial Goals percentages are exact, Portfolio holdings sum precisely to '$4,320.75', Budget spent + remaining equals '$2,000.00', and Analytics category shares match '$1,240.60'.",
+      "Thoughtful consumer banking touches: balance-hiding eye icon, date-grouped transactions, motivational 'Money Tip' card, and '92% Financial Health' score ring.",
+      "Labeled 5-tab navigation with clear active green fills and segmented filters keeps multi-module IA intuitive."
+    ],
+    "gaps_to_make_it_work": [
+      "Investments displays a green downward arrow ('↓ $420.30 (10.8%) this month') despite an ascending chart and positive holdings ('+12.4%', '+8.7%', '+15.3%')—contradictory trend cue.",
+      "Cross-screen spending discrepancy: Spending Analytics reports '$1,240.60' as Total Spending, whereas Budget reports '$759.40 spent' and '$1,240.60 remaining'.",
+      "Spending Analytics omits the 5-tab bottom bar even though 'Analytics' is the 2nd item in that bar on Home, Budget, Goals, and Profile.",
+      "Micro-text sub-labels under Spending Analytics categories and Investments holdings appear garbled/blurred (AI-upscale artifacting).",
+      "White CTA text on mid-emerald ('Get Started →', #028B61) measures ~4.33:1—just 0.17 shy of the 4.5:1 WCAG AA threshold—and secondary grey subtitles ('Food & Dining') measure ~2.80-3.18:1."
+    ]
+  },
+  "components": [
+    {
+      "name": "Onboarding welcome screen",
+      "role": "value proposition, Get Started CTA, and Sign In link",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Home screen"
+      ]
+    },
+    {
+      "name": "Emerald balance card with privacy toggle",
+      "role": "shows balance, monthly gain, masked Visa PAN, and hide-balance eye toggle",
+      "states_shown": [
+        "balance visible"
+      ],
+      "connects_to": [
+        "Quick actions",
+        "Transactions"
+      ]
+    },
+    {
+      "name": "Segmented bar & donut analytics",
+      "role": "breaks down spending over time and across categories",
+      "states_shown": [
+        "Month active",
+        "Jun callout",
+        "100% donut legend"
+      ],
+      "connects_to": [
+        "Budget",
+        "Transactions"
+      ]
+    },
+    {
+      "name": "Date-grouped filterable transaction list",
+      "role": "filters All/Income/Expenses by day with merchant icons",
+      "states_shown": [
+        "All active"
+      ],
+      "connects_to": [
+        "Home Recent Transactions"
+      ]
+    },
+    {
+      "name": "Financial goals progress cards",
+      "role": "tracks target savings with horizontal bars and exact %",
+      "states_shown": [
+        "My Goals active",
+        "4 progress states (25%-40%)"
+      ],
+      "connects_to": [
+        "Add goal (+) trigger"
+      ]
+    },
+    {
+      "name": "Financial health score card",
+      "role": "summarizes overall wellness via 92% ring gauge",
+      "states_shown": [
+        "Excellent 92%"
+      ],
+      "connects_to": [
+        "Profile settings list"
+      ]
+    },
+    {
+      "name": "5-tab labeled bottom navigation",
+      "role": "switches across Home, Analytics, Budget, Goals, Profile",
+      "states_shown": [
+        "Home active",
+        "Budget active",
+        "Goals active",
+        "Profile active"
+      ],
+      "connects_to": [
+        "Home",
+        "Budget",
+        "Goals",
+        "Profile"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "deep emerald primary surface/CTA",
+      "pale mint secondary tint",
+      "consistent 5-category chart palette",
+      "pill-shaped segmented controls",
+      "labeled 5-tab bottom bar"
+    ],
+    "links": [
+      "The same 5 category colors (Food orange, Transport blue, Shopping amber, Health rose, Entertainment violet) carry from Spending Analytics into Budget's donut breakdown.",
+      "Emerald hero cards unify Balance (Home), Monthly Budget (Budget), and Financial Health (Profile)."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Shared bottom-tab shell keeping Analytics inside the 5-tab scaffold instead of pushing it as a back-arrow detail view",
+      "Single canonical spending ledger feeding both Spending Analytics and Budget so spent/remaining totals stay reconciled",
+      "Strict directional-arrow helper binding '+'/'↑' to positive deltas and '-'/'↓' to negative deltas"
+    ],
+    "risks": [
+      "Inverted trend arrow ('↓' in green on positive investment gain) misleads users at a glance",
+      "Reconciling different spent figures ('$1,240.60' vs '$759.40') between Analytics and Budget is essential before engineering handoff",
+      "Garbled micro-labels must be replaced with clean real copy (e.g., transaction counts or asset share %)"
+    ]
+  },
+  "pattern": {
+    "name": "Emerald financial-wellness multi-module suite",
+    "use_when": [
+      "Building an all-in-one consumer personal finance app combining everyday accounts, budgeting, goal savings, and beginner investing"
+    ],
+    "avoid_when": [
+      "Users want a single-purpose utility (e.g., pure P2P payments or active options trading)"
+    ],
+    "must_preserve": [
+      "Consistent category color mapping between Spending Analytics and Budget breakdowns",
+      "Labeled 5-tab navigation across all five top-level tabs",
+      "Privacy eye toggle on balance card and exact percentage math on goals/budgets"
+    ],
+    "free_to_vary": [
+      "Primary wellness hue (emerald, teal, deep blue)",
+      "Motivational header artwork on Onboarding and Goals",
+      "Financial Health score visualization (ring vs gauge)"
+    ],
+    "adaptation_examples": [
+      "Family budgeting app adopting the Budget progress card, Money Tip callout, and Goal progress list.",
+      "Digital credit-union app pairing balance privacy toggle with a member Financial Health ring."
+    ],
+    "failure_modes": [
+      "Showing a downward green arrow on a positive investment return",
+      "Omitting the bottom tab bar on one of the five top-level tabs (Analytics)",
+      "Swapping 'spent' and 'remaining' figures across Analytics and Budget screens"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 5,
+        "weight": 15,
+        "points": 15,
+        "evidence": [
+          "Complete 8-screen consumer financial wellness suite spanning onboarding, banking, analytics, transactions, budget, goals, investing, and profile with clear user value on every screen."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean emerald-and-white system with crisp hierarchy, balanced cards, and cohesive category colors; minor deduction for tiny garbled micro-text artifacts under category/holding rows."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Strong fintech conventions (balance eye toggle, date-grouped ledger, exact goal and portfolio sums, labeled 5-tab nav); deducted for the inverted green '↓' arrow on positive investment gain, swapped '$1,240.60' spent/remaining across Analytics vs Budget, and missing bottom bar on Analytics."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Rich interactive state coverage across 8 screens (labeled active tabs, segmented Week/Month/Year, All/Income/Expenses, My Goals/Suggested, 1M-ALL timeframe pills, privacy toggle); empty/error states not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "High cross-screen visual consistency in palette, typography, radii, and hero card structure; minor inconsistency in omitting the bottom bar on Analytics and garbled micro-captions."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Polished, approachable modern emerald personal-finance suite executing well-established wellness patterns (goal bars, donut breakdown, 92% health ring)."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 4.33:1; secondary text min 2.8:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 77,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 77,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-059",
+      "relation": "sibling green consumer banking suite (also named Finora)"
+    },
+    {
+      "id": "vixen-ui-061",
+      "relation": "minimal personal finance overview"
+    },
+    {
+      "id": "vixen-ui-065",
+      "relation": "retail investing screen comparison"
+    }
+  ],
+  "lessons": [
+    "Bind arrow direction ('↑'/'↓'), sign ('+'/'-'), and color to the exact same signed delta value so a green downward arrow can never appear on a gain.",
+    "Keep all five top-level tabs inside the same persistent bottom navigation shell—never drop the tab bar on Analytics.",
+    "Reuse identical category color tokens across Analytics lists and Budget donut charts so users learn the palette once."
+  ],
+  "tags": [
+    "mobile",
+    "fintech",
+    "personal-finance",
+    "budget",
+    "goals",
+    "investing",
+    "emerald",
+    "multi-screen"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Should Spending Analytics live inside the 5-tab bottom bar shell to match the 'Analytics' tab icon on sibling screens?"
+  ]
+}

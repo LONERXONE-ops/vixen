@@ -1,0 +1,401 @@
+{
+  "id": "vixen-ui-049",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Dark-hero task management dashboard with glass task stack, diverging trend chart, and AI assistant (Taski)",
+  "category": "dashboard / project management saas",
+  "source_files": [
+    "batch-05/img-03"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/875176140116755764/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Brand 'Taski' and address bar 'Taski.com'; no designer handle visible.",
+  "contains_third_party_content": "macOS browser chrome, dock icons (Finder, Safari, Mail, Messages, Notes, Trash), and stock avatars.",
+  "measured": {
+    "image_dimensions": "2400x3000",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FBFCFD",
+        "surface/tone (~35.8%, lum 0.973)"
+      ],
+      [
+        "#C7E9F5",
+        "surface/tone (~27.2%, lum 0.767)"
+      ],
+      [
+        "#090909",
+        "surface/tone (~4.9%, lum 0.003)"
+      ],
+      [
+        "#222326",
+        "surface/tone (~2.1%, lum 0.017)"
+      ],
+      [
+        "#ABDAF4",
+        "surface/tone (~1.8%, lum 0.652)"
+      ],
+      [
+        "#E7E7E8",
+        "surface/tone (~1.5%, lum 0.803)"
+      ],
+      [
+        "#92C9F3",
+        "saturated accent (~5.8%, sat 0.4)"
+      ],
+      [
+        "#088AFD",
+        "saturated accent (~1.2%, sat 0.97)"
+      ],
+      [
+        "#50ABFC",
+        "saturated accent (~0.6%, sat 0.68)"
+      ],
+      [
+        "#2D97F8",
+        "saturated accent (~0.5%, sat 0.82)"
+      ]
+    ],
+    "color_roles": "Dark obsidian architectural banner with translucent blue glass cards above a cool off-white bento surface, vibrant cobalt/sky blue primary accent, warm amber secondary chart series, and dark slate text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Hero greeting 'Good evening,' on dark banner",
+        "role": "primary",
+        "bg": "#0D1318",
+        "fg": "#FFFFFF",
+        "ratio": 18.74,
+        "ratio_low": 18.74,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Primary CTA 'Add Task +' on blue pill",
+        "role": "primary",
+        "bg": "#2796FA",
+        "fg": "#FFFFFF",
+        "ratio": 3.08,
+        "ratio_low": 3.08,
+        "fg_assumed": "white",
+        "near_threshold": true
+      },
+      {
+        "element": "KPI figure '1,245' on white card",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#030303",
+        "ratio": 20.51,
+        "ratio_low": 19.71,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "KPI baseline '1,157 last month'",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#6C6C6C",
+        "ratio": 5.23,
+        "ratio_low": 4.41,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "AI Assistant prompt 'Omar, how can I' on blue gradient",
+        "role": "primary",
+        "bg": "#0388FD",
+        "fg": "#FFFFFF",
+        "ratio": 3.53,
+        "ratio_low": 3.53,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Table header 'Project Name'",
+        "role": "secondary",
+        "bg": "#FBFBFB",
+        "fg": "#AFAFAF",
+        "ratio": 2.12,
+        "ratio_low": 2.01,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Web app framed inside a macOS Safari browser window ('Taski.com') floating above a macOS dock on a pale sky-blue gradient background. Top ~24% of the viewport is a dark photographic hero header containing the top navigation bar ('Taski', 'Dashboard' active in a dark-blue pill, My Tasks, Projects, Calendar, Productivity dropdown, Team; right: chat, bell, blue 'Add Task +' button, 'David Smith / Design Manager'), a large greeting ('Good evening, David Smith' with tagline) on the left, and a frosted-glass layered folder/card stack ('Today's Task' / 'Design Dashboard UI 9:30 AM') on the right. Below the banner sits a light-grey bento workspace: left column stacks three compact KPI sparkline cards ('Tasks Completed 1,245 +2.7%', 'Active Projects 24 +2.7%', 'Team Productivity 86% +7.5%'); center holds a wide 'Productivity Trend' diverging bar chart ('This Months' dropdown, blue Completed vs amber Create, May 1–May 29 with duplicate 'May 22' tick, active hovered bar displaying a white popover '92.7% +7.2% Team Productivity / 12 Completed Task / 14 Create Task'); right column stacks 'Meeting Scheduler' (12:00-15:00 timeline with avatar chips, right chip clipped at 'Employee') and a blue-gradient 'AI Assistant' widget ('Tus, Jun 16', 'Omar, how can I help you this evening?', three white suggestion pills). Bottom left/center spans two columns with a 'Project Progress' table (drag handles, checkboxes with row 3 checked, Project Name, Source File PDF/DOC chips, Assignee stacks, Progress percentage + radial pie, Due Date, Status pills: In Progress, Review, Done) plus Search and Filter controls.",
+    "hierarchy": "High-contrast dark hero and glowing glass card stack command immediate attention, stepping cleanly down to the central Productivity Trend tooltip, blue AI Assistant panel, left KPI stack, and bottom Project Progress table.",
+    "typography": "Clean sans-serif UI paired with an italic serif flourish on the user's name ('David Smith') in the hero; typeface unconfirmed. Several copy slips appear: 'This Months', 'Tus, Jun 16', 'What the item should we reduce?', and 'David Smith' in header vs 'Omar' in AI Assistant.",
+    "iconography": "Crisp minimal line icons in header/controls, file-type PDF/DOC badges, radial mini-pie progress indicators, drag-handle dots, and sparkle AI icon.",
+    "materials": "Dark photographic banner with glassmorphic translucent stacked cards, crisp flat white bento tiles with hairline borders, diagonal hatch patterns on inactive chart bars, and a luminous sky-blue mesh gradient on the AI Assistant card.",
+    "background": "Cool off-white (#F5F7FA approx) dashboard body beneath a near-black hero banner, framed on a soft blue-to-white presentation gradient."
+  },
+  "interpretation": {
+    "aesthetic": "Premium Apple-inspired SaaS workspace pairing moody dark-hero drama with airy light-mode productivity modules.",
+    "implementation_notes": [
+      "Hero banner uses a dark background image with backdrop-filter glassmorphism on the stacked 'Today's Task' folder cards.",
+      "Diverging bar chart renders positive (Completed) and negative-direction (Created) bars around a central zero baseline with custom SVG hatching on inactive bars.",
+      "Project Progress table supports drag-to-reorder handles, bulk checkboxes, and inline file attachment chips."
+    ],
+    "caveat": "Inferred from a single static desktop mockup; dropdown menus, AI chat drawer expansion, and responsive tablet/mobile layouts are not shown."
+  },
+  "concept_work": {
+    "essence": "Combining an atmospheric dark command hero with a crisp light-mode productivity grid and an inline contextual AI prompt card.",
+    "what_makes_it_work": [
+      "Dark-hero / light-body contrast anchors navigation and today's focus without making dense charts and tables fatiguing.",
+      "Showing an active chart hover tooltip ('92.7% Team Productivity') and a checked table row brings the interface to life.",
+      "Inline AI Assistant offers concrete clickable starter prompts rather than an intimidating blank text box."
+    ],
+    "gaps_to_make_it_work": [
+      "Resolve the user identity contradiction: top bar and hero greet 'David Smith', whereas the AI Assistant addresses 'Omar'.",
+      "Fix KPI math and axis errors: Active Projects '24' vs '21 last month' is +14.3% (not +2.7%), remove the duplicate 'May 22' X-axis tick, and regularize Y-axis increments (20, 15, 0, 15, 20 omits 5 and 10).",
+      "Proofread UI copy ('Tus, Jun 16' -> 'Tue, Jun 16', 'This Months' -> 'This Month', 'What the item should we reduce?').",
+      "Prevent right-edge clipping on the 'Meeting Scheduler' event chip ('Employee...').",
+      "Darken the sky-blue CTA ('Add Task +') and AI card gradient behind white text so primary text clears 4.5:1 contrast."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark atmospheric hero + top nav",
+      "role": "Global navigation, primary 'Add Task +' trigger, greeting, and Today's Task glass preview",
+      "states_shown": [
+        "active nav pill",
+        "default"
+      ],
+      "connects_to": [
+        "KPI sparkline stack",
+        "Project Progress table"
+      ]
+    },
+    {
+      "name": "KPI sparkline card stack",
+      "role": "Three compact metric trends (Tasks Completed, Active Projects, Team Productivity)",
+      "states_shown": [
+        "line sparkline",
+        "bar equalizer",
+        "threshold curve"
+      ],
+      "connects_to": [
+        "Productivity Trend diverging chart"
+      ]
+    },
+    {
+      "name": "Productivity Trend diverging chart",
+      "role": "Completed vs Created task balance with hover breakdown",
+      "states_shown": [
+        "inactive hatched bars",
+        "active highlighted bar + hover tooltip"
+      ],
+      "connects_to": [
+        "KPI sparkline card stack"
+      ]
+    },
+    {
+      "name": "Meeting Scheduler timeline",
+      "role": "Hourly meeting blocks with attendee chips and quick-add",
+      "states_shown": [
+        "populated blocks",
+        "clipped overflow"
+      ],
+      "connects_to": [
+        "AI Assistant card"
+      ]
+    },
+    {
+      "name": "AI Assistant prompt card",
+      "role": "Contextual workspace AI entry point with starter prompts",
+      "states_shown": [
+        "default starter prompts"
+      ],
+      "connects_to": [
+        "Project Progress table"
+      ]
+    },
+    {
+      "name": "Project Progress table",
+      "role": "Reorderable project tracker with file attachments, assignees, radial progress, and status pills",
+      "states_shown": [
+        "row unchecked",
+        "row checked",
+        "In Progress",
+        "Review",
+        "Done"
+      ],
+      "connects_to": [
+        "Dark atmospheric hero + top nav"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "Vibrant azure-blue primary accent",
+      "Dark hero / light bento polarity split",
+      "Soft 14-16px card corners with 1px light borders",
+      "Diagonal hatch inactive bar treatment"
+    ],
+    "links": [
+      "Azure blue links the Add Task CTA, Today's Task glass folder, active Completed bar, and AI Assistant surface.",
+      "Compact dark-pill delta badges (+2.7%, +7.5%) unify the three KPI cards and the Productivity Trend header."
+    ]
+  },
+  "build": {
+    "effort": "High",
+    "approach": [
+      "Implement dark header shell over CSS Grid light bento (3-col upper + 2-col spanning table below).",
+      "Build diverging bar chart with SVG hatching and interactive hover popover using ECharts or custom D3.",
+      "Wire table row drag-and-drop with dnd-kit and bind AI starter chips to contextual prompt submission."
+    ],
+    "risks": [
+      "White text on bright sky-blue buttons and gradient AI cards frequently fails WCAG AA contrast.",
+      "Horizontal timeline pills inside narrow side columns clip easily when overlapping meetings occur."
+    ]
+  },
+  "pattern": {
+    "name": "Dark-hero command banner over light bento workspace",
+    "use_when": [
+      "Productivity SaaS apps want high-impact brand warmth and a pinned 'today' highlight at the top while keeping charts and dense tables in readable light mode."
+    ],
+    "avoid_when": [
+      "Data-heavy tools where sacrificing 25% of vertical above-the-fold height to an atmospheric greeting banner pushes primary tables below the fold."
+    ],
+    "must_preserve": [
+      "Clear visual break between the dark header zone and light analytical workspace.",
+      "Starter prompt chips inside the embedded AI assistant panel.",
+      "Interactive hover state clarity on complex diverging charts."
+    ],
+    "free_to_vary": [
+      "Hero backdrop texture",
+      "AI assistant gradient hue",
+      "KPI sparkline styles"
+    ],
+    "adaptation_examples": [
+      "Engineering sprint hub with a dark release-countdown banner above light velocity charts and issue list.",
+      "CRM workspace with a dark 'Today's Deals' hero above pipeline metrics and AI email prompt suggestions."
+    ],
+    "failure_modes": [
+      "Mismatched user names or stale placeholder copy between greeting and AI assistant.",
+      "Bright sky-blue CTA/card backgrounds under thin white text.",
+      "Overlapping meeting blocks clipping inside narrow right-hand timeline widgets."
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly serves a team project/task workspace uniting KPIs, trend analysis, meetings, project tracking, and contextual AI help."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Polished dark-hero to light-bento contrast, tactile frosted-glass task stack, and balanced grid rhythm."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Header greets 'David Smith' while AI Assistant greets 'Omar'; Active Projects 24 vs 21 shows +2.7% instead of +14.3%; duplicate 'May 22' tick; typos 'Tus, Jun 16' and 'This Months'."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Demonstrates rich interactive states including active bar hover tooltip, checked table row, drag handles, search/filter, and clickable AI prompts, with minor clipping in Meeting Scheduler."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Consistent radii and blue accent, though italic serif appears only in the hero name and copy quality fluctuates sharply across widgets."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Distinctive dark-banner + glass-folder header paired with a diverging bar chart and mesh-gradient AI prompt panel."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.08:1; secondary text min 2.01:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 66,
+    "critical_failures": [
+      {
+        "code": "CF3",
+        "description": "Core content is contradicted or misleading",
+        "borderline": false,
+        "detail": [
+          "Logged-in user is 'David Smith' in the top bar and hero greeting, while the AI Assistant on the same screen greets 'Omar'.",
+          "Active Projects displays 24 vs 21 last month (+14.3%) but reports '+2.7%'."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 66,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-053",
+      "relation": "Light-mode task & project management bento with hatched chart states"
+    },
+    {
+      "id": "vixen-ui-056",
+      "relation": "Task productivity dashboard with embedded interactive states"
+    }
+  ],
+  "lessons": [
+    "Keep user identity, date formatting, and percentage math consistent across every module—greeting 'David Smith' in the header and 'Omar' in the AI card breaks immersion instantly.",
+    "When placing white text on sky-blue pills or light-blue mesh gradients, darken the stop behind the text to maintain >= 4.5:1 contrast.",
+    "Diverging bar charts need symmetric, evenly spaced Y-axis ticks and unique X-axis labels."
+  ],
+  "tags": [
+    "dashboard",
+    "saas",
+    "project-management",
+    "hybrid-polarity",
+    "dark-hero",
+    "ai-assistant",
+    "glassmorphism",
+    "diverging-chart",
+    "data-table"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "How does the Meeting Scheduler handle overlapping events without horizontal clipping?"
+  ]
+}

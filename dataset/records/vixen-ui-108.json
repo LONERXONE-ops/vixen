@@ -1,0 +1,395 @@
+{
+  "id": "vixen-ui-108",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Expense tracker bento dashboard: white-and-lime modular widgets with inverted bottom-left nav",
+  "category": "bento grid / dashboard",
+  "source_files": [
+    "batch-05/img-65"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/789959590917815381/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Profile name 'Kevin Christian' in top-right header",
+  "contains_third_party_content": "Small user avatar photographs in header and 'New Group Expense' card.",
+  "measured": {
+    "image_dimensions": "1000x750",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FEFEFF",
+        "surface/tone (~83.6%, lum 0.994)"
+      ],
+      [
+        "#DDDAFC",
+        "surface/tone (~5.1%, lum 0.725)"
+      ],
+      [
+        "#CEF65F",
+        "surface/tone (~2.8%, lum 0.798)"
+      ],
+      [
+        "#CAD4C7",
+        "surface/tone (~1.6%, lum 0.638)"
+      ],
+      [
+        "#BDB9F7",
+        "surface/tone (~1%, lum 0.521)"
+      ],
+      [
+        "#050247",
+        "surface/tone (~0.4%, lum 0.005)"
+      ],
+      [
+        "#CEF65F",
+        "saturated accent (~3.2%, sat 0.61)"
+      ],
+      [
+        "#D8F68B",
+        "saturated accent (~0.6%, sat 0.44)"
+      ],
+      [
+        "#0A0748",
+        "saturated accent (~0.5%, sat 0.9)"
+      ],
+      [
+        "#82F682",
+        "saturated accent (~0.3%, sat 0.47)"
+      ]
+    ],
+    "color_roles": "Soft ice-lavender canvas frames crisp white bento cards; electric lime-green highlights active navigation, pending approvals, and status pills, while soft periwinkle tints the group-expense tile, sparkline, expand button, and the right half of the header gradient.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Header title 'Dashboard'",
+        "role": "primary",
+        "bg": "#FEFEFF",
+        "fg": "#000034",
+        "ratio": 19.91,
+        "ratio_low": 19.74,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Primary KPI '₹3450'",
+        "role": "primary",
+        "bg": "#FFFFFF",
+        "fg": "#010138",
+        "ratio": 19.73,
+        "ratio_low": 19.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Active nav item 'Home'",
+        "role": "primary",
+        "bg": "#CEF65F",
+        "fg": "#080945",
+        "ratio": 14.93,
+        "ratio_low": 13.72,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Inactive nav item 'Expenses'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#5E687E",
+        "ratio": 5.54,
+        "ratio_low": 4.78,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Table header 'Transaction Type'",
+        "role": "secondary",
+        "bg": "#F5F6F8",
+        "fg": "#656F84",
+        "ratio": 4.68,
+        "ratio_low": 3.92,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Pending status pill",
+        "role": "secondary",
+        "bg": "#CEF65E",
+        "fg": "#21264B",
+        "ratio": 11.71,
+        "ratio_low": 8.54,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Modular bento-style expense management dashboard on a pale blue-lavender canvas. Top full-width rounded bar places 'Dashboard' and a rounded 'Search' input on white left half, fading into a lime-to-periwinkle horizontal gradient on the right housing notification bell, mail icon, and 'Kevin Christian' profile dropdown. Middle row splits into three columns: Col 1 stacks a periwinkle 'New Group Expense ₹4450' card (3 avatars + '+2') above a white 'Received Amount ₹1450' sparkline card (Sun-Sat); Col 2 holds a tall white 'Expense Data' hero widget ('Monthly', 'Nov 23' selector, '₹3450', red '4.5% v', 7-segment colored horizontal ribbon across S-M-T-Wed-T-F-S, footer '1 - 30 Nov'23' and '2nd Week'); Col 3 holds a stacked summary card ('Today's Expense ₹3450', lime-highlighted 'Pending Approval 12', 'Today's Saving ₹1000', 'Today's Balance ₹20K'). Bottom row splits into a narrow floating navigation card on the left ('Home' active in lime pill, 'Expenses', 'Reports', 'Settings', 'About Us', 'Privacy') and a wide 'Recent Transactions' table card on the right with a periwinkle top-right expand arrow and 3 rows ('Meals', 'Travel', 'Office Supplies', all 'Expense' and 'Pending').",
+    "hierarchy": "Top bar anchors search and profile; the oversized '₹3450' in 'Expense Data' and the bright lime highlights ('Pending Approval 12' and 'Home' nav pill) pull immediate visual focus, followed by the bottom-right transactions table.",
+    "typography": "Clean geometric sans-serif in deep navy-black for values/headings and medium slate-grey for secondary labels and table headers. Currency formatting is inconsistent: prefix '₹3450' in KPI cards vs suffix '500 ₹' in the table. Minor grammar slip '2 day ago'. Typeface unconfirmed.",
+    "iconography": "Thin-stroke outline icons across header, navigation, and circular transaction category badges; solid home icon for active nav state; circular diagonal arrow on transactions header.",
+    "materials": "Flat crisp white cards with subtle elevation on ice-lavender canvas, soft periwinkle tint fill, bright lime highlight fills, and one horizontal lime-to-periwinkle gradient in the header.",
+    "background": "Solid pale cool-lavender (#F2F5FC-range)."
+  },
+  "interpretation": {
+    "aesthetic": "Fresh, approachable fintech/personal-finance bento dashboard using pastel lime and periwinkle highlights.",
+    "implementation_notes": [
+      "12-column CSS Grid where the middle tier spans 4/5/3 columns and the bottom tier spans 3/9 columns with a uniform ~16px gutter and ~16px card radius.",
+      "Separating the left sidebar into a floating card lets it sit visually as a bento module rather than a full-height chrome rail."
+    ],
+    "caveat": "Inference from static concept mockup; responsive behavior and table sorting/filtering are not shown."
+  },
+  "concept_work": {
+    "essence": "Translating a traditional sidebar-and-table expense app into airy lime-and-periwinkle bento cards gives financial data approachable visual rhythm—at the cost of burying primary navigation in the bottom-left corner.",
+    "what_makes_it_work": [
+      "Consistent gutters, generous card padding, and crisp dark-navy numerals make individual widgets pleasant and calm to scan.",
+      "Clear active-state signaling on 'Home' (filled lime pill + solid icon + bold text) and strong callout framing on 'Pending Approval 12'.",
+      "Grouping related daily figures into one clean vertical stack in column 3 avoids card fragmentation."
+    ],
+    "gaps_to_make_it_work": [
+      "Primary navigation ('Home', 'Expenses', 'Reports', 'Settings') is misplaced in the bottom-left corner below two transient metric cards, breaking F-pattern scanning and desktop navigation stability.",
+      "Data contradictions and ambiguity: 'Monthly Expense Data' shows '₹3450'—identical to 'Today's Expense ₹3450'—while showing both '1 - 30 Nov'23' and '2nd Week', and the colored S-M-T-Wed-T-F-S segmented bar has no legend or value scale.",
+      "Currency notation flips between prefix ('₹4450', '₹3450') in cards and suffix ('500 ₹', '1500 ₹') in the transactions table, plus '2 day ago' grammar slip.",
+      "Muted table column headers ('Category', 'Transaction Type', 'Status') and tiny sparkline day labels risk low contrast."
+    ]
+  },
+  "components": [
+    {
+      "name": "Split-gradient top bar",
+      "role": "page title, global search, notifications, and profile switcher",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Floating bottom-left nav card"
+      ]
+    },
+    {
+      "name": "Group expense tile",
+      "role": "daily shared spend counter with avatar stack",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Expense Data hero card"
+      ]
+    },
+    {
+      "name": "Received amount sparkline tile",
+      "role": "short-term inflow trend (Sun-Sat)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Expense Data hero card"
+      ]
+    },
+    {
+      "name": "Expense Data hero card",
+      "role": "primary period spend, delta, and segmented day bar",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Recent Transactions table"
+      ]
+    },
+    {
+      "name": "Daily KPI stack card",
+      "role": "four stacked summary rows with highlighted approval count",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Recent Transactions table"
+      ]
+    },
+    {
+      "name": "Floating bottom-left nav card",
+      "role": "primary app navigation",
+      "states_shown": [
+        "active ('Home')",
+        "inactive"
+      ],
+      "connects_to": [
+        "Split-gradient top bar"
+      ]
+    },
+    {
+      "name": "Recent Transactions table card",
+      "role": "categorized ledger with status pills and expand trigger",
+      "states_shown": [
+        "default",
+        "pending badge"
+      ],
+      "connects_to": [
+        "Expense Data hero card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "ice-lavender page canvas",
+      "pure white bento cards (~16px radius)",
+      "electric lime active/pending accent",
+      "soft periwinkle secondary highlight",
+      "deep navy-black primary ink"
+    ],
+    "links": [
+      "The top bar's lime-to-periwinkle gradient bridges the two accent colors distributed separately across the cards below.",
+      "Lime links three attention targets: active 'Home' nav item, 'Pending Approval 12' box, and 'Pending' row badges."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "12-column responsive CSS Grid for dashboard modules",
+      "Relocate the navigation card into a sticky full-height left rail (or top-left anchor) before shipping",
+      "Standardize currency formatting via `Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' })`"
+    ],
+    "risks": [
+      "Bottom-left nav jumps vertically if upper KPI cards change height across viewports or data states",
+      "Unlabeled segmented bar chart in 'Expense Data' communicates width/color without readable numeric meaning",
+      "Using the same lime color for both active navigation ('Home') and warning/pending status ('Pending Approval') blurs semantic color roles"
+    ]
+  },
+  "pattern": {
+    "name": "Bento-card personal finance dashboard",
+    "use_when": [
+      "Overview dashboards combining a small set of KPI cards, one trend chart, and a recent activity table"
+    ],
+    "avoid_when": [
+      "Complex multi-page apps where detaching primary navigation into a bottom bento tile harms wayfinding"
+    ],
+    "must_preserve": [
+      "Generous card breathing room and crisp tabular numerals",
+      "Clear visual grouping of secondary daily KPIs into a single vertical stack",
+      "Distinct active navigation state (fill + icon weight + label weight)"
+    ],
+    "free_to_vary": [
+      "accent pair (lime/periwinkle vs teal/indigo)",
+      "chart type in the center hero tile",
+      "number of summary rows"
+    ],
+    "adaptation_examples": [
+      "Team reimbursement portal: move nav to top-left rail, keep the lime 'Pending Approval' callout and Recent Transactions card.",
+      "Freelance invoicing hub: replace Group Expense with Overdue Invoices and standardize currency prefix everywhere."
+    ],
+    "failure_modes": [
+      "Placing primary app navigation below dynamic content cards",
+      "Reusing one bright accent for both active-nav state and pending-approval alerts",
+      "Mixing currency prefix/suffix conventions across cards and tables"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clearly an expense-tracking and approval dashboard for personal or small-team use; core tasks (review spend, pending approvals, recent transactions) are immediate."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean spacing, harmonious ice-lavender/white/lime/periwinkle palette, and crisp card geometry."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Places primary navigation in the bottom-left below KPI cards, flips currency prefix/suffix ('₹3450' vs '500 ₹'), duplicates ₹3450 across monthly and daily spend, and omits any scale/legend on the segmented bar."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Active nav state, search bar, and table scan cleanly, but missing hover/filter/empty states and non-standard nav placement weaken workflow flow."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Radii, gutters, and typography are consistent, while currency formatting and semantic lime usage (active nav vs pending alert) diverge."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Fresh lime-and-periwinkle color blend on a conventional bento finance layout; bottom-left nav novelty harms convention."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Scored on conservative values: primary text min 4.78:1; secondary text min 3.92:1; icon min n/a:1; non-color state cue: true. Using best-estimate values the score would be 5; the measurement is within error of a threshold."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 65,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 65,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-111",
+      "relation": "lime-accented modular bento dashboard mixing KPI cards and charts"
+    },
+    {
+      "id": "vixen-ui-037",
+      "relation": "three-column light modular dashboard layout"
+    },
+    {
+      "id": "vixen-ui-039",
+      "relation": "bento grid shell integrating navigation as a distinct rounded tile"
+    }
+  ],
+  "lessons": [
+    "Never demote primary application navigation below transient KPI cards just to fit a bento composition—navigation must anchor top-left or top-bar consistently.",
+    "Keep semantic accent roles separate: using identical lime green for the active 'Home' tab and 'Pending Approval' warnings conflates location with status.",
+    "Audit cross-widget data coherence (monthly vs daily totals, currency symbol placement, and chart legends) before finalizing financial UI concepts."
+  ],
+  "tags": [
+    "bento",
+    "dashboard",
+    "fintech",
+    "expense-tracker",
+    "lime-accent",
+    "periwinkle",
+    "widgets",
+    "table"
+  ],
+  "open_questions": [
+    "Creator confirmation and intended meaning of the colored segments in the 'Expense Data' Wed-highlighted bar?"
+  ]
+}

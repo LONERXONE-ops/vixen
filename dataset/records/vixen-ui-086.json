@@ -1,0 +1,364 @@
+{
+  "id": "vixen-ui-086",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Three-tier SaaS pricing section with lavender-framed recommended plan",
+  "category": "web UI / pricing section",
+  "source_files": [
+    "batch-05/img-42"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/333829391151658484/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": null,
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "2048x1625",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#FAFAFA",
+        "surface/tone (~96%, lum 0.955)"
+      ],
+      [
+        "#363636",
+        "surface/tone (~1.3%, lum 0.037)"
+      ],
+      [
+        "#6470FE",
+        "surface/tone (~0.6%, lum 0.215)"
+      ],
+      [
+        "#A6A6A6",
+        "surface/tone (~0.7%, lum 0.383)"
+      ],
+      [
+        "#030303",
+        "surface/tone (~0.3%, lum 0.001)"
+      ],
+      [
+        "#D7D7D7",
+        "surface/tone (~0.2%, lum 0.683)"
+      ],
+      [
+        "#6470FC",
+        "saturated accent (~0.8%, sat 0.6)"
+      ]
+    ],
+    "color_roles": "Soft off-white canvas with crisp white tier cards; vibrant periwinkle-indigo solid fill highlights only the recommended Professional CTA while pale lavender-tint surfaces anchor the framed top banner, savings pill, and secondary buttons.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Page heading 'Curated Pricing Structure'",
+        "role": "primary",
+        "bg": "#F7F7F7",
+        "fg": "#000000",
+        "ratio": 19.65,
+        "ratio_low": 19.65,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Recommended CTA 'Try for free' (Professional)",
+        "role": "primary",
+        "bg": "#6471FE",
+        "fg": "#FFFFFF",
+        "ratio": 3.95,
+        "ratio_low": 3.95,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Secondary CTA 'Try for free' (Starter)",
+        "role": "primary",
+        "bg": "#EAEBFB",
+        "fg": "#696EBD",
+        "ratio": 3.88,
+        "ratio_low": 3.63,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Banner label 'Most Recommended'",
+        "role": "primary",
+        "bg": "#E9EBFB",
+        "fg": "#6468C7",
+        "ratio": 4.09,
+        "ratio_low": 3.84,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Hero subtitle 'Get real-time brand...'",
+        "role": "secondary",
+        "bg": "#F7F7F7",
+        "fg": "#9B9B9B",
+        "ratio": 2.61,
+        "ratio_low": 2.48,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "Tier description 'Built for teams...' (Professional)",
+        "role": "secondary",
+        "bg": "#FEFEFE",
+        "fg": "#7C7C7C",
+        "ratio": 4.12,
+        "ratio_low": 3.85,
+        "fg_assumed": null,
+        "near_threshold": true
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Centered three-column light-mode SaaS pricing page. Header stack: pale lavender eyebrow pill 'Pricing' with small icon, bold black headline 'Curated Pricing Structure', two-line grey subtitle 'Get real-time brand, campaign, and creator insights designed to help you find opportunities faster and close smarter.', and a segmented billing toggle ('Monthly' active on white raised pill | 'Yearly' with lavender pill 'Save 16%'). Below: three vertical white cards. Left card 'Starter' ($0/mo, light lavender pill button 'Try for free', 5 checklist items). Center card 'Professional' ($12/mo) is taller and wrapped in a soft lavender outer shell creating an integrated top header strip '⚡ Most Recommended', paired with a solid periwinkle-indigo pill CTA 'Try for free' and 7 checklist items (including 'Priority support' and '1-1 calls'). Right card 'Enterprise' ($200/mo, light lavender pill button 'Get started') contains a typo in its subtitle ('At the power, customization, and support your organization needs.') and lists only 5 items—omitting 'Priority support' and '1-1 calls' shown on the $12/mo tier. Additionally, the top subtitle references brand/campaign/creator insights whereas all three tier descriptions and feature bullets refer to task management.",
+    "hierarchy": "Section headline, billing toggle, framed 'Most Recommended' Professional card with solid blue CTA, then flanking Starter and Enterprise cards and feature lists.",
+    "typography": "Clean grotesque sans-serif with heavy tabular numerals ('$0', '$12', '$200') paired with '/mo' suffixes, medium tier headings, and light-grey explanatory copy. Typeface unconfirmed.",
+    "iconography": "Small outlined diamond/tag icon in eyebrow pill, filled blue lightning bolt in 'Most Recommended' header, and uniform outlined circle-check icons on all feature rows.",
+    "materials": "Flat white card surfaces over pale cool-grey canvas; translucent/tinted lavender outer wrapper around the center card; pill buttons in solid indigo vs. soft lavender tint.",
+    "background": "Off-white cool neutral."
+  },
+  "interpretation": {
+    "aesthetic": "Airy, trustworthy B2B SaaS pricing layout emphasizing clarity and soft indigo-lavender brand restraint.",
+    "implementation_notes": [
+      "Recommended card effect is achieved by wrapping the inner white card in a padded lavender container whose top padding hosts the 'Most Recommended' badge row.",
+      "Button polarity cleanly separates primary recommended action (solid accent fill, white label) from secondary options (soft accent tint, accent label)."
+    ],
+    "caveat": "Inference from static desktop frame; yearly price calculation and responsive stacking behavior are not shown."
+  },
+  "concept_work": {
+    "essence": "Classic three-column SaaS pricing anchored by an integrated top-framed wrapper and clear solid-vs-tinted CTA polarity.",
+    "what_makes_it_work": [
+      "Outer lavender frame turns the 'Most Recommended' badge into an architectural header rather than a floating sticker.",
+      "Single solid indigo CTA on Professional immediately establishes visual priority over the two soft-tinted flanking buttons.",
+      "Billing toggle pairs active pill elevation with an inline 'Save 16%' incentive badge."
+    ],
+    "gaps_to_make_it_work": [
+      "Hero subtitle promises 'brand, campaign, and creator insights', contradicting the 'task management' features inside all three cards.",
+      "Enterprise ($200/mo) lists only 5 features and drops 'Priority support' and '1-1 calls' that appear in Professional ($12/mo), despite claiming 'support your organization needs'.",
+      "Enterprise subtitle contains a copy typo ('At the power' instead of 'All the power')."
+    ]
+  },
+  "components": [
+    {
+      "name": "Pricing eyebrow pill",
+      "role": "section context label",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Section header"
+      ]
+    },
+    {
+      "name": "Billing cadence toggle",
+      "role": "switch monthly/yearly pricing",
+      "states_shown": [
+        "Monthly active",
+        "Yearly inactive with Save 16% badge"
+      ],
+      "connects_to": [
+        "Tier pricing cards"
+      ]
+    },
+    {
+      "name": "Standard pricing card",
+      "role": "tier offer (Starter, Enterprise)",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Secondary tinted pill CTA",
+        "Feature checklist"
+      ]
+    },
+    {
+      "name": "Recommended framed card",
+      "role": "anchored target tier (Professional)",
+      "states_shown": [
+        "highlighted with top banner"
+      ],
+      "connects_to": [
+        "Primary solid pill CTA",
+        "Feature checklist"
+      ]
+    },
+    {
+      "name": "Tier CTA pills",
+      "role": "plan conversion trigger",
+      "states_shown": [
+        "primary solid",
+        "secondary tinted"
+      ],
+      "connects_to": [
+        "Standard pricing card",
+        "Recommended framed card"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "periwinkle-indigo primary accent + soft lavender tint pair",
+      "full-pill button and badge radius",
+      "consistent card corner radius with outer wrapper padding",
+      "outlined circle-check list icons"
+    ],
+    "links": [
+      "Accent tint scales across eyebrow pill, savings badge, secondary CTAs, and the recommended card wrapper.",
+      "Only the recommended plan receives the full-saturation accent fill, focusing visual hierarchy on a single CTA."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "3-column CSS Grid with align-items: center or start and negative top offset for the framed center card.",
+      "Nested wrapper div with 4px–6px tinted border/padding and top banner slot for the recommended card.",
+      "Segmented control radiogroup with state-driven monthly/yearly price interpolation."
+    ],
+    "risks": [
+      "Pale lavender button tints paired with medium periwinkle text can drift close to 4.5:1 contrast if not calibrated.",
+      "Templated copy reuse across sections causes embarrassing domain mismatches and upside-down tier feature ladders."
+    ]
+  },
+  "pattern": {
+    "name": "Top-framed recommended tier in 3-column SaaS pricing",
+    "use_when": [
+      "Guiding self-serve SaaS buyers toward a middle default tier alongside a free entry tier and high-ACV enterprise tier",
+      "Keeping a light-mode pricing section calm without heavy dark cards or loud drop shadows"
+    ],
+    "avoid_when": [
+      "More than 4 tiers need side-by-side comparison",
+      "Plans require dense matrix comparison across 15+ technical specs"
+    ],
+    "must_preserve": [
+      "Single solid-fill primary CTA on the recommended tier vs. softer secondary CTAs on flanking tiers",
+      "Cumulative feature monotonicity (higher tiers never omit lower-tier perks without explicit explanation)",
+      "Inline savings incentive next to the yearly toggle option"
+    ],
+    "free_to_vary": [
+      "Accent hue family",
+      "Height offset of the center card",
+      "Badge icon and phrasing ('Most Popular', 'Recommended')"
+    ],
+    "adaptation_examples": [
+      "Replacing the lavender wrapper with an emerald tint for a fintech or productivity suite.",
+      "Adding an 'Everything in Professional, plus:' header on Enterprise to prevent omitted-feature bugs."
+    ],
+    "failure_modes": [
+      "Higher-priced Enterprise card listing fewer features than the middle tier",
+      "Mismatched product domain between hero subtitle and card bullet points",
+      "Low contrast on soft-tinted secondary buttons"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Clearly structured as a three-tier SaaS pricing page with monthly/yearly toggle, though the hero subtitle ('brand, campaign, and creator insights') contradicts the task-management features inside the cards."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Clean spacing, well-proportioned height anchoring on the lavender-framed center card, and clear solid-vs-tinted CTA hierarchy."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Strong pricing visual conventions (savings badge, recommended wrapper, CTA polarity), undermined by three content errors: hero-to-card domain mismatch, 'At the power' typo on Enterprise, and Enterprise ($200/mo) omitting 'Priority support' and '1-1 calls' included in Professional ($12/mo)."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clear active toggle state, unambiguous primary vs. secondary CTA distinction, and scannable price-to-feature order; annual pricing view is not shown."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Uniform radii, spacing, checkmark iconography, and lavender-indigo token scale across all three tiers."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Conventional three-column SaaS pricing executed cleanly with a refined outer-frame badge treatment."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.63:1; secondary text min 2.48:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 63,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 63,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-091",
+      "relation": "three-tier periwinkle SaaS pricing with centered breakout"
+    },
+    {
+      "id": "vixen-ui-094",
+      "relation": "three-tier SaaS pricing with elevated middle card"
+    },
+    {
+      "id": "vixen-ui-087",
+      "relation": "nested tray framing for featured pricing tier"
+    }
+  ],
+  "lessons": [
+    "Use 'Everything in [Previous Tier], plus:' on upper tiers so expensive plans never accidentally omit benefits listed in cheaper tiers.",
+    "Pair a single solid-fill CTA on the recommended plan with soft-tinted secondary buttons on flanking plans to direct attention without shouting."
+  ],
+  "tags": [
+    "web",
+    "pricing",
+    "saas",
+    "three-tier",
+    "recommended-anchor",
+    "billing-toggle",
+    "light-mode"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "Is the product a creator-analytics tool or a task-management app?"
+  ]
+}

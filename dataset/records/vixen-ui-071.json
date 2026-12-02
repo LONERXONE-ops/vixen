@@ -1,0 +1,388 @@
+{
+  "id": "vixen-ui-071",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "Dark macOS collapsible sidebar with cobalt-blue hover flyout tooltip and embedded messages dock (Aceagency.Design)",
+  "category": "navigation / sidebar",
+  "source_files": [
+    "batch-05/img-25"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/589479038761259912/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Visible workspace/profile text: 'Aceagency.Design' and 'AmirBaqian / Product Designer'. Creator unconfirmed.",
+  "contains_third_party_content": null,
+  "measured": {
+    "image_dimensions": "1440x1796",
+    "polarity": "dark",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#181818",
+        "surface/tone (~62%, lum 0.009)"
+      ],
+      [
+        "#343635",
+        "surface/tone (~15.1%, lum 0.036)"
+      ],
+      [
+        "#777777",
+        "surface/tone (~10.1%, lum 0.185)"
+      ],
+      [
+        "#585858",
+        "surface/tone (~3.8%, lum 0.098)"
+      ],
+      [
+        "#192637",
+        "surface/tone (~1.1%, lum 0.018)"
+      ],
+      [
+        "#055EFB",
+        "surface/tone (~0.6%, lum 0.151)"
+      ],
+      [
+        "#172B4A",
+        "saturated accent (~1.8%, sat 0.69)"
+      ],
+      [
+        "#065EF9",
+        "saturated accent (~1.2%, sat 0.98)"
+      ]
+    ],
+    "color_roles": "Matte dark charcoal sidebar (#1A1B1D) with deeper recessed messages well; pure white for brand circle, all expanded nav labels, and hover tooltip text; mid-grey for inactive icons, section headers, and user role subtitle; vibrant glowing cobalt blue (#1266F1-range) for hover flyout tooltip, 'Product Discounts' badge, and 'All messages' CTA.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Aceagency.Design workspace title",
+        "role": "primary",
+        "bg": "#1A1C1B",
+        "fg": "#FEFFFF",
+        "ratio": 17.03,
+        "ratio_low": 16.93,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "MENU section label",
+        "role": "secondary",
+        "bg": "#232524",
+        "fg": "#D1D3D2",
+        "ratio": 10.36,
+        "ratio_low": 9.27,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "My Offers nav label",
+        "role": "primary",
+        "bg": "#333534",
+        "fg": "#FEFFFF",
+        "ratio": 12.42,
+        "ratio_low": 12.29,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Case Study hover tooltip pill",
+        "role": "primary",
+        "bg": "#065EFB",
+        "fg": "#FFFFFF",
+        "ratio": 5.26,
+        "ratio_low": 5.26,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "All messages blue CTA",
+        "role": "primary",
+        "bg": "#055EFB",
+        "fg": "#FFFFFF",
+        "ratio": 5.24,
+        "ratio_low": 5.24,
+        "fg_assumed": "white",
+        "near_threshold": false
+      },
+      {
+        "element": "Product Designer role subtitle",
+        "role": "secondary",
+        "bg": "#24282B",
+        "fg": "#BABEC1",
+        "ratio": 7.96,
+        "ratio_low": 7.04,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Security nav icon",
+        "role": "icon",
+        "bg": "#313332",
+        "fg": "#FAFCFB",
+        "ratio": 12.25,
+        "ratio_low": 9.22,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Two vertical dark macOS-framed sidebars side by side against a dark sculptural grey wave backdrop: expanded on the left and collapsed icon rail on the right. Both display macOS traffic-light dots (expanded adds a circular '<' collapse toggle top-right) and a white circular 'A' monogram ('Aceagency.Design' in expanded). Below sit three zones: (1) 'MENU' with six rows (My Offers, User's Task, Product Discounts with blue '2' badge, Case Study, Security, Your Ability) — in expanded view ALL six labels share identical white styling with no active pill, bar, or highlight; on the collapsed rail, a pointer cursor hovers over the white graduation-cap icon to trigger a glowing cobalt-blue pill tooltip reading 'Case Study'; (2) 'MESSAGES' (with '< >' pager arrows in expanded) inside a darker recessed box listing four people (Max Maraston badge '2', Celia W McCombs, Edna J Critchlow badge '1', Dima Groshev) and an overlapping glowing blue 'v All messages' pill button (collapsing to a circular 'v' button, with Celia showing a floating blue '...' pill while Max's and Edna's badges vanish); (3) bottom user profile ('AmirBaqian / Product Designer', avatar-only when collapsed).",
+    "hierarchy": "Glowing cobalt-blue accents (hover tooltip 'Case Study', 'All messages' button, and '2' badge) dominate visually, but no persistent active navigation location is established in the expanded sidebar.",
+    "typography": "Clean geometric sans-serif; crisp white labels throughout the expanded menu and contact list, muted uppercase grey 'MENU'/'MESSAGES' dividers, muted grey 'Product Designer' subtitle. Typeface unconfirmed.",
+    "iconography": "Solid filled grey circular/glyph icons on the menu rows (Case Study graduation cap is bright white matching the hovered rail state), circular photographic/illustrated avatars in the messages block.",
+    "materials": "Matte dark charcoal surface with subtle 1px top/side edge highlight, deeper dark recessed container for messages, and luminous cobalt-blue outer glows on interactive blue pills.",
+    "background": "Dark monochrome 3D wavy studio ribbon render."
+  },
+  "interpretation": {
+    "aesthetic": "High-contrast dark agency-portal UI combining monochrome matte surfaces with electric cobalt-blue interactive blooms.",
+    "implementation_notes": [
+      "Hover tooltip on the collapsed rail is positioned via floating-ui/popper anchored to the hovered icon's right edge with a glowing blue shadow.",
+      "A dedicated persistent active-route state (such as a dark-elevated pill + left cobalt bar or tinted background) must be added to both expanded and collapsed rails so hover and current-page states never conflate.",
+      "Collapsed rail should preserve badge dots/counters on 'Product Discounts' and unread message avatars."
+    ],
+    "caveat": "Inference from a static concept shot; actual click/active transitions are not shown."
+  },
+  "concept_work": {
+    "essence": "Demonstrate how a collapsed dark icon rail reveals labels via glowing cobalt-blue flyout tooltips while compacting an embedded messages widget into an avatar stack.",
+    "what_makes_it_work": [
+      "Explicitly illustrates the collapsed-rail hover tooltip ('Case Study') with cursor context—an essential state omitted by most collapsible sidebar concepts.",
+      "Clean visual hierarchy between primary navigation, recessed messages card, and bottom user footer.",
+      "Strong contrast on white text labels and cobalt-blue action pills against the dark matte charcoal shell."
+    ],
+    "gaps_to_make_it_work": [
+      "Critical navigation gap (CF4): no persistent current/active location state is shown in the expanded menu—all six labels look identical, and the white Case Study icon only mirrors the hovered tooltip in the collapsed rail.",
+      "State parity drops across collapse: the blue '2' badge on 'Product Discounts' and the unread counts ('2', '1') on Max/Edna disappear in the collapsed rail, while Celia gains an unexplained blue '...' pill.",
+      "Section titles ('MENU', 'MESSAGES') stay visible as cramped micro-text in the narrow collapsed rail, and copy like 'User's Task' and 'Your Ability' feels awkward."
+    ]
+  },
+  "components": [
+    {
+      "name": "Dual-state dark sidebar shell",
+      "role": "macOS-framed expanded panel and collapsed icon rail",
+      "states_shown": [
+        "expanded",
+        "collapsed"
+      ],
+      "connects_to": [
+        "Brand header & collapse button",
+        "MENU navigation list",
+        "MESSAGES recessed dock",
+        "User profile footer"
+      ]
+    },
+    {
+      "name": "MENU navigation list",
+      "role": "Six primary navigation routes",
+      "states_shown": [
+        "default/unselected (all 6 expanded)",
+        "hovered with blue flyout tooltip (Case Study in collapsed)",
+        "badged (Product Discounts, expanded only)"
+      ],
+      "connects_to": [
+        "Collapsed hover flyout tooltip"
+      ]
+    },
+    {
+      "name": "Collapsed hover flyout tooltip",
+      "role": "Glowing cobalt-blue pill revealing route label on pointer hover",
+      "states_shown": [
+        "hovered (Case Study)"
+      ],
+      "connects_to": [
+        "MENU navigation list"
+      ]
+    },
+    {
+      "name": "MESSAGES recessed dock",
+      "role": "Inline contact list with pagination arrows, unread counts, and 'All messages' expander",
+      "states_shown": [
+        "expanded list (4 contacts + All messages pill)",
+        "collapsed avatar stack + circular expander + '...' pill"
+      ],
+      "connects_to": [
+        "Dual-state dark sidebar shell"
+      ]
+    },
+    {
+      "name": "User profile footer",
+      "role": "Signed-in designer identity anchor",
+      "states_shown": [
+        "expanded (avatar + name + role)",
+        "collapsed (avatar only)"
+      ],
+      "connects_to": [
+        "Dual-state dark sidebar shell"
+      ]
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "matte charcoal panel (#1A1B1D) + deeper recessed card surface",
+      "pure white primary labels on dark surface",
+      "glowing cobalt blue (#1266F1-range) = hover flyout, badge, and primary 'All messages' pill",
+      "mid-grey icons, uppercase section headers, and secondary role copy"
+    ],
+    "links": [
+      "Cobalt-blue glow is reserved for interactive emphasis (hover tooltip, badge, bottom messages button), keeping the surrounding rail monochrome.",
+      "Embedded messages widget mirrors the main menu's collapse pattern by stripping names while retaining circular avatars and the bottom expander."
+    ]
+  },
+  "build": {
+    "effort": "Medium",
+    "approach": [
+      "Add an explicit persistent aria-current='page' active container/indicator distinct from the blue hover flyout",
+      "Use Floating UI or Radix Tooltip for accessible hover + keyboard focus flyouts on the collapsed rail",
+      "Preserve compact badge dots on collapsed icons and unread message avatars so notifications are not lost on collapse"
+    ],
+    "risks": [
+      "Users cannot identify their current page in the expanded sidebar without an explicit active-row state",
+      "Losing unread badges on collapse hides urgent updates from power users working in compact mode",
+      "Hover-only flyouts must also trigger on keyboard focus-visible"
+    ]
+  },
+  "pattern": {
+    "name": "Collapsible dark sidebar with floating accent hover tooltips and embedded contact dock",
+    "use_when": [
+      "Collaborative agency or client portals pairing core routes with quick direct-message switching",
+      "Compact icon rails where high-visibility floating tooltips clarify destination labels on hover and focus"
+    ],
+    "avoid_when": [
+      "Touch-first tablets where pointer hover tooltips cannot fire",
+      "Apps with many unread counters unless collapsed badge dots are preserved"
+    ],
+    "must_preserve": [
+      "Clear separation between persistent active-route state and transient hover tooltip",
+      "Badge/notification parity between expanded and collapsed modes",
+      "Keyboard focus-visible parity for all hover flyouts"
+    ],
+    "free_to_vary": [
+      "Tooltip accent hue and glow intensity",
+      "Embedded secondary widget (messages vs recent projects)",
+      "Collapse button placement"
+    ],
+    "adaptation_examples": [
+      "Team workspace: add a subtle dark-elevated pill + left blue bar for the active route while keeping the floating pill strictly for collapsed tooltips.",
+      "Light mode: white rail with soft shadow, dark-slate tooltip pills, and crisp red/blue collapsed badge dots."
+    ],
+    "failure_modes": [
+      "Conflating hover state with active location (leaving expanded view with no active state)",
+      "Dropping unread counts when collapsed",
+      "Hover-only tooltips inaccessible to keyboard users"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Agency/workspace sidebar pairing routes ('My Offers', 'Case Study', 'Product Discounts') with an inline 'MESSAGES' contact list; some labels ('User's Task', 'Your Ability') feel generic or mismatched."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Crisp dark matte surface hierarchy, clean alignment, recessed messages card, and luminous cobalt-blue accents over a dramatic dark studio backdrop."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 2,
+        "weight": 20,
+        "points": 8,
+        "evidence": [
+          "Demonstrates collapsed hover flyout well, but omits any persistent active/current-location indicator in the expanded sidebar (all six labels look identical), drops unread badges on collapse, and duplicates macOS window controls."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Collapsed hover tooltip ('Case Study') aids compact-mode discoverability and 'All messages' provides clear expansion, but lack of active-route feedback, vanished collapsed badges, and an unexplained '...' pill hurt usability."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Consistent typography and dark surface tokens, but expanded and collapsed rails disagree on badges ('Product Discounts 2' and message counts disappear; Celia gains a blue '...' pill)."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Polished dark collapsible sidebar with glowing blue flyout tooltip and overlapping 'All messages' pill—clean execution of an established pattern."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Scored on conservative values: primary text min 5.24:1; secondary text min 7.04:1; icon min 9.22:1; non-color state cue: false."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 60,
+    "critical_failures": [
+      {
+        "code": "CF4",
+        "description": "Current navigation location cannot be identified in the expanded or collapsed menu",
+        "detail": [
+          "All six MENU labels in the expanded sidebar have identical white styling with no active fill, border, or indicator; only a pointer-hovered flyout tooltip ('Case Study') is shown on the collapsed rail."
+        ]
+      }
+    ],
+    "cf1_watchlist": [],
+    "final_total": 60,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-068",
+      "relation": "sibling dark macOS-framed collapsible sidebar that preserves a clear persistent active edge indicator in both states"
+    },
+    {
+      "id": "vixen-ui-011",
+      "relation": "sibling side-by-side expanded/collapsed sidebar maintaining active-state parity"
+    }
+  ],
+  "lessons": [
+    "A hover tooltip in the collapsed rail is not a substitute for a persistent active-page state—users must always be able to identify where they are in both expanded and collapsed views.",
+    "Audit badge parity whenever designing a collapsed rail: unread counters that vanish on collapse break user trust."
+  ],
+  "tags": [
+    "sidebar",
+    "collapsible",
+    "dark-mode",
+    "tooltip",
+    "flyout",
+    "macos",
+    "messages",
+    "cobalt-blue"
+  ],
+  "open_questions": [
+    "Creator confirmation and original design source?",
+    "What does the persistent active-page state look like when nothing is hovered?"
+  ]
+}

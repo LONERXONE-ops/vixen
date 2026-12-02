@@ -1,0 +1,359 @@
+{
+  "id": "vixen-ui-083",
+  "schema_version": "2.1",
+  "type": "concept",
+  "discipline": "ui-design",
+  "title": "BeeBot minimalist desktop AI chat: clean light shell, model picker, and reasoning mode chips",
+  "category": "ai-interface / desktop chat",
+  "source_files": [
+    "batch-05/img-39"
+  ],
+  "creator": null,
+  "source": "https://www.pinterest.com/pin/5136987070737337/",
+  "publication_date": null,
+  "license": "unknown",
+  "attribution_status": "pin-url-recorded-creator-unconfirmed",
+  "attribution_visible_in_image": "Browser tabs show 'Judha | Dribbble' and 'Emura Studio'; app brand 'BeeBot' / 'iBeeBot 4o'; account 'Judha Maygustya (judha.design@gmail.com)'.",
+  "contains_third_party_content": "Stylized user avatar illustration.",
+  "measured": {
+    "image_dimensions": "1200x900",
+    "polarity": "light",
+    "palette_method": "Pixel quantization of the supplied image plus saturated-pixel hue medians via sharp raw RGBA sampling. Approximate (compressed web image). Items marked 'approx' were judged by eye.",
+    "palette": [
+      [
+        "#F7F8FA",
+        "surface/tone (~98%, lum 0.94)"
+      ],
+      [
+        "#DADBFD",
+        "surface/tone (~0.3%, lum 0.727)"
+      ],
+      [
+        "#D6D7D8",
+        "surface/tone (~0.1%, lum 0.68)"
+      ],
+      [
+        "#050505",
+        "surface/tone (~0.1%, lum 0.002)"
+      ],
+      [
+        "#B5B9BA",
+        "surface/tone (~0.1%, lum 0.479)"
+      ],
+      [
+        "#262929",
+        "surface/tone (~0.1%, lum 0.021)"
+      ]
+    ],
+    "color_roles": "Light cool-grey browser shell, crisp white sidebar and main rounded canvas, near-black primary text and '+ New Chat' CTA, electric periwinkle-indigo brand accent ('Assist You Today?', logo, voice mic button, shortcut badge), pastel rainbow bottom aura behind the composer, and pale grey secondary history/placeholder text.",
+    "contrast_method": "Estimated from compressed images. Background = dominant color in a box around the text. ratio_low = conservative estimate (mean of the most distant ~4% of pixels). ratio = best estimate (mean of the most distant ~1.5% of pixels; for text on a saturated background that appears near-white or near-black, the text is assumed pure white or black, because anti-aliasing of small text otherwise understates the contrast). Accessibility scores use ratio_low; critical failure CF1 uses ratio. Gradient or photo backgrounds are measured one text line at a time. Values within 0.4 of a threshold are borderline and should be verified in the source file.",
+    "contrast_samples": [
+      {
+        "element": "Headline 'Good Morning, Judha'",
+        "role": "primary",
+        "bg": "#F9FAFB",
+        "fg": "#131516",
+        "ratio": 17.5,
+        "ratio_low": 16.95,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Headline accent 'Assist You Today?'",
+        "role": "primary",
+        "bg": "#F9FAFA",
+        "fg": "#2F3AEA",
+        "ratio": 6.87,
+        "ratio_low": 6.36,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Top CTA '+ New Chat'",
+        "role": "primary",
+        "bg": "#040404",
+        "fg": "#FDFDFD",
+        "ratio": 20.15,
+        "ratio_low": 19.91,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Mode chip 'Reasoning'",
+        "role": "primary",
+        "bg": "#FEFEFE",
+        "fg": "#70787B",
+        "ratio": 4.47,
+        "ratio_low": 3.93,
+        "fg_assumed": null,
+        "near_threshold": true
+      },
+      {
+        "element": "History group 'Tommorow'",
+        "role": "secondary",
+        "bg": "#F9FAFA",
+        "fg": "#9FA7A8",
+        "ratio": 2.35,
+        "ratio_low": 2.15,
+        "fg_assumed": null,
+        "near_threshold": false
+      },
+      {
+        "element": "Composer placeholder 'Initiate a query...'",
+        "role": "secondary",
+        "bg": "#FAFBFD",
+        "fg": "#485053",
+        "ratio": 7.95,
+        "ratio_low": 6.38,
+        "fg_assumed": null,
+        "near_threshold": false
+      }
+    ]
+  },
+  "observed": {
+    "layout": "Desktop web browser window framed on a light neutral backdrop. Top tab strip shows '+', 'Judha | Dribbble', 'Emura Studio', active 'BeeBot ×' tab, '...', and window controls. Left sidebar (~17.5% width) stacks: indigo bee mark + 'BeeBot', 'Search' input with indigo '⌘' badge, 4 nav items (Home, Explore, Library, History), chronological history grouped under 'Tommorow' (3 truncated prompts) and '7 Days Ago' (3 truncated prompts), and a bottom account card ('Judha Maygustya / judha.design@gmail.com' with up/down switcher). Right main canvas (~82.5% width, pure white rounded card with ultra-faint technical background pattern) shows: top bar with model dropdown pill 'iBeeBot 4o ⌄' on left and solid black '+ New Chat' pill + user avatar on right; centered small iridescent blue-lilac orb; two-line centered heading 'Good Morning, Judha / How Can I Assist You Today?' ('Assist You Today?' in bright periwinkle-blue); and a centered white composer box with a soft pastel rainbow aura underneath, containing a sparkle icon + 'Initiate a query or send a command to the AI...', and a bottom row with paperclip attach button, 3 outlined mode pills ('Reasoning', 'Create Image', 'Deep Research'), and a right-aligned indigo-gradient square microphone button.",
+    "hierarchy": "Very clean, single-focus hierarchy: centered orb and two-tone greeting lead straight into the glowing white composer card, flanked by a quiet left history rail.",
+    "typography": "Crisp geometric sans-serif with strong display hierarchy on the greeting and light secondary labels in the sidebar. Typeface unconfirmed.",
+    "iconography": "Uniform thin-stroke outline icons across sidebar nav, browser tabs, and composer chips, paired with a bold indigo brand glyph.",
+    "materials": "Flat clean light-mode surfaces with hairline grey borders, subtle elevation on the composer card, and a diffused pastel rainbow shadow beneath the prompt box.",
+    "background": "Solid neutral light grey outside the browser frame."
+  },
+  "interpretation": {
+    "aesthetic": "Ultra-clean modern light-mode desktop AI workspace inspired by ChatGPT/Arc browser aesthetics.",
+    "implementation_notes": [
+      "Browser-tab chrome at top frames the concept as a web app while sneaking portfolio attribution ('Judha | Dribbble', 'Emura Studio') into background tabs.",
+      "Subtle rainbow glow beneath the composer uses layered blurred radial gradients positioned behind the white input card."
+    ],
+    "caveat": "Inference based on static desktop showcase."
+  },
+  "concept_work": {
+    "essence": "An airy, disciplined light-mode desktop AI workspace with strong visual restraint, coherent persona details, and explicit reasoning/research mode pills inside a softly glowing composer.",
+    "what_makes_it_work": [
+      "Exceptionally calm, clutter-free visual hierarchy—the electric-blue greeting accent and pastel composer halo add warmth without hurting readability.",
+      "Persona and brand identity are consistent end-to-end ('Judha' in browser tab, greeting, and bottom-left account card; 'BeeBot' / 'iBeeBot 4o' across tab, sidebar, and model selector).",
+      "Core modern AI capabilities (model switcher 'iBeeBot 4o', attach paperclip, 'Reasoning', 'Create Image', 'Deep Research') are surfaced cleanly without toolbar overload."
+    ],
+    "gaps_to_make_it_work": [
+      "Sidebar history group reads 'Tommorow'—both misspelled ('Tomorrow') and chronologically impossible as a past chat history bucket (clearly meant 'Today' or 'Yesterday').",
+      "No visible text Submit/Send button in the composer—only a square microphone button sits on the bottom right.",
+      "None of the four sidebar navigation links ('Home', 'Explore', 'Library', 'History') displays an active-state indicator, and no starter prompt cards or active conversation states are shown.",
+      "Pale grey sidebar group headers ('Tommorow' measures 2.15-2.35:1) and thin mode-chip labels ('Reasoning' measures 3.93-4.47:1 conservative-to-best) weaken contrast, while 'Initiate a query or send a command to the AI...' sounds stiff compared to the friendly greeting."
+    ]
+  },
+  "components": [
+    {
+      "name": "Browser window chrome",
+      "role": "desktop framing and tab context",
+      "states_shown": [
+        "BeeBot tab active"
+      ],
+      "connects_to": [
+        "Left sidebar",
+        "Main canvas"
+      ]
+    },
+    {
+      "name": "Left sidebar & history rail",
+      "role": "search, top-level links, chronological threads, and account switcher",
+      "states_shown": [
+        "expanded",
+        "no active link"
+      ],
+      "connects_to": [
+        "Main canvas"
+      ]
+    },
+    {
+      "name": "Top workspace bar",
+      "role": "model selector ('iBeeBot 4o') and '+ New Chat' primary CTA",
+      "states_shown": [
+        "default"
+      ],
+      "connects_to": [
+        "Zero-state hero"
+      ]
+    },
+    {
+      "name": "Zero-state orb & two-tone greeting",
+      "role": "ambient AI identity and personalized welcome",
+      "states_shown": [
+        "zero-state"
+      ],
+      "connects_to": [
+        "Aura prompt composer"
+      ]
+    },
+    {
+      "name": "Aura prompt composer",
+      "role": "text input, attach, Reasoning/Create Image/Deep Research mode pills, and voice trigger",
+      "states_shown": [
+        "empty placeholder",
+        "idle modes"
+      ],
+      "connects_to": []
+    }
+  ],
+  "system": {
+    "shared_tokens": [
+      "crisp white panels",
+      "light neutral chrome",
+      "electric periwinkle-indigo accent",
+      "solid black '+ New Chat' CTA",
+      "pastel composer aura",
+      "8-12px crisp radii"
+    ],
+    "links": [
+      "Electric indigo links the brand logo, shortcut key badge, greeting accent phrase, sparkle icon, and right-aligned voice CTA.",
+      "Mode chips ('Reasoning', 'Create Image', 'Deep Research') share identical border, radius, and icon-plus-label anatomy."
+    ]
+  },
+  "build": {
+    "effort": "Low",
+    "approach": [
+      "Standard React/Tailwind 2-column desktop app shell with a centered composer card and CSS multi-color drop shadow.",
+      "Fix 'Tommorow' -> 'Today'/'Yesterday', add active sidebar state, and swap the square voice button to a Send arrow on text entry."
+    ],
+    "risks": [
+      "Pale grey secondary labels and faded history truncation reduce readability for low-vision users.",
+      "Zero-state only leaves active multi-turn rendering and mode-active visual states undefined."
+    ]
+  },
+  "pattern": {
+    "name": "Minimalist desktop AI zero-state with mode-pill composer",
+    "use_when": [
+      "General-purpose desktop AI web apps prioritizing calm whitespace and fast access to Reasoning, Image, and Deep Research modes"
+    ],
+    "avoid_when": [
+      "Onboarding-heavy vertical tools where first-time users need visual starter cards to know what to ask"
+    ],
+    "must_preserve": [
+      "Clean 2-column split (quiet sidebar + focused white canvas)",
+      "Explicit model switcher in top-left and '+ New Chat' CTA",
+      "Labeled mode pills inside the composer footer"
+    ],
+    "free_to_vary": [
+      "Composer aura gradient hues",
+      "Top-right vs sidebar placement of '+ New Chat'",
+      "Two-tone greeting accent color"
+    ],
+    "adaptation_examples": [
+      "Developer coding assistant with 'Codebase', 'Docs Search', and 'Plan' mode pills inside the same clean composer.",
+      "Academic research workspace with 'Citations', 'PDF Compare', and 'Deep Research' mode toggles."
+    ],
+    "failure_modes": [
+      "Misspelled or chronologically impossible history headers ('Tommorow')",
+      "Omitting active-state styling in the sidebar navigation",
+      "Showing only a voice icon without a visible text submit affordance"
+    ]
+  },
+  "evaluation": {
+    "rubric_version": "1.1",
+    "scores": {
+      "purpose": {
+        "score": 4,
+        "weight": 15,
+        "points": 12,
+        "evidence": [
+          "Clean, immediately legible desktop AI chat workspace with model picker, thread sidebar, and modern reasoning/research tool chips."
+        ],
+        "basis": "judged"
+      },
+      "visual": {
+        "score": 4,
+        "weight": 20,
+        "points": 16,
+        "evidence": [
+          "Refined light-mode minimalism, crisp typography, balanced spacing, and tasteful pastel composer aura; minor deduction for oversized blank space below composer."
+        ],
+        "basis": "judged"
+      },
+      "discipline": {
+        "score": 3,
+        "weight": 20,
+        "points": 12,
+        "evidence": [
+          "Follows modern desktop AI conventions accurately (model switcher, labeled reasoning/research pills, chronological sidebar), but drops a point for the misspelled/impossible 'Tommorow' history label, missing active nav indicator, and absent text-send button."
+        ],
+        "basis": "judged"
+      },
+      "usability": {
+        "score": 3,
+        "weight": 15,
+        "points": 9,
+        "evidence": [
+          "Main composer, mode pills, model selector, and '+ New Chat' are effortless to find, but lacks a visible text submit button, active mode/nav states, starter prompts, and active dialogue layout."
+        ],
+        "basis": "judged"
+      },
+      "consistency": {
+        "score": 4,
+        "weight": 10,
+        "points": 8,
+        "evidence": [
+          "Highly consistent radii, thin outline icons, light surfaces, and aligned persona details across browser tab, greeting, and account card."
+        ],
+        "basis": "judged"
+      },
+      "originality": {
+        "score": 3,
+        "weight": 10,
+        "points": 6,
+        "evidence": [
+          "Clean, tasteful execution of the familiar light-mode ChatGPT desktop workspace pattern."
+        ],
+        "basis": "judged"
+      },
+      "accessibility": {
+        "score": 2,
+        "weight": 10,
+        "points": 4,
+        "evidence": [
+          "Scored on conservative values: primary text min 3.93:1; secondary text min 2.15:1; icon min n/a:1; non-color state cue: true."
+        ],
+        "basis": "computed from measured contrast + cue flag (scope: contrast and non-color cues only; touch targets, motion and screen-reader support cannot be assessed from a static image)"
+      }
+    },
+    "raw_total": 67,
+    "critical_failures": [],
+    "cf1_watchlist": [],
+    "final_total": 67,
+    "cap_applied": false,
+    "readiness": "B",
+    "readiness_key": "A = ship with minor adjustments (>=80, no critical failure); B = needs specific fixes (60-79); C = rethink (<60)",
+    "scope": "Scored as presented in a static image. States, motion and behavior that are not shown are not scored as present."
+  },
+  "related": [
+    {
+      "id": "vixen-ui-079",
+      "relation": "closely related light desktop AI workspace with starter cards and active mode toggle"
+    },
+    {
+      "id": "vixen-ui-076",
+      "relation": "light-mode pastel-aura composer omitting text send button"
+    },
+    {
+      "id": "vixen-ui-078",
+      "relation": "minimalist white orb-plus-composer card"
+    }
+  ],
+  "lessons": [
+    "Audit every micro-label in sidebar history buckets—a single typo like 'Tommorow' in past chat history undermines an otherwise crisp desktop UI.",
+    "Pairing a calm pure-white canvas with a subtle pastel aura restricted strictly to the composer halo delivers warmth without hurting text contrast.",
+    "Always show at least one active mode state and an active sidebar item so designers and engineers agree on interactive states."
+  ],
+  "tags": [
+    "ai-interface",
+    "desktop",
+    "light-mode",
+    "minimal",
+    "sidebar",
+    "model-selector",
+    "reasoning-modes",
+    "prompt-composer"
+  ],
+  "open_questions": [
+    "Confirm whether 'Judha Maygustya / Emura Studio' (visible in browser tabs and profile) is the creator and record the original Dribbble link.",
+    "How do the 'Reasoning' and 'Deep Research' pills look when toggled active?",
+    "Does the voice button transform into a submit arrow when typing?"
+  ]
+}
